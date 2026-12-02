@@ -135,7 +135,7 @@ const Header = ({ variant = "home" }: HeaderProps) => {
               className="flex items-center gap-2 border-2 border-mint-500 rounded-full px-4 py-2 text-sm text-foreground hover:bg-muted transition-colors"
             >
               <Phone className="w-4 h-4 text-mint-500" />
-              +48 662 117 886
+              +48 776 888 428
             </a>
             <Button
               asChild
@@ -204,7 +204,7 @@ const Header = ({ variant = "home" }: HeaderProps) => {
                   className="flex items-center gap-2 px-3 py-2 text-sm text-foreground"
                 >
                   <Phone className="w-4 h-4 text-mint-500" />
-                  +48 662 117 886
+                  +48 776 888 428
                 </a>
                 <Button
                   asChild
