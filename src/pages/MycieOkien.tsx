@@ -1,109 +1,110 @@
-import React from 'react';
-import Header from '@/components/Header';
-import WindowHero from '@/components/window/WindowHero';
-import CoMyjemy from '@/components/window/CoMyjemy';
-import JakMyjemy from '@/components/window/JakMyjemy';
-import MycieDlaFirm from '@/components/window/MycieDlaFirm';
-import DlaczegoMycie from '@/components/window/DlaczegoMycie';
-import NaszeOpinie from '@/components/shared/NaszeOpinie';
-import OrderForm from '@/components/OrderForm';
-import WindowFAQ from '@/components/window/WindowFAQ';
-import Footer from '@/components/Footer';
-import SEOHead from '@/components/SEOHead';
+import React from "react";
+import Header from "@/components/Header";
+import WindowHero from "@/components/window/WindowHero";
+import CoMyjemy from "@/components/window/CoMyjemy";
+import JakMyjemy from "@/components/window/JakMyjemy";
+import MycieDlaFirm from "@/components/window/MycieDlaFirm";
+import DlaczegoMycie from "@/components/window/DlaczegoMycie";
+import NaszeOpinie from "@/components/shared/NaszeOpinie";
+import OrderForm from "@/components/OrderForm";
+import WindowFAQ from "@/components/window/WindowFAQ";
+import Footer from "@/components/Footer";
+import SEOHead from "@/components/SEOHead";
 
 const MycieOkien = () => {
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
+    mainEntity: [
       {
         "@type": "Question",
-        "name": "Czy potrzebuję mieć własny sprzęt lub chemię?",
-        "acceptedAnswer": {
+        name: "Czy potrzebuję mieć własny sprzęt lub chemię?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Nie, przyjeżdżamy z własnym profesjonalnym sprzętem oraz skutecznymi środkami do mycia szyb i ram."
-        }
+          text: "Nie, przyjeżdżamy z własnym profesjonalnym sprzętem oraz skutecznymi środkami do mycia szyb i ram.",
+        },
       },
       {
         "@type": "Question",
-        "name": "Czy myjecie okna z obu stron?",
-        "acceptedAnswer": {
+        name: "Czy myjecie okna z obu stron?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Tak, myjemy okna z obu stron, pod warunkiem że mamy bezpieczny dostęp do zewnętrznej części szyby lub okno otwiera się w sposób umożliwiający jej dokładne umycie."
-        }
+          text: "Tak, myjemy okna z obu stron, pod warunkiem że mamy bezpieczny dostęp do zewnętrznej części szyby lub okno otwiera się w sposób umożliwiający jej dokładne umycie.",
+        },
       },
       {
         "@type": "Question",
-        "name": "Czy usuwacie zabrudzenia znajdujące się wewnątrz okna oraz na ramach?",
-        "acceptedAnswer": {
+        name: "Czy usuwacie zabrudzenia znajdujące się wewnątrz okna oraz na ramach?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Tak, czyścimy nie tylko powierzchnię szyb, ale również ramy, uszczelki oraz trudno dostępne miejsca wokół okna, zapewniając kompleksowy efekt."
-        }
+          text: "Tak, czyścimy nie tylko powierzchnię szyb, ale również ramy, uszczelki oraz trudno dostępne miejsca wokół okna, zapewniając kompleksowy efekt.",
+        },
       },
       {
         "@type": "Question",
-        "name": "Jakie są dostępne formy płatności?",
-        "acceptedAnswer": {
+        name: "Jakie są dostępne formy płatności?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Akceptujemy płatność gotówką, przelewem, BLIK-iem oraz wystawiamy fakturę na życzenie klienta."
-        }
-      }
-    ]
+          text: "Akceptujemy płatność gotówką, przelewem, BLIK-iem oraz wystawiamy fakturę na życzenie klienta.",
+        },
+      },
+    ],
   };
 
   const localBusinessJsonLd = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    "name": "Lemonshine",
-    "description": "Profesjonalne mycie okien we Wrocławiu i Opolu",
-    "url": "https://lemonshine.pl/mycie-okien/",
-    "telephone": "+48 662 117 886",
-    "address": {
+    name: "Lemonshine",
+    description: "Profesjonalne mycie okien we Wrocławiu i Opolu",
+    url: "https://lemonshine.pl/mycie-okien/",
+    telephone: "+48 776 888 428",
+    address: {
       "@type": "PostalAddress",
-      "addressLocality": "Wrocław",
-      "addressRegion": "Dolnośląskie",
-      "addressCountry": "PL"
+      addressLocality: "Wrocław",
+      addressRegion: "Dolnośląskie",
+      addressCountry: "PL",
     },
-    "priceRange": "150-500 PLN",
-    "aggregateRating": {
+    priceRange: "150-500 PLN",
+    aggregateRating: {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "127",
-      "bestRating": "5"
-    }
+      ratingValue: "4.9",
+      reviewCount: "127",
+      bestRating: "5",
+    },
   };
 
   const serviceJsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Mycie okien — Lemonshine",
-    "serviceType": "Mycie okien",
-    "description": "Profesjonalne mycie okien bez smug: szyby, ramy, parapety. Mieszkania, domy, biura, witryny we Wrocławiu i Opolu.",
-    "provider": {
+    name: "Mycie okien — Lemonshine",
+    serviceType: "Mycie okien",
+    description:
+      "Profesjonalne mycie okien bez smug: szyby, ramy, parapety. Mieszkania, domy, biura, witryny we Wrocławiu i Opolu.",
+    provider: {
       "@type": "LocalBusiness",
-      "name": "Lemonshine",
-      "telephone": "+48 662 117 886",
-      "url": "https://lemonshine.pl/"
+      name: "Lemonshine",
+      telephone: "+48 776 888 428",
+      url: "https://lemonshine.pl/",
     },
-    "areaServed": [
-      { "@type": "City", "name": "Wrocław" },
-      { "@type": "City", "name": "Opole" }
+    areaServed: [
+      { "@type": "City", name: "Wrocław" },
+      { "@type": "City", name: "Opole" },
     ],
-    "offers": {
+    offers: {
       "@type": "Offer",
-      "priceCurrency": "PLN",
-      "price": "150",
-      "url": "https://lemonshine.pl/mycie-okien/"
-    }
+      priceCurrency: "PLN",
+      price: "150",
+      url: "https://lemonshine.pl/mycie-okien/",
+    },
   };
 
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://lemonshine.pl/" },
-      { "@type": "ListItem", "position": 2, "name": "Mycie okien", "item": "https://lemonshine.pl/mycie-okien/" }
-    ]
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Strona główna", item: "https://lemonshine.pl/" },
+      { "@type": "ListItem", position: 2, name: "Mycie okien", item: "https://lemonshine.pl/mycie-okien/" },
+    ],
   };
 
   return (
