@@ -1,126 +1,127 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
-import { ArrowRight, Phone } from 'lucide-react';
-import { Button } from '@/components/ui/button';
-import SEOHead from '@/components/SEOHead';
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
-import TrustIndicators from '@/components/TrustIndicators';
-import CleaningPricing from '@/components/CleaningPricing';
-import CleaningChecklist from '@/components/CleaningChecklist';
-import AdditionalServices from '@/components/AdditionalServices';
-import Promotions from '@/components/Promotions';
-import Testimonials from '@/components/Testimonials';
-import StatsBar from '@/components/StatsBar';
-import OrderForm from '@/components/OrderForm';
-import FAQ from '@/components/FAQ';
-import SprzataniaServices from '@/components/sprzatanie/SprzataniaServices';
-import DlaczegoLemonShine from '@/components/sprzatanie/DlaczegoLemonShine';
-import JakPracujemy from '@/components/sprzatanie/JakPracujemy';
-import SprzatanieBiur from '@/components/sprzatanie/SprzatanieBiur';
-import NaszeOpinie from '@/components/shared/NaszeOpinie';
-import heroBgAsset from '@/assets/sprzatanie-hero.webp.asset.json';
-import heroBgMobileAsset from '@/assets/sprzatanie-hero-mobile.webp.asset.json';
-import { trackPhoneClick } from '@/lib/analytics';
+import React from "react";
+import { Link } from "react-router-dom";
+import { ArrowRight, Phone } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import SEOHead from "@/components/SEOHead";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import TrustIndicators from "@/components/TrustIndicators";
+import CleaningPricing from "@/components/CleaningPricing";
+import CleaningChecklist from "@/components/CleaningChecklist";
+import AdditionalServices from "@/components/AdditionalServices";
+import Promotions from "@/components/Promotions";
+import Testimonials from "@/components/Testimonials";
+import StatsBar from "@/components/StatsBar";
+import OrderForm from "@/components/OrderForm";
+import FAQ from "@/components/FAQ";
+import SprzataniaServices from "@/components/sprzatanie/SprzataniaServices";
+import DlaczegoLemonShine from "@/components/sprzatanie/DlaczegoLemonShine";
+import JakPracujemy from "@/components/sprzatanie/JakPracujemy";
+import SprzatanieBiur from "@/components/sprzatanie/SprzatanieBiur";
+import NaszeOpinie from "@/components/shared/NaszeOpinie";
+import heroBgAsset from "@/assets/sprzatanie-hero.webp.asset.json";
+import heroBgMobileAsset from "@/assets/sprzatanie-hero-mobile.webp.asset.json";
+import { trackPhoneClick } from "@/lib/analytics";
 
 const Home = () => {
   const localBusinessLd = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "@id": "https://lemonshine.pl/#business",
-    "name": "Lemonshine",
-    "description": "Profesjonalne usługi sprzątania mieszkań, biur i prania tapicerki meblowej w Opolu, Wrocławiu i okolicach.",
-    "url": "https://lemonshine.pl/",
-    "logo": "https://lemonshine.pl/lemonshine.png",
-    "image": "https://lemonshine.pl/lemonshine.png",
-    "telephone": "+48 662 117 886",
-    "priceRange": "150-2000 PLN",
-    "currenciesAccepted": "PLN",
-    "paymentAccepted": "Cash, BLIK, Bank transfer",
-    "address": {
+    name: "Lemonshine",
+    description:
+      "Profesjonalne usługi sprzątania mieszkań, biur i prania tapicerki meblowej w Opolu, Wrocławiu i okolicach.",
+    url: "https://lemonshine.pl/",
+    logo: "https://lemonshine.pl/lemonshine.png",
+    image: "https://lemonshine.pl/lemonshine.png",
+    telephone: "+48 776 888 428",
+    priceRange: "150-2000 PLN",
+    currenciesAccepted: "PLN",
+    paymentAccepted: "Cash, BLIK, Bank transfer",
+    address: {
       "@type": "PostalAddress",
-      "addressLocality": "Wrocław",
-      "addressRegion": "Dolnośląskie",
-      "addressCountry": "PL"
+      addressLocality: "Wrocław",
+      addressRegion: "Dolnośląskie",
+      addressCountry: "PL",
     },
-    "areaServed": [
-      { "@type": "City", "name": "Wrocław" },
-      { "@type": "City", "name": "Opole" }
+    areaServed: [
+      { "@type": "City", name: "Wrocław" },
+      { "@type": "City", name: "Opole" },
     ],
-    "openingHoursSpecification": [
+    openingHoursSpecification: [
       {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-        "opens": "08:00",
-        "closes": "20:00"
-      }
+        dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+        opens: "08:00",
+        closes: "20:00",
+      },
     ],
-    "sameAs": [
+    sameAs: [
       "https://www.facebook.com/profile.php?id=61576970773440",
       "https://www.instagram.com/lemonshine_pl/",
-      "https://www.tiktok.com/@lemonshine_pl"
+      "https://www.tiktok.com/@lemonshine_pl",
     ],
-    "aggregateRating": {
+    aggregateRating: {
       "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "127",
-      "bestRating": "5"
-    }
+      ratingValue: "4.9",
+      reviewCount: "127",
+      bestRating: "5",
+    },
   };
 
   const faqLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": [
+    mainEntity: [
       {
         "@type": "Question",
-        "name": "Jak długo trwa sprzątanie mieszkania?",
-        "acceptedAnswer": {
+        name: "Jak długo trwa sprzątanie mieszkania?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Czas sprzątania zależy od metrażu i stopnia zabrudzenia. Zazwyczaj trwa od 2 do 4 godzin."
-        }
+          text: "Czas sprzątania zależy od metrażu i stopnia zabrudzenia. Zazwyczaj trwa od 2 do 4 godzin.",
+        },
       },
       {
         "@type": "Question",
-        "name": "Czy muszę być w mieszkaniu podczas sprzątania?",
-        "acceptedAnswer": {
+        name: "Czy muszę być w mieszkaniu podczas sprzątania?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Nie, nie ma takiej potrzeby. Wiele osób przekazuje nam klucze lub udostępnia mieszkanie pod swoją nieobecność."
-        }
+          text: "Nie, nie ma takiej potrzeby. Wiele osób przekazuje nam klucze lub udostępnia mieszkanie pod swoją nieobecność.",
+        },
       },
       {
         "@type": "Question",
-        "name": "Czy muszę mieć własny sprzęt i chemię?",
-        "acceptedAnswer": {
+        name: "Czy muszę mieć własny sprzęt i chemię?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Nie, przyjeżdżamy z własnym sprzętem oraz profesjonalnymi środkami czystości."
-        }
+          text: "Nie, przyjeżdżamy z własnym sprzętem oraz profesjonalnymi środkami czystości.",
+        },
       },
       {
         "@type": "Question",
-        "name": "Jak wygląda płatność za usługę?",
-        "acceptedAnswer": {
+        name: "Jak wygląda płatność za usługę?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Płatność odbywa się po wykonaniu usługi gotówką, blikiem, lub przelewem."
-        }
+          text: "Płatność odbywa się po wykonaniu usługi gotówką, blikiem, lub przelewem.",
+        },
       },
       {
         "@type": "Question",
-        "name": "Jak mogę zamówić sprzątanie?",
-        "acceptedAnswer": {
+        name: "Jak mogę zamówić sprzątanie?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Wystarczy skontaktować się z nami telefonicznie lub przez formularz na stronie."
-        }
+          text: "Wystarczy skontaktować się z nami telefonicznie lub przez formularz na stronie.",
+        },
       },
       {
         "@type": "Question",
-        "name": "Czy sprzątacie w weekendy lub wieczorami?",
-        "acceptedAnswer": {
+        name: "Czy sprzątacie w weekendy lub wieczorami?",
+        acceptedAnswer: {
           "@type": "Answer",
-          "text": "Tak, oferujemy elastyczne terminy, również w weekendy i po godzinach pracy."
-        }
-      }
-    ]
+          text: "Tak, oferujemy elastyczne terminy, również w weekendy i po godzinach pracy.",
+        },
+      },
+    ],
   };
 
   return (
@@ -168,7 +169,7 @@ const Home = () => {
                   className="bg-card/80 backdrop-blur-sm border-2 border-mint-600 text-foreground hover:bg-card font-bold text-base md:text-xl px-8 py-4 md:px-16 md:py-7 hover-lift font-[Poppins] h-auto"
                   asChild
                 >
-                  <a href="tel:+48886344660" onClick={() => trackPhoneClick('home_hero')}>
+                  <a href="tel:+48886344660" onClick={() => trackPhoneClick("home_hero")}>
                     <Phone className="w-5 h-5 mr-2" />
                     Zadzwoń teraz
                   </a>
@@ -178,8 +179,6 @@ const Home = () => {
           </div>
         </section>
 
-
-
         <SprzataniaServices />
 
         <DlaczegoLemonShine />
@@ -187,7 +186,6 @@ const Home = () => {
         <JakPracujemy />
 
         <SprzatanieBiur />
-
 
         <NaszeOpinie />
 
