@@ -1,33 +1,28 @@
-import React from 'react';
-import { Button } from '@/components/ui/button';
-import { trackPhoneClick } from '@/lib/analytics';
-import heroBgAsset from '@/assets/pranie-tapicerki-hero.webp.asset.json';
-import heroBgMobileAsset from '@/assets/pranie-tapicerki-hero-mobile.webp.asset.json';
+import React from "react";
+import { Button } from "@/components/ui/button";
+import { trackPhoneClick } from "@/lib/analytics";
+import heroBgAsset from "@/assets/pranie-tapicerki-hero.webp.asset.json";
+import heroBgMobileAsset from "@/assets/pranie-tapicerki-hero-mobile.webp.asset.json";
 
 const Hero = () => {
   const handleOrderClick = () => {
-    const orderSection = document.getElementById('zamow');
+    const orderSection = document.getElementById("zamow");
     if (orderSection) {
-      orderSection.scrollIntoView({ behavior: 'smooth' });
+      orderSection.scrollIntoView({ behavior: "smooth" });
     }
   };
 
   return (
-    <section
-      className="pt-44 md:pt-56 pb-28 md:pb-36 relative overflow-hidden"
-    >
+    <section className="pt-44 md:pt-56 pb-28 md:pb-36 relative overflow-hidden">
       <div
         className="absolute inset-0 bg-cover bg-center md:hidden"
         style={{ backgroundImage: `url(${heroBgMobileAsset.url})` }}
       />
       <div
         className="absolute inset-0 bg-cover bg-no-repeat hidden md:block"
-        style={{ backgroundImage: `url(${heroBgAsset.url})`, backgroundPosition: 'right 80px' }}
+        style={{ backgroundImage: `url(${heroBgAsset.url})`, backgroundPosition: "right 80px" }}
       />
       <div className="absolute inset-0 bg-gradient-to-b md:bg-gradient-to-r from-lemon-200 via-mint-200/80 to-transparent" />
-
-
-
 
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-2xl space-y-8">
@@ -54,7 +49,7 @@ const Hero = () => {
               className="w-full sm:flex-1 border-mint-600 text-mint-600 hover:bg-mint-50 hover-lift h-10 text-sm md:h-11 md:text-base md:px-8"
               asChild
             >
-              <a href="tel:+48662117886">Zadzwoń teraz</a>
+              <a href="tel:+48776888428">Zadzwoń teraz</a>
             </Button>
           </div>
         </div>
