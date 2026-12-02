@@ -1,102 +1,115 @@
-
-import React from 'react';
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
-import SEOHead from '@/components/SEOHead';
-import OrderForm from '@/components/OrderForm';
-import Results from '@/components/Results';
-import Equipment from '@/components/Equipment';
-import { Button } from '@/components/ui/button';
-import { Phone, Check, Building2, Hotel, UtensilsCrossed, Stethoscope, Users, FileText, Clock, Shield } from 'lucide-react';
-import { trackPhoneClick } from '@/lib/analytics';
+import React from "react";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
+import SEOHead from "@/components/SEOHead";
+import OrderForm from "@/components/OrderForm";
+import Results from "@/components/Results";
+import Equipment from "@/components/Equipment";
+import { Button } from "@/components/ui/button";
+import {
+  Phone,
+  Check,
+  Building2,
+  Hotel,
+  UtensilsCrossed,
+  Stethoscope,
+  Users,
+  FileText,
+  Clock,
+  Shield,
+} from "lucide-react";
+import { trackPhoneClick } from "@/lib/analytics";
 
 const Biznes = () => {
   const handleOrderClick = () => {
-    const element = document.getElementById('zamow');
+    const element = document.getElementById("zamow");
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
+      element.scrollIntoView({ behavior: "smooth" });
     }
   };
 
   const services = [
     {
       icon: Building2,
-      title: 'Biura i przestrzenie coworkingowe',
-      description: 'Regularne czyszczenie krzeseł biurowych, kanap w strefach relaksu i wykładzin.'
+      title: "Biura i przestrzenie coworkingowe",
+      description: "Regularne czyszczenie krzeseł biurowych, kanap w strefach relaksu i wykładzin.",
     },
     {
       icon: Hotel,
-      title: 'Hotele i apartamenty',
-      description: 'Kompleksowa obsługa materacy, tapicerki i dywanów w pokojach hotelowych.'
+      title: "Hotele i apartamenty",
+      description: "Kompleksowa obsługa materacy, tapicerki i dywanów w pokojach hotelowych.",
     },
     {
       icon: UtensilsCrossed,
-      title: 'Restauracje i kawiarnie',
-      description: 'Czyszczenie tapicerowanych krzeseł, kanap i sof w lokalach gastronomicznych.'
+      title: "Restauracje i kawiarnie",
+      description: "Czyszczenie tapicerowanych krzeseł, kanap i sof w lokalach gastronomicznych.",
     },
     {
       icon: Stethoscope,
-      title: 'Placówki medyczne',
-      description: 'Dezynfekcja i czyszczenie mebli tapicerowanych w przychodniach i gabinetach.'
-    }
+      title: "Placówki medyczne",
+      description: "Dezynfekcja i czyszczenie mebli tapicerowanych w przychodniach i gabinetach.",
+    },
   ];
 
   const benefits = [
-    { icon: FileText, text: 'Faktura VAT' },
-    { icon: Users, text: 'Rabat do 20% dla firm' },
-    { icon: Clock, text: 'Elastyczne godziny pracy' },
-    { icon: Shield, text: 'Umowa na stałą współpracę' }
+    { icon: FileText, text: "Faktura VAT" },
+    { icon: Users, text: "Rabat do 20% dla firm" },
+    { icon: Clock, text: "Elastyczne godziny pracy" },
+    { icon: Shield, text: "Umowa na stałą współpracę" },
   ];
 
   const faqItems = [
     {
-      question: 'Czy wystawiacie faktury VAT?',
-      answer: 'Tak, dla wszystkich klientów biznesowych wystawiamy pełne faktury VAT.'
+      question: "Czy wystawiacie faktury VAT?",
+      answer: "Tak, dla wszystkich klientów biznesowych wystawiamy pełne faktury VAT.",
     },
     {
-      question: 'Czy możecie pracować poza godzinami pracy biura?',
-      answer: 'Oczywiście! Oferujemy elastyczne godziny pracy - możemy przyjechać wieczorem lub w weekend, aby nie zakłócać pracy Twojego zespołu.'
+      question: "Czy możecie pracować poza godzinami pracy biura?",
+      answer:
+        "Oczywiście! Oferujemy elastyczne godziny pracy - możemy przyjechać wieczorem lub w weekend, aby nie zakłócać pracy Twojego zespołu.",
     },
     {
-      question: 'Czy oferujecie umowy na stałą współpracę?',
-      answer: 'Tak, dla firm oferujemy atrakcyjne warunki długoterminowej współpracy z rabatami do 20%.'
+      question: "Czy oferujecie umowy na stałą współpracę?",
+      answer: "Tak, dla firm oferujemy atrakcyjne warunki długoterminowej współpracy z rabatami do 20%.",
     },
     {
-      question: 'Jak szybko możecie obsłużyć duży obiekt?',
-      answer: 'Dysponujemy zespołem, który może obsłużyć nawet duże obiekty w krótkim czasie. Szczegóły ustalamy indywidualnie.'
-    }
+      question: "Jak szybko możecie obsłużyć duży obiekt?",
+      answer:
+        "Dysponujemy zespołem, który może obsłużyć nawet duże obiekty w krótkim czasie. Szczegóły ustalamy indywidualnie.",
+    },
   ];
 
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "Service",
-    "name": "Profesjonalne czyszczenie tapicerki dla firm - Lemonshine",
-    "description": "Kompleksowe usługi czyszczenia tapicerki meblowej dla biur, hoteli, restauracji i obiektów komercyjnych w Opolu i Wrocławiu.",
-    "provider": {
+    name: "Profesjonalne czyszczenie tapicerki dla firm - Lemonshine",
+    description:
+      "Kompleksowe usługi czyszczenia tapicerki meblowej dla biur, hoteli, restauracji i obiektów komercyjnych w Opolu i Wrocławiu.",
+    provider: {
       "@type": "LocalBusiness",
-      "name": "Lemonshine",
-      "telephone": "+48 662 117 886"
+      name: "Lemonshine",
+      telephone: "+48 776 888 428",
     },
-    "areaServed": ["Opole", "Wrocław", "Brzeg", "Nysa", "Kędzierzyn-Koźle"]
+    areaServed: ["Opole", "Wrocław", "Brzeg", "Nysa", "Kędzierzyn-Koźle"],
   };
 
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    "mainEntity": faqItems.map((f) => ({
+    mainEntity: faqItems.map((f) => ({
       "@type": "Question",
-      "name": f.question,
-      "acceptedAnswer": { "@type": "Answer", "text": f.answer }
-    }))
+      name: f.question,
+      acceptedAnswer: { "@type": "Answer", text: f.answer },
+    })),
   };
 
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", "position": 1, "name": "Strona główna", "item": "https://lemonshine.pl/" },
-      { "@type": "ListItem", "position": 2, "name": "Dla firm", "item": "https://lemonshine.pl/biznes/" }
-    ]
+    itemListElement: [
+      { "@type": "ListItem", position: 1, name: "Strona główna", item: "https://lemonshine.pl/" },
+      { "@type": "ListItem", position: 2, name: "Dla firm", item: "https://lemonshine.pl/biznes/" },
+    ],
   };
 
   return (
@@ -108,7 +121,7 @@ const Biznes = () => {
         jsonLd={[jsonLd, faqJsonLd, breadcrumbJsonLd]}
       />
       <Header variant="biznes" />
-      
+
       <main>
         {/* Hero Section */}
         <section className="pt-24 pb-16 gradient-hero">
@@ -118,17 +131,15 @@ const Biznes = () => {
                 <Building2 className="w-4 h-4" />
                 Dla firm i obiektów komercyjnych
               </div>
-              
+
               <h1 className="text-4xl md:text-5xl lg:text-6xl font-heading font-bold text-foreground mb-6">
                 Profesjonalne czyszczenie
-                <span className="block text-foreground">
-                  dla Twojej firmy
-                </span>
+                <span className="block text-foreground">dla Twojej firmy</span>
               </h1>
-              
+
               <p className="text-lg md:text-xl text-muted-foreground mb-8 max-w-2xl mx-auto">
-                Kompleksowa obsługa biur, hoteli, restauracji i innych obiektów komercyjnych. 
-                Zadbaj o czystość i higienę w miejscu pracy.
+                Kompleksowa obsługa biur, hoteli, restauracji i innych obiektów komercyjnych. Zadbaj o czystość i
+                higienę w miejscu pracy.
               </p>
 
               {/* Benefits badges */}
@@ -155,9 +166,9 @@ const Biznes = () => {
                   className="border-mint-600 text-mint-600 hover:bg-mint-50 hover-lift"
                   asChild
                 >
-                  <a href="tel:+48662117886" onClick={() => trackPhoneClick('biznes_hero')}>
+                  <a href="tel:+48776888428" onClick={() => trackPhoneClick("biznes_hero")}>
                     <Phone className="w-5 h-5 mr-2" />
-                    +48 662 117 886
+                    +48 776 888 428
                   </a>
                 </Button>
               </div>
@@ -169,9 +180,7 @@ const Biznes = () => {
         <section className="py-16 bg-muted/30">
           <div className="container mx-auto px-4">
             <div className="text-center mb-12">
-              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-4">
-                Kogo obsługujemy?
-              </h2>
+              <h2 className="text-3xl md:text-4xl font-heading font-bold text-foreground mb-4">Kogo obsługujemy?</h2>
               <p className="text-muted-foreground max-w-2xl mx-auto">
                 Nasze usługi są dostosowane do potrzeb różnych branż i typów obiektów
               </p>
@@ -185,12 +194,8 @@ const Biznes = () => {
                     <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-mint-500 to-mint-700 flex items-center justify-center mb-4">
                       <IconComponent className="w-6 h-6 text-white" />
                     </div>
-                    <h3 className="text-lg font-heading font-semibold text-foreground mb-2">
-                      {service.title}
-                    </h3>
-                    <p className="text-sm text-muted-foreground">
-                      {service.description}
-                    </p>
+                    <h3 className="text-lg font-heading font-semibold text-foreground mb-2">{service.title}</h3>
+                    <p className="text-sm text-muted-foreground">{service.description}</p>
                   </div>
                 );
               })}
@@ -208,12 +213,12 @@ const Biznes = () => {
                 </h2>
                 <ul className="space-y-4">
                   {[
-                    'Rabaty do 20% dla stałych klientów biznesowych',
-                    'Elastyczne godziny pracy - również wieczorem i w weekendy',
-                    'Faktura VAT dla każdej usługi',
-                    'Możliwość podpisania umowy na stałą współpracę',
-                    'Profesjonalny sprzęt i certyfikowana chemia',
-                    'Szybka realizacja nawet dużych zleceń'
+                    "Rabaty do 20% dla stałych klientów biznesowych",
+                    "Elastyczne godziny pracy - również wieczorem i w weekendy",
+                    "Faktura VAT dla każdej usługi",
+                    "Możliwość podpisania umowy na stałą współpracę",
+                    "Profesjonalny sprzęt i certyfikowana chemia",
+                    "Szybka realizacja nawet dużych zleceń",
                   ].map((item, index) => (
                     <li key={index} className="flex items-start gap-3">
                       <Check className="w-5 h-5 text-mint-600 mt-0.5 flex-shrink-0" />
