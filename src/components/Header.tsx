@@ -19,6 +19,9 @@ const serviceTabs = [
 ];
 
 const quickLinks = [
+  { label: "Sprzątanie po remoncie", to: "/sprzatanie-po-remoncie-wroclaw/" },
+  { label: "Sprzątanie biur", to: "/sprzatanie-biur-wroclaw/" },
+  { label: "Cennik", to: "/cennik/" },
   { label: "Blog", to: "/blog/" },
   { label: "Kontakt", to: "/#zamow" },
 ];
@@ -111,7 +114,7 @@ const Header = ({ variant = "home" }: HeaderProps) => {
                 <ChevronDown className={cn("w-4 h-4 transition-transform", isDropdownOpen && "rotate-180")} />
               </button>
               {isDropdownOpen && (
-                <div className="absolute top-full right-0 mt-2 w-44 bg-card rounded-xl shadow-lg border border-border py-2 z-50">
+                <div className="absolute top-full right-0 mt-2 w-60 bg-card rounded-xl shadow-lg border border-border py-2 z-50">
                   {quickLinks.map((link) => (
                     <Link
                       key={link.label}

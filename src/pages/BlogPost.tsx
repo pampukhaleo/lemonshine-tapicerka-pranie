@@ -8,6 +8,7 @@ import SeoSection from '@/components/SeoSection';
 import Footer from '@/components/Footer';
 import NotFound from './NotFound';
 import SEOHead from '@/components/SEOHead';
+import { RichText } from '@/lib/richText';
 
 const BlogPost = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -22,7 +23,7 @@ const BlogPost = () => {
     "@type": "BlogPosting",
     "headline": post.title,
     "description": post.excerpt,
-    "image": `https://lemonshine.pl/${post.mainPicture}`,
+    "image": `https://lemonshine.pl/${post.mainPicture.replace(/^\/+/, '')}`,
     "author": {
       "@type": "Person",
       "name": post.author
@@ -40,6 +41,12 @@ const BlogPost = () => {
       }
     }
   };
+
+  const faqJsonLd = post.faq ? {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": post.faq.map((f) => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
+  } : null;
 
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
@@ -69,22 +76,25 @@ const BlogPost = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead 
-        title={post.title}
-        description={post.excerpt}
-        keywords={`${post.title}, pranie tapicerki, czyszczenie kanap, ${post.category.toLowerCase()}`}
+        title={post.seoTitle || post.title}
+        description={post.seoDescription || post.excerpt}
+        keywords={post.keywords || `${post.title}, pranie tapicerki, czyszczenie kanap, ${post.category.toLowerCase()}`}
         canonical={`/blog/${post.slug}/`}
         ogImage={post.mainPicture}
         ogImageAlt={`${post.title} - Lemonshine`}
         ogType="article"
-        jsonLd={[blogPostingJsonLd, breadcrumbJsonLd]}
+        jsonLd={faqJsonLd ? [blogPostingJsonLd, breadcrumbJsonLd, faqJsonLd] : [blogPostingJsonLd, breadcrumbJsonLd]}
       />
-      <Header variant="klient" />
+      <Header variant={post.faq ? "home" : "klient"} />
       <main className="pt-28 pb-16">
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto">
             {/* Back button */}
             <Button asChild variant="outline" className="mb-8 border-mint-600 text-mint-600 hover:bg-mint-50">
-              <Link to="/blog/">\n                <ArrowLeft className="w-4 h-4 mr-2" />\n                Wróć do bloga\n              </Link>
+              <Link to="/blog/">
+                <ArrowLeft className="w-4 h-4 mr-2" />
+                Wróć do bloga
+              </Link>
             </Button>
 
             {/* Article header */}
@@ -120,7 +130,7 @@ const BlogPost = () => {
 
               {/* Article hero image */ }
               <div className="aspect-video w-full rounded-2xl overflow-hidden shadow-lg mb-5">
-                <img src={`/${ post.mainPicture }`} alt={ post.title }/>
+                <img src={`/${ post.mainPicture.replace(/^\/+/, '') }`} alt={ post.title } className="w-full h-full object-cover"/>
               </div>
 
               {/* Article content */ }
@@ -129,7 +139,7 @@ const BlogPost = () => {
                   if (block.type === 'paragraph') {
                     return (
                       <p key={ index } className="text-lg leading-relaxed text-foreground">
-                        { block.content }
+                        <RichText text={ block.content } />
                       </p>
                     );
                   }
@@ -157,7 +167,7 @@ const BlogPost = () => {
                         }` }>
                           { block.items?.map((item, itemIndex) => (
                             <li key={ itemIndex } className="leading-relaxed">
-                              { item }
+                              <RichText text={ item } />
                             </li>
                           )) }
                         </ListTag>
@@ -170,7 +180,7 @@ const BlogPost = () => {
                       <div key={ index } className="w-full my-8">
                         <div className="aspect-video w-full rounded-2xl overflow-hidden shadow-lg">
                           <img
-                            src={`/${ block.content }`}
+                            src={`/${ block.content.replace(/^\/+/, '') }`}
                             alt={ block.alt || 'Artykuł o czyszczeniu tapicerki' }
                             className="w-full h-full object-cover"
                             onError={ (e) => {
@@ -192,6 +202,20 @@ const BlogPost = () => {
                 }) }
               </div>
 
+              { post.faq && (
+                <section className="mt-12">
+                  <h2 className="text-2xl md:text-3xl font-heading font-bold text-foreground mb-6">Najczęstsze pytania</h2>
+                  <div className="space-y-4 not-prose">
+                    { post.faq.map((f, i) => (
+                      <div key={ i } className="bg-card border border-border rounded-xl p-5">
+                        <h3 className="text-lg font-semibold text-foreground mb-2">{ f.q }</h3>
+                        <p className="text-foreground/80 leading-relaxed">{ f.a }</p>
+                      </div>
+                    )) }
+                  </div>
+                </section>
+              ) }
+
               {/* Article footer */ }
               <div className="border-t border-gray-200 pt-8 mt-12">
                 <div className="flex flex-col sm:flex-row items-center justify-between gap-4">
@@ -199,8 +223,8 @@ const BlogPost = () => {
                     Autor: <span className="font-medium text-foreground">{ post.author }</span>
                   </div>
                   <Button asChild className="hover:opacity-90">
-                    <Link to="/#zamow">
-                      Zamów Pranie Tapicerki
+                    <Link to={ post.ctaLink || '/pranie-tapicerki/#zamow' }>
+                      { post.ctaLabel || 'Zamów Pranie Tapicerki' }
                     </Link>
                   </Button>
                 </div>
@@ -209,7 +233,7 @@ const BlogPost = () => {
           </div>
         </div>
       </main>
-      <SeoSection/>
+      { !post.faq && <SeoSection/> }
       <Footer/>
     </div>
   );

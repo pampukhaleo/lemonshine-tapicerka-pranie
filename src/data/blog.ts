@@ -8,6 +8,8 @@ export interface ContentBlock {
   items?: string[]; // for lists
 }
 
+import extraPosts from './blog-sprzatanie.json';
+
 export interface BlogPost {
   id: number;
   slug: string;
@@ -20,9 +22,15 @@ export interface BlogPost {
   readTime: string;
   content: ContentBlock[];
   mainPicture: string;
+  seoTitle?: string;
+  seoDescription?: string;
+  keywords?: string;
+  ctaLabel?: string;
+  ctaLink?: string;
+  faq?: { q: string; a: string }[];
 }
 
-export const blogPosts: BlogPost[] = [
+const basePosts: BlogPost[] = [
   {
     id: 1,
     slug: 'czy-warto-samemu-prac-tapicerke-meblowa',
@@ -238,3 +246,5 @@ export const blogPosts: BlogPost[] = [
     ]
   }
 ];
+
+export const blogPosts: BlogPost[] = [...(extraPosts as BlogPost[]), ...basePosts];

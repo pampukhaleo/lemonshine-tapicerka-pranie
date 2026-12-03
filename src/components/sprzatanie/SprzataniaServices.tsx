@@ -1,5 +1,6 @@
 import React from 'react';
 import { Button } from '@/components/ui/button';
+import { Link } from 'react-router-dom';
 import biurImg from '@/assets/sprzatanie-biur.webp.asset.json';
 import remontImg from '@/assets/sprzatanie-po-remoncie.webp.asset.json';
 import generalneImg from '@/assets/sprzatanie-generalne.webp.asset.json';
@@ -32,6 +33,7 @@ const SprzataniaServices = () => {
         'Pył z betonu, resztki farby, klej, folia - usuwamy wszystko. Oddajemy lokal gotowy do użytku.',
       img: remontImg.url,
       cta: 'Zapytaj o ofertę',
+      href: '/sprzatanie-po-remoncie-wroclaw/',
     },
   ];
 
@@ -61,12 +63,17 @@ const SprzataniaServices = () => {
                 Stały grafik, stały zespół, stały standard. Przychodzimy, sprzątamy,
                 znikamy - Ty skupiasz się na biznesie.
               </p>
-              <Button
-                onClick={handleScrollToOrder}
-                className="self-start bg-lemon-400 hover:bg-lemon-500 text-foreground font-bold"
-              >
-                Zapytaj o ofertę dla firmy
-              </Button>
+              <div className="flex flex-wrap items-center gap-4">
+                <Button
+                  onClick={handleScrollToOrder}
+                  className="self-start bg-lemon-400 hover:bg-lemon-500 text-foreground font-bold"
+                >
+                  Zapytaj o ofertę dla firmy
+                </Button>
+                <Link to="/sprzatanie-biur-wroclaw/" className="font-semibold text-mint-700 underline underline-offset-2">
+                  Sprzątanie biur Wrocław
+                </Link>
+              </div>
             </div>
           </div>
 
@@ -92,13 +99,20 @@ const SprzataniaServices = () => {
                   <p className="text-sm text-muted-foreground mb-4 flex-1">
                     {s.description}
                   </p>
-                  <Button
-                    onClick={handleScrollToOrder}
-                    size="sm"
-                    className="self-start bg-lemon-400 hover:bg-lemon-500 text-foreground font-bold"
-                  >
-                    {s.cta}
-                  </Button>
+                  <div className="flex flex-wrap items-center gap-4">
+                    <Button
+                      onClick={handleScrollToOrder}
+                      size="sm"
+                      className="self-start bg-lemon-400 hover:bg-lemon-500 text-foreground font-bold"
+                    >
+                      {s.cta}
+                    </Button>
+                    {'href' in s && s.href && (
+                      <Link to={s.href} className="text-sm font-semibold text-mint-700 underline underline-offset-2">
+                        Szczegóły usługi
+                      </Link>
+                    )}
+                  </div>
                 </div>
               </div>
             ))}

@@ -234,11 +234,6 @@ const Klient = () => {
         },
       ],
     },
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.9",
-      reviewCount: "127",
-    },
     logo: {
       "@type": "ImageObject",
       url: "https://lemonshine.pl/lemonshine.png",

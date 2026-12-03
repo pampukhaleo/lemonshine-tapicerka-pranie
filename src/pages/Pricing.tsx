@@ -196,7 +196,7 @@ const Pricing = () => {
         </section>
 
         {/* Order Form */}
-        <OrderForm source="cennik" />
+        <OrderForm source="cennik" title="Zamów usługę" />
 
         {/* FAQ */}
         <section className="py-16 bg-background">

@@ -33,8 +33,8 @@ const BlogIndex = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead 
-        title="Blog o praniu tapicerki – porady i artykuły"
-        description="Praktyczne porady o pielęgnacji tapicerki, usuwaniu plam i czyszczeniu mebli. Dowiedz się więcej o profesjonalnym praniu kanap i foteli."
+        title="Blog Lemonshine: sprzątanie, mycie okien i pranie tapicerki"
+        description="Porady o sprzątaniu mieszkań, myciu okien i praniu tapicerki we Wrocławiu. Ceny, zakres usług, usuwanie plam i dbanie o meble."
         keywords="blog pranie tapicerki, porady czyszczenie kanap, jak usunąć plamy z tapicerki, pielęgnacja mebli tapicerowanych"
         canonical="https://lemonshine.pl/blog/"
         ogType="website"
@@ -45,7 +45,7 @@ const BlogIndex = () => {
         <div className="container mx-auto px-4">
           <div className="text-center space-y-4 mb-12">
             <h1 className="text-3xl md:text-4xl font-heading font-bold text-foreground">
-              Wszystkie Artykuły o Tapicerce
+              Blog o sprzątaniu, myciu okien i praniu tapicerki
             </h1>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
               Praktyczne porady, ciekawostki i wszystko co powinieneś wiedzieć o pielęgnacji tapicerki

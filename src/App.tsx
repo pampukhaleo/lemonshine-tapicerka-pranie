@@ -17,6 +17,7 @@ import NotFound from '@/pages/NotFound';
 import Biznes from '@/pages/Biznes';
 import Outsourcing from '@/pages/Outsourcing';
 import MycieOkien from '@/pages/MycieOkien';
+import { SprzataniePoRemoncie, SprzatanieBiurWroclaw } from '@/pages/UslugaLanding';
 import { blogPosts } from '@/data/blog';
 
 const queryClient = new QueryClient();
@@ -47,6 +48,8 @@ export const routes: RouteRecord[] = [
       { path: 'klient', Component: Klient },
       { path: 'biznes', Component: Biznes },
       { path: 'mycie-okien', Component: MycieOkien },
+      { path: 'sprzatanie-po-remoncie-wroclaw', Component: SprzataniePoRemoncie },
+      { path: 'sprzatanie-biur-wroclaw', Component: SprzatanieBiurWroclaw },
       { path: 'outsourcing', Component: Outsourcing },
       { path: 'cennik', Component: Pricing },
       { path: 'blog', Component: BlogIndex },

@@ -65,12 +65,6 @@ const MycieOkien = () => {
       addressCountry: "PL",
     },
     priceRange: "150-500 PLN",
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.9",
-      reviewCount: "127",
-      bestRating: "5",
-    },
   };
 
   const serviceJsonLd = {
@@ -123,7 +117,7 @@ const MycieOkien = () => {
         <MycieDlaFirm />
         <DlaczegoMycie />
         <NaszeOpinie />
-        <OrderForm source="mycie-okien" />
+        <OrderForm source="mycie-okien" title="Zamów mycie okien" />
         <WindowFAQ />
       </main>
       <Footer />

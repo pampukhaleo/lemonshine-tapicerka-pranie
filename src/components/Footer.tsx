@@ -89,6 +89,16 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/sprzatanie-po-remoncie-wroclaw/" className="hover:text-lemon-400 transition-colors">
+                  Sprzątanie po remoncie
+                </Link>
+              </li>
+              <li>
+                <Link to="/sprzatanie-biur-wroclaw/" className="hover:text-lemon-400 transition-colors">
+                  Sprzątanie biur
+                </Link>
+              </li>
+              <li>
                 <Link to="/cennik/" className="hover:text-lemon-400 transition-colors">
                   Cennik
                 </Link>

@@ -10,7 +10,7 @@ const blogDataPath = path.join(__dirname, '../src/data/blog.ts');
 const blogData = fs.readFileSync(blogDataPath, 'utf8');
 
 // Extract blog posts using regex
-const blogPostsMatch = blogData.match(/export const blogPosts: BlogPost\[\] = \[([\s\S]*?)\];/);
+const blogPostsMatch = blogData.match(/const basePosts: BlogPost\[\] = \[([\s\S]*?)\];/);
 if (!blogPostsMatch) {
   console.error('Could not find blog posts data');
   process.exit(1);
@@ -20,10 +20,14 @@ if (!blogPostsMatch) {
 const slugMatches = [...blogData.matchAll(/slug: '([^']+)'/g)];
 const dateMatches = [...blogData.matchAll(/date: '([^']+)'/g)];
 
-const blogPosts = slugMatches.map((slugMatch, index) => ({
-  slug: slugMatch[1],
-  date: dateMatches[index] ? dateMatches[index][1] : '2024-01-01'
-}));
+const extraPosts = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/blog-sprzatanie.json'), 'utf8'));
+const blogPosts = [
+  ...extraPosts.map((p) => ({ slug: p.slug, date: p.date })),
+  ...slugMatches.map((slugMatch, index) => ({
+    slug: slugMatch[1],
+    date: dateMatches[index] ? dateMatches[index][1] : '2024-01-01'
+  })),
+];
 
 // Get current date in YYYY-MM-DD format
 const getCurrentDate = () => {
@@ -36,8 +40,9 @@ const getCurrentDate = () => {
 const staticPages = [
   { url: '/', lastmod: getCurrentDate(), changefreq: 'weekly', priority: '1.0' },
   { url: '/pranie-tapicerki/', lastmod: getCurrentDate(), changefreq: 'weekly', priority: '0.9' },
-  { url: '/klient/', lastmod: getCurrentDate(), changefreq: 'monthly', priority: '0.7' },
   { url: '/biznes/', lastmod: getCurrentDate(), changefreq: 'monthly', priority: '0.8' },
+  { url: '/sprzatanie-po-remoncie-wroclaw/', lastmod: getCurrentDate(), changefreq: 'monthly', priority: '0.9' },
+  { url: '/sprzatanie-biur-wroclaw/', lastmod: getCurrentDate(), changefreq: 'monthly', priority: '0.9' },
   { url: '/mycie-okien/', lastmod: getCurrentDate(), changefreq: 'monthly', priority: '0.8' },
   { url: '/outsourcing/', lastmod: getCurrentDate(), changefreq: 'monthly', priority: '0.7' },
   { url: '/cennik/', lastmod: getCurrentDate(), changefreq: 'monthly', priority: '0.6' },
@@ -81,5 +86,9 @@ sitemap += `</urlset>`;
 // Write sitemap to public directory
 const sitemapPath = path.join(__dirname, '../public/sitemap.xml');
 fs.writeFileSync(sitemapPath, sitemap);
+
+// Also write into the finished build, so the deployed sitemap matches this build
+const distDir = path.join(__dirname, '../dist');
+if (fs.existsSync(distDir)) fs.writeFileSync(path.join(distDir, 'sitemap.xml'), sitemap);
 
 console.log(`✅ Sitemap generated with ${staticPages.length + blogPosts.length} URLs`);
