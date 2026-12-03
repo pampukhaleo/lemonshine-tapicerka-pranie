@@ -169,7 +169,7 @@ const Home = () => {
                   className="bg-card/80 backdrop-blur-sm border-2 border-mint-600 text-foreground hover:bg-card font-bold text-base md:text-xl px-8 py-4 md:px-16 md:py-7 hover-lift font-[Poppins] h-auto"
                   asChild
                 >
-                  <a href="tel:+48886344660" onClick={() => trackPhoneClick("home_hero")}>
+                  <a href="tel:+48776888428" onClick={() => trackPhoneClick("home_hero")}>
                     <Phone className="w-5 h-5 mr-2" />
                     Zadzwoń teraz
                   </a>
