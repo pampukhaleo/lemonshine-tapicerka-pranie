@@ -48,7 +48,7 @@ const BlogIndex = () => {
               Blog o sprzątaniu, myciu okien i praniu tapicerki
             </h1>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Praktyczne porady, ciekawostki i wszystko co powinieneś wiedzieć o pielęgnacji tapicerki
+              Ceny, zakres usług i porady o sprzątaniu, myciu okien i praniu tapicerki we Wrocławiu
             </p>
             <Button asChild variant="outline" className="border-mint-600 text-mint-600 hover:bg-mint-60">
               <Link to="/">
