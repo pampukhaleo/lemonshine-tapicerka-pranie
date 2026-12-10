@@ -34,10 +34,10 @@ const images: Record<string, string> = {
   "sprzatanie-biur": biurImg.url,
 };
 
-const UslugaLanding = ({ id }: { id: keyof typeof landings }) => {
-  const l = landings[id] as Landing;
+const UslugaLanding = ({ id }: { id: string }) => {
+  const l = (landings as Record<string, Landing>)[id];
   const url = `https://lemonshine.pl${l.path}`;
-  const img = images[l.image];
+  const img = images[l.image] ?? l.image;
 
   const jsonLd = [
     {

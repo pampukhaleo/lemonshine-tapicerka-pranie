@@ -5,29 +5,9 @@ import { fileURLToPath } from 'url';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-// Read blog data
-const blogDataPath = path.join(__dirname, '../src/data/blog.ts');
-const blogData = fs.readFileSync(blogDataPath, 'utf8');
-
-// Extract blog posts using regex
-const blogPostsMatch = blogData.match(/const basePosts: BlogPost\[\] = \[([\s\S]*?)\];/);
-if (!blogPostsMatch) {
-  console.error('Could not find blog posts data');
-  process.exit(1);
-}
-
-// Extract slug and date information
-const slugMatches = [...blogData.matchAll(/slug: '([^']+)'/g)];
-const dateMatches = [...blogData.matchAll(/date: '([^']+)'/g)];
-
-const extraPosts = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/blog-sprzatanie.json'), 'utf8'));
-const blogPosts = [
-  ...extraPosts.map((p) => ({ slug: p.slug, date: p.date })),
-  ...slugMatches.map((slugMatch, index) => ({
-    slug: slugMatch[1],
-    date: dateMatches[index] ? dateMatches[index][1] : '2024-01-01'
-  })),
-];
+const readJson = (f) => JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/', f), 'utf8'));
+const blogPosts = readJson('blog.json').map((p) => ({ slug: p.slug, date: p.date }));
+const landings = readJson('landings.json');
 
 // Get current date in YYYY-MM-DD format
 const getCurrentDate = () => {
@@ -41,8 +21,7 @@ const staticPages = [
   { url: '/', lastmod: getCurrentDate(), changefreq: 'weekly', priority: '1.0' },
   { url: '/pranie-tapicerki/', lastmod: getCurrentDate(), changefreq: 'weekly', priority: '0.9' },
   { url: '/biznes/', lastmod: getCurrentDate(), changefreq: 'monthly', priority: '0.8' },
-  { url: '/sprzatanie-po-remoncie-wroclaw/', lastmod: getCurrentDate(), changefreq: 'monthly', priority: '0.9' },
-  { url: '/sprzatanie-biur-wroclaw/', lastmod: getCurrentDate(), changefreq: 'monthly', priority: '0.9' },
+  ...Object.keys(landings).map((id) => ({ url: `/${id}/`, lastmod: getCurrentDate(), changefreq: 'monthly', priority: '0.9' })),
   { url: '/mycie-okien/', lastmod: getCurrentDate(), changefreq: 'monthly', priority: '0.8' },
   { url: '/outsourcing/', lastmod: getCurrentDate(), changefreq: 'monthly', priority: '0.7' },
   { url: '/cennik/', lastmod: getCurrentDate(), changefreq: 'monthly', priority: '0.6' },

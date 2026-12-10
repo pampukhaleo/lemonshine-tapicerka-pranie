@@ -17,7 +17,8 @@ import NotFound from '@/pages/NotFound';
 import Biznes from '@/pages/Biznes';
 import Outsourcing from '@/pages/Outsourcing';
 import MycieOkien from '@/pages/MycieOkien';
-import { SprzataniePoRemoncie, SprzatanieBiurWroclaw } from '@/pages/UslugaLanding';
+import UslugaLanding from '@/pages/UslugaLanding';
+import landings from '@/data/landings.json';
 import { blogPosts } from '@/data/blog';
 
 const queryClient = new QueryClient();
@@ -48,8 +49,7 @@ export const routes: RouteRecord[] = [
       { path: 'klient', Component: Klient },
       { path: 'biznes', Component: Biznes },
       { path: 'mycie-okien', Component: MycieOkien },
-      { path: 'sprzatanie-po-remoncie-wroclaw', Component: SprzataniePoRemoncie },
-      { path: 'sprzatanie-biur-wroclaw', Component: SprzatanieBiurWroclaw },
+      ...Object.keys(landings).map((id) => ({ path: id, element: <UslugaLanding id={id} /> })),
       { path: 'outsourcing', Component: Outsourcing },
       { path: 'cennik', Component: Pricing },
       { path: 'blog', Component: BlogIndex },
