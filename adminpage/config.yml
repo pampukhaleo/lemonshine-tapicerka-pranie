@@ -1,0 +1,182 @@
+# CMS LemonShine (Sveltia CMS). Logowanie: "Sign In Using Access Token" z tokenem GitHub do repo strony.
+# Zapis = commit na main. Na stronę wchodzi po Publish w Lovable.
+backend:
+  name: github
+  repo: pampukhaleo/lemonshine-tapicerka-pranie
+  branch: main
+  commit_messages:
+    create: "CMS: nowa strona {{collection}} {{slug}}"
+    update: "CMS: zmiana {{collection}} {{slug}}"
+    delete: "CMS: usunięcie {{collection}} {{slug}}"
+    uploadMedia: "CMS: zdjęcie {{path}}"
+    deleteMedia: "CMS: usunięcie zdjęcia {{path}}"
+site_url: https://lemonshine.pl
+display_url: https://lemonshine.pl
+media_folder: public/uploads
+public_folder: /uploads
+
+collections:
+  - name: podstrony
+    label: Podstrony usług
+    label_singular: Podstrona
+    description: "Każda pozycja to podstrona lemonshine.pl/<adres>/. Nowa pojawia się sama w menu mapy strony."
+    folder: src/content/podstrony
+    extension: json
+    format: json
+    create: true
+    delete: true
+    identifier_field: slug
+    slug: "{{slug}}"
+    summary: "{{h1}}  /{{slug}}/"
+    preview_path: "/{{slug}}/"
+    fields:
+      - { name: slug, label: "Adres (małe litery i myślniki)", widget: string, pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "tylko małe litery, cyfry i myślniki"] }
+      - { name: draft, label: "Szkic (nie pokazuj na stronie)", widget: boolean, required: false, default: false }
+      - { name: h1, label: "Nagłówek H1", widget: string }
+      - { name: lead, label: "Wstęp pod H1", widget: text }
+      - { name: seoTitle, label: "Tytuł w Google", widget: string }
+      - { name: description, label: "Opis w Google", widget: text }
+      - { name: fraza, label: "Fraza SEO", widget: string, required: false }
+      - { name: breadcrumb, label: "Okruszek", widget: string }
+      - { name: serviceType, label: "Rodzaj usługi", widget: string }
+      - { name: source, label: "Źródło formularza (do pomiaru)", widget: string }
+      - { name: image, label: "Zdjęcie", widget: image }
+      - { name: imageAlt, label: "Opis zdjęcia (alt)", widget: string }
+      - { name: formTitle, label: "Tytuł formularza", widget: string }
+      - name: sections
+        label: Sekcje treści
+        label_singular: Sekcja
+        widget: list
+        summary: "{{h2}}"
+        fields:
+          - { name: h2, label: "Nagłówek H2", widget: string, required: false }
+          - { name: paragraphs, label: "Akapity (**pogrubienie**, [link](/adres/))", widget: list, required: false, field: { name: p, label: Akapit, widget: text } }
+          - { name: list, label: "Lista punktów", widget: list, required: false, field: { name: li, label: Punkt, widget: string } }
+          - { name: ordered, label: "Lista numerowana", widget: boolean, required: false, default: false }
+      - name: faq
+        label: Pytania i odpowiedzi
+        label_singular: Pytanie
+        widget: list
+        summary: "{{q}}"
+        fields:
+          - { name: q, label: Pytanie, widget: string }
+          - { name: a, label: Odpowiedź, widget: text }
+
+  - name: blog
+    label: Blog
+    label_singular: Wpis
+    folder: src/content/blog
+    extension: json
+    format: json
+    create: true
+    delete: true
+    identifier_field: slug
+    slug: "{{slug}}"
+    summary: "{{title}}  ({{date}})"
+    sortable_fields: [date, title]
+    preview_path: "/blog/{{slug}}/"
+    fields:
+      - { name: slug, label: "Adres wpisu (małe litery i myślniki)", widget: string, pattern: ['^[a-z0-9]+(-[a-z0-9]+)*$', "tylko małe litery, cyfry i myślniki"] }
+      - { name: draft, label: "Szkic (nie pokazuj na stronie)", widget: boolean, required: false, default: false }
+      - { name: id, label: "Numer wpisu", widget: number, value_type: int }
+      - { name: title, label: Tytuł, widget: string }
+      - { name: subtitle, label: Podtytuł, widget: string, required: false }
+      - { name: excerpt, label: Zajawka, widget: text }
+      - { name: date, label: "Data", widget: datetime, time_format: false, date_format: "YYYY-MM-DD", format: "YYYY-MM-DD" }
+      - { name: author, label: Autor, widget: string, default: "Ekspert Lemonshine" }
+      - { name: category, label: Kategoria, widget: string }
+      - { name: readTime, label: "Czas czytania", widget: string, default: "5 min" }
+      - { name: mainPicture, label: "Zdjęcie główne", widget: image }
+      - { name: seoTitle, label: "Tytuł w Google", widget: string, required: false }
+      - { name: seoDescription, label: "Opis w Google", widget: text, required: false }
+      - { name: keywords, label: "Słowa kluczowe", widget: string, required: false }
+      - { name: fraza, label: "Fraza SEO", widget: string, required: false }
+      - { name: ctaLabel, label: "Przycisk: tekst", widget: string, required: false }
+      - { name: ctaLink, label: "Przycisk: link", widget: string, required: false }
+      - name: content
+        label: Treść
+        label_singular: Blok
+        widget: list
+        summary: "{{type}}: {{content}}"
+        fields:
+          - { name: type, label: "Rodzaj bloku", widget: select, options: [{ label: Akapit, value: paragraph }, { label: Nagłówek, value: heading }, { label: Zdjęcie, value: image }, { label: Lista, value: list }], default: paragraph }
+          - { name: content, label: "Tekst (dla zdjęcia adres pliku)", widget: text, required: false }
+          - { name: level, label: "Poziom nagłówka (2 albo 3)", widget: number, value_type: int, required: false }
+          - { name: alt, label: "Opis zdjęcia (alt)", widget: string, required: false }
+          - { name: caption, label: "Podpis zdjęcia", widget: string, required: false }
+          - { name: listType, label: "Rodzaj listy", widget: select, options: [{ label: Punkty, value: unordered }, { label: Numerowana, value: ordered }], required: false }
+          - { name: items, label: "Punkty listy", widget: list, required: false, field: { name: li, label: Punkt, widget: string } }
+      - name: faq
+        label: Pytania i odpowiedzi
+        label_singular: Pytanie
+        widget: list
+        required: false
+        summary: "{{q}}"
+        fields:
+          - { name: q, label: Pytanie, widget: string }
+          - { name: a, label: Odpowiedź, widget: text }
+
+  - name: cennik
+    label: Cennik
+    files:
+      - name: cennik
+        label: Cennik (tapicerka, sprzątanie, okna)
+        file: src/data/pricing.json
+        format: json
+        fields:
+          - name: pricingItems
+            label: Pranie tapicerki
+            label_singular: Pozycja
+            widget: list
+            summary: "{{name}}: {{price}}"
+            fields:
+              - { name: name, label: Nazwa, widget: string }
+              - { name: subtitle, label: Dopisek, widget: string, required: false }
+              - { name: price, label: Cena, widget: string }
+              - { name: image, label: Zdjęcie, widget: image }
+              - { name: popular, label: Popularne, widget: boolean, default: false }
+          - name: cleaningPricingItems
+            label: Sprzątanie
+            label_singular: Pozycja
+            widget: list
+            summary: "{{name}}: {{price}}"
+            fields:
+              - { name: name, label: Nazwa, widget: string }
+              - { name: subtitle, label: Dopisek, widget: string, required: false }
+              - { name: price, label: Cena, widget: string }
+              - { name: image, label: Zdjęcie, widget: image }
+              - { name: popular, label: Popularne, widget: boolean, default: false }
+          - name: windowPricingItems
+            label: Mycie okien
+            label_singular: Pozycja
+            widget: list
+            summary: "{{name}}: {{price}}"
+            fields:
+              - { name: name, label: Nazwa, widget: string }
+              - { name: subtitle, label: Dopisek, widget: string, required: false }
+              - { name: price, label: Cena, widget: string }
+              - { name: image, label: Zdjęcie, widget: image }
+              - { name: popular, label: Popularne, widget: boolean, default: false }
+      - name: kalkulator
+        label: Kalkulator sprzątania mieszkań
+        file: src/data/cleaning-pricing.json
+        format: json
+        fields:
+          - name: apartmentPlans
+            label: Mieszkania
+            widget: list
+            summary: "{{title}}: {{basePrice}} zł"
+            fields:
+              - { name: id, label: ID, widget: string }
+              - { name: title, label: Nazwa, widget: string }
+              - { name: basePrice, label: "Cena bazowa (zł)", widget: number, value_type: float }
+              - { name: description, label: Opis, widget: text }
+          - name: frequencyTabs
+            label: Częstotliwość i rabaty
+            widget: list
+            summary: "{{label}}"
+            fields:
+              - { name: id, label: ID, widget: string }
+              - { name: label, label: Nazwa, widget: string }
+              - { name: discount, label: "Rabat (0.2 = 20%)", widget: number, value_type: float }
+              - { name: badge, label: Plakietka, widget: string, required: false }

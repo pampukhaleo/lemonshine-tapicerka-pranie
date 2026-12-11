@@ -1,0 +1,23 @@
+{
+  "_client-v4lF281l.js": {
+    "file": "assets/client-v4lF281l.js",
+    "name": "client",
+    "isDynamicEntry": true,
+    "imports": [
+      "index.html"
+    ]
+  },
+  "index.html": {
+    "file": "assets/app-Cy8w6Ss6.js",
+    "name": "app",
+    "src": "index.html",
+    "isEntry": true,
+    "dynamicImports": [
+      "_client-v4lF281l.js",
+      "_client-v4lF281l.js"
+    ],
+    "css": [
+      "assets/app-DUAi-K40.css"
+    ]
+  }
+}
