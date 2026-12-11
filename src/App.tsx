@@ -18,7 +18,7 @@ import Biznes from '@/pages/Biznes';
 import Outsourcing from '@/pages/Outsourcing';
 import MycieOkien from '@/pages/MycieOkien';
 import UslugaLanding from '@/pages/UslugaLanding';
-import landings from '@/data/landings.json';
+import landings from '@/data/landings';
 import { blogPosts } from '@/data/blog';
 
 const queryClient = new QueryClient();

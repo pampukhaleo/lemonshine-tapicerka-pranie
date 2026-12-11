@@ -6,8 +6,10 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const readJson = (f) => JSON.parse(fs.readFileSync(path.join(__dirname, '../src/data/', f), 'utf8'));
-const blogPosts = readJson('blog.json').map((p) => ({ slug: p.slug, date: p.date }));
-const landings = readJson('landings.json');
+const czytajKatalog = (k) => fs.readdirSync(path.join(__dirname, '../src/content/', k)).filter((f) => f.endsWith('.json'))
+  .map((f) => JSON.parse(fs.readFileSync(path.join(__dirname, '../src/content/', k, f), 'utf8'))).filter((d) => d.slug && !d.draft);
+const blogPosts = czytajKatalog('blog').map((p) => ({ slug: p.slug, date: p.date }));
+const landings = Object.fromEntries(czytajKatalog('podstrony').map((d) => [d.slug, d]));
 
 // Get current date in YYYY-MM-DD format
 const getCurrentDate = () => {

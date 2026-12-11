@@ -8,7 +8,7 @@ import NaszeOpinie from "@/components/shared/NaszeOpinie";
 import { Button } from "@/components/ui/button";
 import { RichText } from "@/lib/richText";
 import { trackPhoneClick } from "@/lib/analytics";
-import landings from "@/data/landings.json";
+import landings from "@/data/landings";
 import remontImg from "@/assets/sprzatanie-po-remoncie.webp.asset.json";
 import biurImg from "@/assets/sprzatanie-biur.webp.asset.json";
 
