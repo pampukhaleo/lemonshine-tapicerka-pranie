@@ -1,0 +1,29 @@
+# Każdy zapis na main (też z CMS /adminpage/) buduje stronę i wrzuca ją na gałąź gh-pages (GitHub Pages, lemonshine.pl).
+name: Publikacja strony
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publikacja
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --legacy-peer-deps --no-audit --no-fund
+      - run: npm run build
+      - run: touch dist/.nojekyll && echo lemonshine.pl > dist/CNAME
+      - uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: gh-pages
+          cname: lemonshine.pl
+          commit_message: "Publikacja ${{ github.sha }}"
