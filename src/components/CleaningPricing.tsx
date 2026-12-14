@@ -1,10 +1,12 @@
 import React, { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import { frequencyTabs, apartmentPlans, calculatePrice } from '@/data/cleaning-pricing';
+import { calculatePrice } from '@/data/cleaning-pricing';
+import { useCleaningPricing } from '@/lib/cms';
 import { cn } from '@/lib/utils';
 
 const CleaningPricing = ({ showHeading = true, className }: { showHeading?: boolean, className?: string }) => {
+  const { frequencyTabs, apartmentPlans } = useCleaningPricing();
   const [selectedFrequency, setSelectedFrequency] = useState('weekly');
 
   const currentTab = frequencyTabs.find(t => t.id === selectedFrequency)!;

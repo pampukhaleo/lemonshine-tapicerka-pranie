@@ -4,13 +4,14 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Calendar, ArrowRight, User, ArrowLeft } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { blogPosts } from '@/data/blog';
+import { useBlogPosts } from '@/lib/cms';
 import Header from '@/components/Header';
 import SeoSection from '@/components/SeoSection';
 import Footer from '@/components/Footer';
 import SEOHead from '@/components/SEOHead';
 
 const BlogIndex = () => {
+  const blogPosts = useBlogPosts();
   const breadcrumbJsonLd = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",

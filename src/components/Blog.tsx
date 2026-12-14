@@ -4,9 +4,10 @@ import { Card, CardContent, CardFooter, CardHeader, CardTitle } from '@/componen
 import { Button } from '@/components/ui/button';
 import { Calendar, ArrowRight, User } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { blogPosts } from '@/data/blog';
+import { useBlogPosts } from '@/lib/cms';
 
 const Blog = () => {
+  const blogPosts = useBlogPosts();
   return (
     <section id="blog" className="py-16 bg-background">
       <div className="container mx-auto px-4">

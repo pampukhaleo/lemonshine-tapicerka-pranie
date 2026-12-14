@@ -8,6 +8,7 @@ import { Checkbox } from "@/components/ui/checkbox";
 import { Phone, Mail, MapPin, Clock } from "lucide-react";
 import { toast } from "sonner";
 import { supabase } from "@/integrations/supabase/client";
+import { CMS_URL, CMS_KEY } from "@/lib/cms";
 import { trackFormSubmission, trackConversion, trackPhoneClick } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
 
@@ -63,6 +64,25 @@ const OrderForm = ({ source = "website", title = "Zamów pranie", className }: O
       }
 
       console.log("Lead created successfully, id:", leadId);
+
+      // kopia zgłoszenia do panelu lemonshine.pl/adminpage
+      try {
+        const qs = new URLSearchParams(window.location.search);
+        const utm: Record<string, string> = {};
+        for (const k of ["utm_source", "utm_medium", "utm_campaign", "gclid", "fbclid"]) { const v = qs.get(k); if (v) utm[k] = v; }
+        fetch(`${CMS_URL}/rest/v1/leady`, {
+          method: "POST",
+          headers: { apikey: CMS_KEY, Authorization: `Bearer ${CMS_KEY}`, "Content-Type": "application/json", Prefer: "return=minimal" },
+          body: JSON.stringify({
+            zrodlo: "formularz", zewn_id: leadId, usluga: source || null, imie: formData.name, telefon: formData.phone,
+            termin: [formData.date, formData.time].filter(Boolean).join(" ") || null,
+            wiadomosc: [formData.address, formData.city, formData.description].filter(Boolean).join(", ") || null,
+            strona: window.location.pathname, utm: Object.keys(utm).length ? utm : null,
+            kampania: utm.gclid ? "Google Ads" : utm.fbclid ? "Facebook" : utm.utm_campaign || null,
+          }),
+          keepalive: true,
+        }).catch(() => {});
+      } catch { /* panel nie blokuje formularza */ }
 
       const sendNotification = async (retryCount = 0) => {
         try {

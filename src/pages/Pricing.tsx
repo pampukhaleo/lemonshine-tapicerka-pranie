@@ -10,7 +10,8 @@ import SEOHead from '@/components/SEOHead';
 import OrderForm from '@/components/OrderForm';
 import FAQ from '@/components/FAQ';
 import CleaningPricing from '@/components/CleaningPricing';
-import { pricingItems, cleaningPricingItems, windowPricingItems, PricingItem } from '@/data/pricing';
+import type { PricingItem } from '@/data/pricing';
+import { usePricing } from '@/lib/cms';
 import { Ruler, Sparkles, ClipboardList, MapPin } from 'lucide-react';
 
 const tabs = [
@@ -24,11 +25,6 @@ type PricingTab = typeof tabs[number]['id'];
 const isPricingTab = (tab: string | null): tab is PricingTab =>
   tabs.some((pricingTab) => pricingTab.id === tab);
 
-const tabData: Record<PricingTab, PricingItem[]> = {
-  cleaning: cleaningPricingItems,
-  upholstery: pricingItems,
-  windows: windowPricingItems,
-};
 
 const priceFactors = [
   { icon: Ruler, title: 'Wielkość powierzchni', description: 'Cena zależy od metrażu mieszkania lub liczby mebli do czyszczenia.' },
@@ -38,6 +34,8 @@ const priceFactors = [
 ];
 
 const Pricing = () => {
+  const { pricingItems, cleaningPricingItems, windowPricingItems } = usePricing() as { pricingItems: PricingItem[]; cleaningPricingItems: PricingItem[]; windowPricingItems: PricingItem[] };
+  const tabData: Record<PricingTab, PricingItem[]> = { cleaning: cleaningPricingItems, upholstery: pricingItems, windows: windowPricingItems };
   const [searchParams, setSearchParams] = useSearchParams();
   const initialTab = searchParams.get('tab');
   const [activeTab, setActiveTab] = useState<PricingTab>(isPricingTab(initialTab) ? initialTab : 'cleaning');

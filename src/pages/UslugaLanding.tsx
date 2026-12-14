@@ -8,7 +8,8 @@ import NaszeOpinie from "@/components/shared/NaszeOpinie";
 import { Button } from "@/components/ui/button";
 import { RichText } from "@/lib/richText";
 import { trackPhoneClick } from "@/lib/analytics";
-import landings from "@/data/landings";
+import { useLandings, useCmsGotowe } from "@/lib/cms";
+import NotFound from "./NotFound";
 import remontImg from "@/assets/sprzatanie-po-remoncie.webp.asset.json";
 import biurImg from "@/assets/sprzatanie-biur.webp.asset.json";
 
@@ -35,7 +36,10 @@ const images: Record<string, string> = {
 };
 
 const UslugaLanding = ({ id }: { id: string }) => {
+  const landings = useLandings();
+  const gotowe = useCmsGotowe();
   const l = (landings as Record<string, Landing>)[id];
+  if (!l) return gotowe ? <NotFound /> : null;
   const url = `https://lemonshine.pl${l.path}`;
   const img = images[l.image] ?? l.image;
 

@@ -2,7 +2,7 @@ import React from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { Calendar, User, ArrowLeft, Clock } from 'lucide-react';
-import { blogPosts } from '@/data/blog';
+import { useBlogPosts, useCmsGotowe } from '@/lib/cms';
 import Header from '@/components/Header';
 import SeoSection from '@/components/SeoSection';
 import Footer from '@/components/Footer';
@@ -12,9 +12,12 @@ import { RichText } from '@/lib/richText';
 
 const BlogPost = () => {
   const { slug } = useParams<{ slug: string }>();
+  const blogPosts = useBlogPosts();
+  const gotowe = useCmsGotowe();
   const post = blogPosts.find(post => post.slug === slug);
 
   if (!post) {
+    if (!gotowe) return null;
     return <NotFound />;
   }
 

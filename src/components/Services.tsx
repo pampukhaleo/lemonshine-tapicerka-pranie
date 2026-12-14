@@ -3,9 +3,10 @@ import React from 'react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Link } from 'react-router-dom';
-import { pricingItems } from '@/data/pricing';
+import { usePricing } from '@/lib/cms';
 
 const Services = () => {
+  const { pricingItems } = usePricing();
   const popularItems = pricingItems.filter(item => item.popular).slice(0, 4);
 
   const handleOrderClick = () => {

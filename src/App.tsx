@@ -20,6 +20,8 @@ import MycieOkien from '@/pages/MycieOkien';
 import UslugaLanding from '@/pages/UslugaLanding';
 import landings from '@/data/landings';
 import { blogPosts } from '@/data/blog';
+import { CmsProvider } from '@/lib/cms';
+import CmsTrasa from '@/pages/CmsTrasa';
 
 const queryClient = new QueryClient();
 
@@ -29,6 +31,7 @@ const RootLayout = () => {
   }, []);
 
   return (
+    <CmsProvider>
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <ScrollToTop />
@@ -36,6 +39,7 @@ const RootLayout = () => {
         <Toaster />
       </TooltipProvider>
     </QueryClientProvider>
+    </CmsProvider>
   );
 };
 
@@ -59,7 +63,7 @@ export const routes: RouteRecord[] = [
         getStaticPaths: () => blogPosts.map((p) => `blog/${p.slug}`),
       },
       { path: 'polityka-prywatnosci', Component: PrivacyPolicy },
-      { path: '*', Component: NotFound },
+      { path: '*', Component: CmsTrasa },
     ],
   },
 ];
