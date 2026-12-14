@@ -11,7 +11,7 @@
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-before-after-slider-component/dist/build.js?commonjs-module": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/cjs/react-dom.production.min.js?commonjs-exports": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/client.js?commonjs-exports": [
-    "/assets/client-v4lF281l.js"
+    "/assets/client-D7Nii45f.js"
   ],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/index.js?commonjs-module": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react/cjs/react-jsx-runtime.production.min.js?commonjs-exports": [],
@@ -183,7 +183,7 @@
   "node_modules/react-before-after-slider-component/dist/build.js": [],
   "node_modules/react-dom/cjs/react-dom.production.min.js": [],
   "node_modules/react-dom/client.js": [
-    "/assets/client-v4lF281l.js"
+    "/assets/client-D7Nii45f.js"
   ],
   "node_modules/react-dom/index.js": [],
   "node_modules/react-fast-compare/index.js": [],
@@ -280,10 +280,10 @@
   "src/data/cleaning-pricing.ts": [],
   "src/data/landings.ts": [],
   "src/data/pricing.json": [],
-  "src/data/pricing.ts": [],
   "src/index.css": [],
   "src/integrations/supabase/client.ts": [],
   "src/lib/analytics.ts": [],
+  "src/lib/cms.tsx": [],
   "src/lib/cookieConsent.ts": [],
   "src/lib/richText.tsx": [],
   "src/lib/utils.ts": [],
@@ -291,6 +291,7 @@
   "src/pages/Biznes.tsx": [],
   "src/pages/BlogIndex.tsx": [],
   "src/pages/BlogPost.tsx": [],
+  "src/pages/CmsTrasa.tsx": [],
   "src/pages/Home.tsx": [],
   "src/pages/Klient.tsx": [],
   "src/pages/MycieOkien.tsx": [],
