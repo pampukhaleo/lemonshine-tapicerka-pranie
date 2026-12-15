@@ -1,3 +1,4 @@
+import SekcjeZPanelu from "@/components/shared/SekcjeZPanelu";
 import React from "react";
 import { Separator } from "@/components/ui/separator";
 import { Phone, Mail, MapPin, Clock, Facebook, Instagram } from "lucide-react";
@@ -7,6 +8,8 @@ import { showCookiePreferences } from "@/lib/cookieConsent";
 
 const Footer = () => {
   return (
+    <>
+    <SekcjeZPanelu />
     <footer id="kontakt" className="bg-foreground text-background">
       <div className="container mx-auto px-4 py-16">
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -188,6 +191,7 @@ const Footer = () => {
         </div>
       </div>
     </footer>
+    </>
   );
 };
 

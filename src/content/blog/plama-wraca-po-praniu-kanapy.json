@@ -1,13 +1,9 @@
 {
   "id": 2,
+  "date": "2024-01-18",
   "slug": "plama-wraca-po-praniu-kanapy",
   "title": "Plama wraca po praniu kanapy? Najczęstsze przyczyny",
-  "excerpt": "Dlaczego plamy powracają po samodzielnym czyszczeniu tapicerki? Poznaj główne przyczyny tego zjawiska i sposoby zapobiegania.",
   "author": "Ekspert Lemonshine",
-  "date": "2024-01-18",
-  "category": "Problemy",
-  "readTime": "8 min",
-  "mainPicture": "/Plama_wraca_po_praniu_kanapy_Najczestsze_przyczyny.jpg",
   "content": [
     {
       "type": "paragraph",
@@ -15,8 +11,8 @@
     },
     {
       "type": "heading",
-      "content": "1. Resztki brudu i detergentu w głębi materiału",
-      "level": 2
+      "level": 2,
+      "content": "1. Resztki brudu i detergentu w głębi materiału"
     },
     {
       "type": "paragraph",
@@ -24,8 +20,8 @@
     },
     {
       "type": "heading",
-      "content": "2. Zbyt duża ilość wody",
-      "level": 2
+      "level": 2,
+      "content": "2. Zbyt duża ilość wody"
     },
     {
       "type": "paragraph",
@@ -33,8 +29,8 @@
     },
     {
       "type": "heading",
-      "content": "3. Tłuste i trudne plamy",
-      "level": 2
+      "level": 2,
+      "content": "3. Tłuste i trudne plamy"
     },
     {
       "type": "paragraph",
@@ -42,8 +38,8 @@
     },
     {
       "type": "heading",
-      "content": "4. Nieodpowiednia chemia czyszcząca",
-      "level": 2
+      "level": 2,
+      "content": "4. Nieodpowiednia chemia czyszcząca"
     },
     {
       "type": "paragraph",
@@ -51,8 +47,8 @@
     },
     {
       "type": "heading",
-      "content": "5. Zbyt wolne schnięcie tapicerki",
-      "level": 2
+      "level": 2,
+      "content": "5. Zbyt wolne schnięcie tapicerki"
     },
     {
       "type": "paragraph",
@@ -60,19 +56,23 @@
     },
     {
       "type": "heading",
-      "content": "Jak zapobiec powracaniu plam?",
-      "level": 2
+      "level": 2,
+      "content": "Jak zapobiec powracaniu plam?"
     },
     {
       "type": "list",
-      "content": "Sposoby zapobiegania powracaniu plam",
-      "listType": "unordered",
       "items": [
         "Stosować profesjonalne metody ekstrakcyjne – odsysanie brudu i chemii w tym samym czasie",
         "Nie używać nadmiernej ilości wody – pranie powinno być kontrolowane i precyzyjne",
         "Dobierać odpowiednie środki do rodzaju plamy – inne działają na tłuszcz, inne na barwniki czy kawę",
         "Zapewnić szybkie schnięcie – np. poprzez wietrzenie pomieszczenia, użycie osuszacza lub nawiewu"
-      ]
+      ],
+      "content": "Sposoby zapobiegania powracaniu plam",
+      "listType": "unordered"
     }
-  ]
+  ],
+  "excerpt": "Dlaczego plamy powracają po samodzielnym czyszczeniu tapicerki? Poznaj główne przyczyny tego zjawiska i sposoby zapobiegania.",
+  "category": "Problemy",
+  "readTime": "8 min",
+  "mainPicture": "/Plama_wraca_po_praniu_kanapy_Najczestsze_przyczyny.jpg"
 }

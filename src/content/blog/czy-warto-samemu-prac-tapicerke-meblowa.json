@@ -1,24 +1,19 @@
 {
   "id": 1,
+  "date": "2024-01-20",
   "slug": "czy-warto-samemu-prac-tapicerke-meblowa",
   "title": "Czy warto samemu prać tapicerkę meblową?",
-  "subtitle": "Domowe sposoby kontra profesjonalne czyszczenie – sprawdź, co naprawdę działa.",
-  "excerpt": "Wiele osób próbuje radzić sobie samemu z czyszczeniem tapicerki. Sprawdź, kiedy domowe metody mają sens, a kiedy lepiej zaufać profesjonalistom.",
   "author": "Ekspert Lemonshine",
-  "date": "2024-01-20",
-  "category": "Porady",
-  "readTime": "6 min",
-  "mainPicture": "/Czy_warto_samemu_prac_tapicerke_meblowa.jpg",
   "content": [
     {
       "type": "paragraph",
       "content": "Wiele osób próbuje radzić sobie samemu - trochę wody, płyn do naczyń, soda albo wynajęty odkurzacz piorący. Przy świeżych plamach to działa - jeśli rozleje się kawa czy sok, szybka reakcja w domu potrafi lekko oświetlić plamę - ale nie zawsze ostatecznie usunąć."
     },
     {
-      "type": "image",
-      "content": "/blogPic/cup.jpg",
       "alt": "Porównanie efektów domowego i profesjonalnego czyszczenia tapicerki",
-      "caption": "Różnica między domowym a profesjonalnym czyszczeniem"
+      "type": "image",
+      "caption": "Różnica między domowym a profesjonalnym czyszczeniem",
+      "content": "/blogPic/cup.jpg"
     },
     {
       "type": "paragraph",
@@ -29,10 +24,10 @@
       "content": "Do tego dochodzi czas schnięcia. Po domowym czyszczeniu sofa bywa mokra nawet dwa dni, co sprzyja stęchliźnie."
     },
     {
-      "type": "image",
-      "content": "/blogPic/divan.jpg",
       "alt": "Mokra tapicerka po domowym czyszczeniu",
-      "caption": "Tapicerka po domowym czyszczeniu może być mokra przez długi czas"
+      "type": "image",
+      "caption": "Tapicerka po domowym czyszczeniu może być mokra przez długi czas",
+      "content": "/blogPic/divan.jpg"
     },
     {
       "type": "paragraph",
@@ -42,5 +37,10 @@
       "type": "paragraph",
       "content": "Jeśli plama jest stara, materiał intensywnie pachnie albo mebel jest delikatny - warto oddać go w ręce fachowców. Profesjonalne pranie usuwa brud i zapachy głęboko w tkaninie, a kanapa po czyszczeniu zostaje sucha. Efekt utrzymuje się znacznie dłużej niż po domowych metodach."
     }
-  ]
+  ],
+  "excerpt": "Wiele osób próbuje radzić sobie samemu z czyszczeniem tapicerki. Sprawdź, kiedy domowe metody mają sens, a kiedy lepiej zaufać profesjonalistom.",
+  "category": "Porady",
+  "readTime": "6 min",
+  "subtitle": "Domowe sposoby kontra profesjonalne czyszczenie – sprawdź, co naprawdę działa.",
+  "mainPicture": "/Czy_warto_samemu_prac_tapicerke_meblowa.jpg"
 }

@@ -2,27 +2,27 @@
   "frequencyTabs": [
     {
       "id": "weekly",
+      "badge": "-20%",
       "label": "Raz w tygodniu",
-      "discount": 0.2,
-      "badge": "-20%"
+      "discount": 0.2
     },
     {
       "id": "biweekly",
+      "badge": "-15%",
       "label": "Raz na dwa tygodnie",
-      "discount": 0.15,
-      "badge": "-15%"
+      "discount": 0.15
     },
     {
       "id": "monthly",
+      "badge": "-10%",
       "label": "Raz na miesiąc",
-      "discount": 0.1,
-      "badge": "-10%"
+      "discount": 0.1
     },
     {
       "id": "once",
+      "badge": null,
       "label": "Jednorazowo",
-      "discount": 0,
-      "badge": null
+      "discount": 0
     }
   ],
   "apartmentPlans": [

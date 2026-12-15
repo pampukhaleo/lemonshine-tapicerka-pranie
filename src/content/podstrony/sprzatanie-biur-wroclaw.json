@@ -1,16 +1,37 @@
 {
+  "h1": "Sprzątanie biur Wrocław",
+  "faq": [
+    {
+      "a": "Tak, jak potrzebujesz: codziennie, raz w tygodniu, raz na dwa tygodnie albo raz w miesiącu. Grafik ustalamy przed startem współpracy.",
+      "q": "Jak często sprzątacie biura?"
+    },
+    {
+      "a": "Tak. Sprzątamy przed otwarciem, po godzinach albo w weekend, tak żeby nie przeszkadzać zespołowi.",
+      "q": "Czy sprzątacie biura po godzinach pracy?"
+    },
+    {
+      "a": "Tak. Przy stałym sprzątaniu biura podpisujemy umowę z klauzulą poufności i co miesiąc wystawiamy fakturę VAT.",
+      "q": "Czy podpisujecie umowę i wystawiacie fakturę VAT?"
+    },
+    {
+      "a": "Tak, przywozimy własny sprzęt i profesjonalne środki czystości.",
+      "q": "Czy przyjeżdżacie z własnym sprzętem i środkami?"
+    },
+    {
+      "a": "Cena zależy od metrażu, liczby łazienek, częstotliwości i pory sprzątania. Po rozmowie przygotowujemy ofertę z miesięczną kwotą.",
+      "q": "Ile kosztuje sprzątanie biura we Wrocławiu?"
+    },
+    {
+      "a": "Przy stałej współpracy pracuje u ciebie stały zespół, który zna układ biura i wasze zasady.",
+      "q": "Czy w biurze sprząta zawsze ta sama osoba?"
+    }
+  ],
+  "lead": "Stały grafik, stały zespół, stały standard. Przychodzimy, sprzątamy, a ty skupiasz się na firmie.",
   "slug": "sprzatanie-biur-wroclaw",
   "fraza": "sprzątanie biur wrocław",
-  "source": "sprzatanie-biur",
-  "seoTitle": "Sprzątanie biur Wrocław i lokali usługowych",
-  "description": "Sprzątanie biur Wrocław według stałego grafiku. Stały zespół, umowa z poufnością, faktura VAT, także po godzinach. Zadzwoń albo napisz.",
-  "breadcrumb": "Sprzątanie biur",
-  "serviceType": "Sprzątanie biur",
-  "h1": "Sprzątanie biur Wrocław",
-  "lead": "Stały grafik, stały zespół, stały standard. Przychodzimy, sprzątamy, a ty skupiasz się na firmie.",
   "image": "/__l5e/assets-v1/a75a2329-6b1b-4d9f-bc84-91e223294d47/sprzatanie-biur.webp",
+  "source": "sprzatanie-biur",
   "imageAlt": "Sprzątanie biura we Wrocławiu, czyste biurka i podłoga",
-  "formTitle": "Zapytaj o sprzątanie biura",
   "sections": [
     {
       "paragraphs": [
@@ -20,9 +41,6 @@
     },
     {
       "h2": "Sprzątanie biur Wrocław, zakres usługi",
-      "paragraphs": [
-        "Zakres dopasowujemy do biura, ale w standardowym sprzątaniu robimy:"
-      ],
       "list": [
         "odkurzanie wykładzin i dywanów, mycie podłóg",
         "ścieranie kurzu z biurek, szafek, parapetów i półek",
@@ -31,6 +49,9 @@
         "mycie i dezynfekcja toalet, umywalek i luster",
         "opróżnianie koszy i wynoszenie śmieci",
         "mycie przeszkleń i drzwi szklanych"
+      ],
+      "paragraphs": [
+        "Zakres dopasowujemy do biura, ale w standardowym sprzątaniu robimy:"
       ]
     },
     {
@@ -66,14 +87,14 @@
     },
     {
       "h2": "Jak zaczynamy współpracę",
-      "ordered": true,
       "list": [
         "Wypełniasz formularz albo dzwonisz i opisujesz biuro.",
         "Ustalamy zakres, częstotliwość i godziny sprzątania.",
         "Przygotowujemy ofertę z miesięczną kwotą.",
         "Podpisujemy umowę z klauzulą poufności.",
         "Stały zespół zaczyna sprzątanie według grafiku."
-      ]
+      ],
+      "ordered": true
     },
     {
       "h2": "Umowa, poufność i faktura VAT",
@@ -94,30 +115,9 @@
       ]
     }
   ],
-  "faq": [
-    {
-      "q": "Jak często sprzątacie biura?",
-      "a": "Tak, jak potrzebujesz: codziennie, raz w tygodniu, raz na dwa tygodnie albo raz w miesiącu. Grafik ustalamy przed startem współpracy."
-    },
-    {
-      "q": "Czy sprzątacie biura po godzinach pracy?",
-      "a": "Tak. Sprzątamy przed otwarciem, po godzinach albo w weekend, tak żeby nie przeszkadzać zespołowi."
-    },
-    {
-      "q": "Czy podpisujecie umowę i wystawiacie fakturę VAT?",
-      "a": "Tak. Przy stałym sprzątaniu biura podpisujemy umowę z klauzulą poufności i co miesiąc wystawiamy fakturę VAT."
-    },
-    {
-      "q": "Czy przyjeżdżacie z własnym sprzętem i środkami?",
-      "a": "Tak, przywozimy własny sprzęt i profesjonalne środki czystości."
-    },
-    {
-      "q": "Ile kosztuje sprzątanie biura we Wrocławiu?",
-      "a": "Cena zależy od metrażu, liczby łazienek, częstotliwości i pory sprzątania. Po rozmowie przygotowujemy ofertę z miesięczną kwotą."
-    },
-    {
-      "q": "Czy w biurze sprząta zawsze ta sama osoba?",
-      "a": "Przy stałej współpracy pracuje u ciebie stały zespół, który zna układ biura i wasze zasady."
-    }
-  ]
+  "seoTitle": "Sprzątanie biur Wrocław i lokali usługowych",
+  "formTitle": "Zapytaj o sprzątanie biura",
+  "breadcrumb": "Sprzątanie biur",
+  "description": "Sprzątanie biur Wrocław według stałego grafiku. Stały zespół, umowa z poufnością, faktura VAT, także po godzinach. Zadzwoń albo napisz.",
+  "serviceType": "Sprzątanie biur"
 }

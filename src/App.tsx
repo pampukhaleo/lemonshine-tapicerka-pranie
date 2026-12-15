@@ -20,7 +20,7 @@ import MycieOkien from '@/pages/MycieOkien';
 import UslugaLanding from '@/pages/UslugaLanding';
 import landings from '@/data/landings';
 import { blogPosts } from '@/data/blog';
-import { CmsProvider } from '@/lib/cms';
+import { CmsProvider, TekstyStrony } from '@/lib/cms';
 import CmsTrasa from '@/pages/CmsTrasa';
 
 const queryClient = new QueryClient();
@@ -35,7 +35,7 @@ const RootLayout = () => {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <ScrollToTop />
-        <Outlet />
+        <TekstyStrony>{() => <Outlet />}</TekstyStrony>
         <Toaster />
       </TooltipProvider>
     </QueryClientProvider>

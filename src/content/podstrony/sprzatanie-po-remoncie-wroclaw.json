@@ -1,16 +1,37 @@
 {
+  "h1": "Sprzątanie po remoncie Wrocław",
+  "faq": [
+    {
+      "a": "Zależy od metrażu, liczby okien i ilości pyłu. Czas sprzątania podajemy razem z wyceną, żebyś mógł zaplanować wprowadzenie się albo wniesienie mebli.",
+      "q": "Ile trwa sprzątanie po remoncie mieszkania?"
+    },
+    {
+      "a": "Nie. Przyjeżdżamy z własnym sprzętem i profesjonalnymi środkami dobranymi do zabrudzeń po remoncie.",
+      "q": "Czy muszę mieć własne środki czystości i sprzęt?"
+    },
+    {
+      "a": "Tak. Usuwamy zachlapania farby, kleju, fugi i silikonu z płytek, armatury, szyb i ram, dobierając metodę do powierzchni, żeby jej nie porysować.",
+      "q": "Czy usuwacie farbę, klej i silikon z płytek i okien?"
+    },
+    {
+      "a": "Nie, gruz i duże odpady budowlane powinny zostać wywiezione przed sprzątaniem. Po sprzątaniu zbieramy i wynosimy zwykłe śmieci.",
+      "q": "Czy wywozicie gruz po remoncie?"
+    },
+    {
+      "a": "Cenę ustalamy indywidualnie po metrażu, liczbie okien i stopniu zabrudzenia. Najmniejsze zamówienie to 150 zł.",
+      "q": "Ile kosztuje sprzątanie po remoncie we Wrocławiu?"
+    },
+    {
+      "a": "Tak, na życzenie wystawiamy fakturę VAT. Płatność po usłudze gotówką, BLIKiem albo przelewem.",
+      "q": "Czy wystawiacie fakturę VAT?"
+    }
+  ],
+  "lead": "Pył z betonu, resztki farby, klej i folia znikają. Oddajemy mieszkanie, dom albo lokal gotowy do użytku.",
   "slug": "sprzatanie-po-remoncie-wroclaw",
   "fraza": "sprzątanie po remoncie wrocław",
-  "source": "sprzatanie-po-remoncie",
-  "seoTitle": "Sprzątanie po remoncie Wrocław i okolice",
-  "description": "Sprzątanie po remoncie Wrocław: usuwamy pył, farbę, klej i folię, myjemy okna i podłogi. Własny sprzęt, faktura VAT. Zadzwoń albo napisz.",
-  "breadcrumb": "Sprzątanie po remoncie",
-  "serviceType": "Sprzątanie po remoncie",
-  "h1": "Sprzątanie po remoncie Wrocław",
-  "lead": "Pył z betonu, resztki farby, klej i folia znikają. Oddajemy mieszkanie, dom albo lokal gotowy do użytku.",
   "image": "/__l5e/assets-v1/250a3907-46ce-4efb-ba4b-f37a080f705d/sprzatanie-po-remoncie.webp",
+  "source": "sprzatanie-po-remoncie",
   "imageAlt": "Sprzątanie po remoncie mieszkania we Wrocławiu, ekipa Lemonshine",
-  "formTitle": "Zamów sprzątanie po remoncie",
   "sections": [
     {
       "paragraphs": [
@@ -20,9 +41,6 @@
     },
     {
       "h2": "Sprzątanie po remoncie Wrocław, co obejmuje usługa",
-      "paragraphs": [
-        "Zakres ustalamy przed przyjazdem, na podstawie metrażu, zdjęć i opisu prac, które się odbyły. Standardowe sprzątanie po remoncie obejmuje:"
-      ],
       "list": [
         "odkurzanie pyłu budowlanego z podłóg, listew, parapetów i wnęk",
         "mycie podłóg, paneli i płytek oraz doczyszczanie fug",
@@ -34,6 +52,9 @@
         "doczyszczenie łazienki: wanna albo prysznic, umywalka, toaleta, lustra",
         "przetarcie grzejników i kratek wentylacyjnych",
         "zebranie i wyniesienie śmieci po sprzątaniu"
+      ],
+      "paragraphs": [
+        "Zakres ustalamy przed przyjazdem, na podstawie metrażu, zdjęć i opisu prac, które się odbyły. Standardowe sprzątanie po remoncie obejmuje:"
       ]
     },
     {
@@ -45,14 +66,14 @@
     },
     {
       "h2": "Jak wygląda sprzątanie po remoncie krok po kroku",
-      "ordered": true,
       "list": [
         "Wysyłasz formularz albo dzwonisz. Podajesz metraż, rodzaj remontu i termin.",
         "Ustalamy zakres i wycenę. Najczęściej wystarczą zdjęcia pomieszczeń.",
         "Przyjeżdżamy z własnym sprzętem i środkami czystości.",
         "Najpierw zbieramy pył na sucho, potem myjemy wszystkie powierzchnie od góry do dołu.",
         "Na końcu doczyszczamy podłogi, okna i łazienkę, a ty odbierasz gotowy lokal."
-      ]
+      ],
+      "ordered": true
     },
     {
       "h2": "Sprzątanie po remoncie Wrocław, cena usługi",
@@ -87,30 +108,9 @@
       ]
     }
   ],
-  "faq": [
-    {
-      "q": "Ile trwa sprzątanie po remoncie mieszkania?",
-      "a": "Zależy od metrażu, liczby okien i ilości pyłu. Czas sprzątania podajemy razem z wyceną, żebyś mógł zaplanować wprowadzenie się albo wniesienie mebli."
-    },
-    {
-      "q": "Czy muszę mieć własne środki czystości i sprzęt?",
-      "a": "Nie. Przyjeżdżamy z własnym sprzętem i profesjonalnymi środkami dobranymi do zabrudzeń po remoncie."
-    },
-    {
-      "q": "Czy usuwacie farbę, klej i silikon z płytek i okien?",
-      "a": "Tak. Usuwamy zachlapania farby, kleju, fugi i silikonu z płytek, armatury, szyb i ram, dobierając metodę do powierzchni, żeby jej nie porysować."
-    },
-    {
-      "q": "Czy wywozicie gruz po remoncie?",
-      "a": "Nie, gruz i duże odpady budowlane powinny zostać wywiezione przed sprzątaniem. Po sprzątaniu zbieramy i wynosimy zwykłe śmieci."
-    },
-    {
-      "q": "Ile kosztuje sprzątanie po remoncie we Wrocławiu?",
-      "a": "Cenę ustalamy indywidualnie po metrażu, liczbie okien i stopniu zabrudzenia. Najmniejsze zamówienie to 150 zł."
-    },
-    {
-      "q": "Czy wystawiacie fakturę VAT?",
-      "a": "Tak, na życzenie wystawiamy fakturę VAT. Płatność po usłudze gotówką, BLIKiem albo przelewem."
-    }
-  ]
+  "seoTitle": "Sprzątanie po remoncie Wrocław i okolice",
+  "formTitle": "Zamów sprzątanie po remoncie",
+  "breadcrumb": "Sprzątanie po remoncie",
+  "description": "Sprzątanie po remoncie Wrocław: usuwamy pył, farbę, klej i folię, myjemy okna i podłogi. Własny sprzęt, faktura VAT. Zadzwoń albo napisz.",
+  "serviceType": "Sprzątanie po remoncie"
 }

@@ -1,14 +1,9 @@
 {
   "id": 3,
+  "date": "2025-08-20",
   "slug": "rodzaje-plam-na-tapicerce-jak-sobie-z-nimi-poradzic",
   "title": "Rodzaje plam na tapicerce. Jak sobie z nimi poradzić?",
-  "subtitle": "Przewodnik po najczęstszych plamach i skutecznych metodach ich usuwania.",
-  "excerpt": "Plamy na tapicerce to codzienność w domach z dziećmi i zwierzętami. Dowiedz się, z którymi plamami poradzisz się sam, a kiedy lepiej wezwać profesjonalistów.",
   "author": "Ekspert Lemonshine",
-  "date": "2025-08-20",
-  "category": "Porady",
-  "readTime": "9 min",
-  "mainPicture": "/Rodzaje_plam.jpg",
   "content": [
     {
       "type": "paragraph",
@@ -16,38 +11,38 @@
     },
     {
       "type": "heading",
-      "content": "Plama z kawy",
-      "level": 2
+      "level": 2,
+      "content": "Plama z kawy"
     },
     {
       "type": "paragraph",
       "content": "Plamy z kawy należą do jednych z najczęstszych i najbardziej uporczywych zabrudzeń na tapicerce. Zawierają taniny, które wnikają głęboko w strukturę tkaniny i mogą powodować trwałe przebarwienia. Czas reakcji jest tutaj kluczowy – im szybciej zareagujemy, tym większa szansa na całkowite usunięcie śladu. Najlepiej unikać gorącej wody – może ona utrwalić plamę. W warunkach domowych warto użyć chłodnej wody z dodatkiem łagodnego detergentu, ale przy zaschniętych lub wielowarstwowych zabrudzeniach pomoc specjalisty może okazać się niezbędna."
     },
     {
-      "type": "image",
-      "content": "/blogPic/lemonshine_1.webp",
       "alt": "Usuwanie plamy z kawy z tapicerki - przed i po",
-      "caption": "Efekt profesjonalnego usuwania plamy z kawy"
+      "type": "image",
+      "caption": "Efekt profesjonalnego usuwania plamy z kawy",
+      "content": "/blogPic/lemonshine_1.webp"
     },
     {
       "type": "heading",
-      "content": "Plama z krwi",
-      "level": 2
+      "level": 2,
+      "content": "Plama z krwi"
     },
     {
       "type": "paragraph",
       "content": "Krew to białko – a białka pod wpływem ciepła się ścinają. Dlatego najważniejszą zasadą przy tego typu plamach jest unikanie ciepłej lub gorącej wody, która tylko pogłębi problem. Świeżą plamę najlepiej delikatnie osuszyć papierowym ręcznikiem, a następnie przemyć zimną wodą z odrobiną mydła. Starsze plamy z krwi są trudne do usunięcia bez odpowiednich enzymatycznych środków czyszczących, które rozkładają białko i pomagają w usunięciu tego typu plam."
     },
     {
-      "type": "image",
-      "content": "/blogPic/lemonshine_2.webp",
       "alt": "Usuwanie plamy z krwi z tapicerki",
-      "caption": "Profesjonalne czyszczenie plam z krwi wymaga specjalnych środków"
+      "type": "image",
+      "caption": "Profesjonalne czyszczenie plam z krwi wymaga specjalnych środków",
+      "content": "/blogPic/lemonshine_2.webp"
     },
     {
       "type": "heading",
-      "content": "Plama z moczu",
-      "level": 2
+      "level": 2,
+      "content": "Plama z moczu"
     },
     {
       "type": "paragraph",
@@ -55,8 +50,8 @@
     },
     {
       "type": "heading",
-      "content": "Plama z czekolady",
-      "level": 2
+      "level": 2,
+      "content": "Plama z czekolady"
     },
     {
       "type": "paragraph",
@@ -64,8 +59,8 @@
     },
     {
       "type": "heading",
-      "content": "Plama z czerwonego wina",
-      "level": 2
+      "level": 2,
+      "content": "Plama z czerwonego wina"
     },
     {
       "type": "paragraph",
@@ -73,18 +68,23 @@
     },
     {
       "type": "heading",
-      "content": "Plama z atramentu, długopisu, markera",
-      "level": 2
+      "level": 2,
+      "content": "Plama z atramentu, długopisu, markera"
     },
     {
       "type": "paragraph",
       "content": "Plamy po tuszu i długopisach to najczęstszy problem w domach z dziećmi. Tusz zawiera bardzo intensywne pigmenty i alkohole, które natychmiast barwią materiał. Przypadkowe narysowanie linii na kanapie może stać się permanentnym problemem, jeśli nie zareagujemy odpowiednio. Zwykła woda nic nie zdziała — potrzeba rozpuszczalników lub specjalnych preparatów do barwników. Zmywacz do paznokci (aceton) może pomóc, ale nie zalecamy go stosować, gdzyż istnieje duże ryzyko uszkodzenia materiału."
     },
     {
-      "type": "image",
-      "content": "/blogPic/lemonshine_3.webp",
       "alt": "Usuwanie różnych rodzajów plam z tapicerki",
-      "caption": "Różne rodzaje plam wymagają specjalistycznego podejścia"
+      "type": "image",
+      "caption": "Różne rodzaje plam wymagają specjalistycznego podejścia",
+      "content": "/blogPic/lemonshine_3.webp"
     }
-  ]
+  ],
+  "excerpt": "Plamy na tapicerce to codzienność w domach z dziećmi i zwierzętami. Dowiedz się, z którymi plamami poradzisz się sam, a kiedy lepiej wezwać profesjonalistów.",
+  "category": "Porady",
+  "readTime": "9 min",
+  "subtitle": "Przewodnik po najczęstszych plamach i skutecznych metodach ich usuwania.",
+  "mainPicture": "/Rodzaje_plam.jpg"
 }

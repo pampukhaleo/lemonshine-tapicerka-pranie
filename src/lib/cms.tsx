@@ -5,6 +5,8 @@ import bundledLandings from '@/data/landings';
 import { blogPosts as bundledPosts, type BlogPost } from '@/data/blog';
 import bundledPricing from '@/data/pricing.json';
 import bundledCleaning from '@/data/cleaning-pricing.json';
+import { useLocation } from 'react-router-dom';
+import { slugZAdresu, ustawTeksty, zRepo, type Strona } from '@/lib/teksty';
 
 export const CMS_URL = 'https://sgnzgxcsbpctpzhwirxc.supabase.co';
 export const CMS_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InNnbnpneGNzYnBjdHB6aHdpcnhjIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcyNjAxODUsImV4cCI6MjExMjgzNjE4NX0.4xVqXpB5sJxYKZ5JvWn5MCML5jWlPa6hJKgSfdTk0cA';
@@ -29,6 +31,27 @@ export function CmsProvider({ children }: { children: React.ReactNode }) {
 }
 
 export const useCmsGotowe = () => useContext(Ctx).wiersze !== null;
+
+export function useStrony(): Record<string, Strona> {
+  const { wiersze } = useContext(Ctx);
+  if (!wiersze) return zRepo;
+  const out: Record<string, Strona> = {};
+  for (const w of wiersze) if (w.typ === 'strona') out[w.slug] = { ...w.dane, slug: w.slug };
+  return Object.keys(out).length ? out : zRepo;
+}
+
+// Ustawia teksty bieżącej podstrony przed jej wyrenderowaniem. Nowy klucz (pełne odświeżenie) tylko wtedy,
+// gdy w bazie jest coś innego niż w opublikowanym HTML.
+const podpis = (s: Record<string, Strona>, slug: string) =>
+  JSON.stringify([s.wspolne, s[slug]].map((x) => [x?.teksty, x?.obrazy].map((o) => Object.entries(o || {}).sort())));
+export function TekstyStrony({ children }: { children: () => React.ReactNode }) {
+  const { pathname } = useLocation();
+  const strony = useStrony();
+  const slug = slugZAdresu(pathname);
+  ustawTeksty(strony, pathname);
+  const p = podpis(strony, slug);
+  return <React.Fragment key={p === podpis(zRepo, slug) ? 'repo' : p}>{children()}</React.Fragment>;
+}
 
 export function useLandings(): Record<string, any> {
   const { wiersze } = useContext(Ctx);

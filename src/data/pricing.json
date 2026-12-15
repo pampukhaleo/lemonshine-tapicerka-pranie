@@ -2,196 +2,196 @@
   "pricingItems": [
     {
       "name": "Pranie 2-osobowej kanapy",
-      "subtitle": "do 1,7 m.",
-      "price": "200 zł",
       "image": "/furniture/23.jpg",
-      "popular": true
+      "price": "200 zł",
+      "popular": true,
+      "subtitle": "do 1,7 m."
     },
     {
       "name": "Pranie 3-osobowej kanapy",
-      "subtitle": "1,7-2.5 m.",
-      "price": "230 zł",
       "image": "/furniture/25.jpg",
-      "popular": true
+      "price": "230 zł",
+      "popular": true,
+      "subtitle": "1,7-2.5 m."
     },
     {
       "name": "Pranie średniego naróżnika",
-      "subtitle": "do 2,5×1,5 m.",
-      "price": "250 zł",
       "image": "/furniture/34.jpg",
-      "popular": false
+      "price": "250 zł",
+      "popular": false,
+      "subtitle": "do 2,5×1,5 m."
     },
     {
       "name": "Pranie dużego narożnika",
-      "subtitle": "od 2,5×1,5 m.",
-      "price": "300+ zł",
       "image": "/furniture/33.jpg",
-      "popular": false
+      "price": "300+ zł",
+      "popular": false,
+      "subtitle": "od 2,5×1,5 m."
     },
     {
       "name": "Pranie fotela",
-      "subtitle": "dużego",
-      "price": "100 zł",
       "image": "/furniture/28.jpg",
-      "popular": false
+      "price": "100 zł",
+      "popular": false,
+      "subtitle": "dużego"
     },
     {
       "name": "Pranie elementu rozkładanego",
-      "subtitle": "kanapy",
-      "price": "50 zł",
       "image": "/furniture/30.jpg",
-      "popular": false
+      "price": "50 zł",
+      "popular": false,
+      "subtitle": "kanapy"
     },
     {
       "name": "Pranie materaca",
-      "subtitle": "z jednej strony",
-      "price": "250+ zł",
       "image": "/furniture/35.jpg",
-      "popular": true
+      "price": "250+ zł",
+      "popular": true,
+      "subtitle": "z jednej strony"
     },
     {
       "name": "Pranie osobnej poduszki",
-      "subtitle": "od kanapy",
-      "price": "30+ zł",
       "image": "/furniture/pranie_osobnej_poduszki.jpg",
-      "popular": false
+      "price": "30+ zł",
+      "popular": false,
+      "subtitle": "od kanapy"
     },
     {
       "name": "Pranie krzesła",
-      "subtitle": "konferencyjnego",
-      "price": "30 zł",
       "image": "/furniture/pranie_krzesla.jpg",
-      "popular": false
+      "price": "30 zł",
+      "popular": false,
+      "subtitle": "konferencyjnego"
     },
     {
       "name": "Pranie krzesła tapicerowanego",
-      "subtitle": "siedzenie",
-      "price": "20 zł",
       "image": "/furniture/pranie_krzesla_tapicerowanego.jpg",
-      "popular": false
+      "price": "20 zł",
+      "popular": false,
+      "subtitle": "siedzenie"
     },
     {
       "name": "Pranie fotela małego",
-      "subtitle": "bez oparć tapicerowanych",
-      "price": "50 zł",
       "image": "/furniture/pranie_fotela_malego.jpg",
-      "popular": false
+      "price": "50 zł",
+      "popular": false,
+      "subtitle": "bez oparć tapicerowanych"
     },
     {
       "name": "Pranie krzesła biurowego",
-      "subtitle": "obrotowego",
-      "price": "30 zł",
       "image": "/furniture/pranie_krzesla_biurowego.jpg",
-      "popular": false
+      "price": "30 zł",
+      "popular": false,
+      "subtitle": "obrotowego"
     },
     {
       "name": "Pranie krzesła z oparciem",
-      "subtitle": "okrągłe",
-      "price": "40 zł",
       "image": "/furniture/pranie_krzesla_z_oparciem.jpg",
-      "popular": false
+      "price": "40 zł",
+      "popular": false,
+      "subtitle": "okrągłe"
     },
     {
       "name": "Pranie kanapy w krztałcie U",
-      "subtitle": "duża",
-      "price": "350+ zł",
       "image": "/furniture/36.jpg",
-      "popular": false
+      "price": "350+ zł",
+      "popular": false,
+      "subtitle": "duża"
     },
     {
       "name": "Pranie wykładziny",
-      "subtitle": "1m2",
-      "price": "15 - 20 zł",
       "image": "/furniture/wykladzina.jpg",
-      "popular": true
-    }
-  ],
-  "cleaningPricingItems": [
-    {
-      "name": "Mycie naczyń",
-      "subtitle": "leżące w umywalce",
-      "price": "20 zł",
-      "image": "/cleaning/mycie_naczyn.jpg",
-      "popular": true
-    },
-    {
-      "name": "Mycie mikrofali",
-      "subtitle": "",
-      "price": "15 zł",
-      "image": "/cleaning/mycie_mikrofali.jpg",
-      "popular": true
-    },
-    {
-      "name": "Mycie piekarnika",
-      "subtitle": "",
-      "price": "10-60 zł",
-      "image": "/cleaning/mycie_piekarnika.jpg",
-      "popular": true
-    },
-    {
-      "name": "Mycie okapu",
-      "subtitle": "",
-      "price": "10-60 zł",
-      "image": "/cleaning/mycie_okapu.jpg",
-      "popular": false
-    },
-    {
-      "name": "Sprzątanie szafek kuchennych",
-      "subtitle": "",
-      "price": "10-40 zł",
-      "image": "/cleaning/sprzatanie_szafek_kuchennych.jpg",
-      "popular": false
-    },
-    {
-      "name": "Czyszczenie lodówki",
-      "subtitle": "",
-      "price": "50 zł",
-      "image": "/cleaning/czyszczenie_lodowki.jpg",
-      "popular": false
-    },
-    {
-      "name": "Sprzątanie balkonu",
-      "subtitle": "",
-      "price": "10 zł",
-      "image": "/cleaning/sprzatanie_balkonu.jpg",
-      "popular": false
-    },
-    {
-      "name": "Mycie zmywarki",
-      "subtitle": "",
-      "price": "20-50 zł",
-      "image": "/cleaning/mycie_zmywarki.jpg",
-      "popular": false
-    },
-    {
-      "name": "Mycie prysznicu/wanny",
-      "subtitle": "",
-      "price": "20-100 zł",
-      "image": "/cleaning/mycie_prysznicuwanny.jpg",
-      "popular": false
+      "price": "15 - 20 zł",
+      "popular": true,
+      "subtitle": "1m2"
     }
   ],
   "windowPricingItems": [
     {
       "name": "Mycie okna",
-      "subtitle": "",
-      "price": "30-100 zł",
       "image": "/window/window-1.jpg",
-      "popular": true
+      "price": "30-100 zł",
+      "popular": true,
+      "subtitle": ""
     },
     {
       "name": "Umycie obudowy balkonu",
-      "subtitle": "szyby",
-      "price": "od 20 zł",
       "image": "/window/window-2.jpg",
-      "popular": true
+      "price": "od 20 zł",
+      "popular": true,
+      "subtitle": "szyby"
     },
     {
       "name": "Mycie paneli szklanych",
-      "subtitle": "1 m²",
-      "price": "20 zł",
       "image": "/window/window-3.jpg",
-      "popular": false
+      "price": "20 zł",
+      "popular": false,
+      "subtitle": "1 m²"
+    }
+  ],
+  "cleaningPricingItems": [
+    {
+      "name": "Mycie naczyń",
+      "image": "/cleaning/mycie_naczyn.jpg",
+      "price": "20 zł",
+      "popular": true,
+      "subtitle": "leżące w umywalce"
+    },
+    {
+      "name": "Mycie mikrofali",
+      "image": "/cleaning/mycie_mikrofali.jpg",
+      "price": "15 zł",
+      "popular": true,
+      "subtitle": ""
+    },
+    {
+      "name": "Mycie piekarnika",
+      "image": "/cleaning/mycie_piekarnika.jpg",
+      "price": "10-60 zł",
+      "popular": true,
+      "subtitle": ""
+    },
+    {
+      "name": "Mycie okapu",
+      "image": "/cleaning/mycie_okapu.jpg",
+      "price": "10-60 zł",
+      "popular": false,
+      "subtitle": ""
+    },
+    {
+      "name": "Sprzątanie szafek kuchennych",
+      "image": "/cleaning/sprzatanie_szafek_kuchennych.jpg",
+      "price": "10-40 zł",
+      "popular": false,
+      "subtitle": ""
+    },
+    {
+      "name": "Czyszczenie lodówki",
+      "image": "/cleaning/czyszczenie_lodowki.jpg",
+      "price": "50 zł",
+      "popular": false,
+      "subtitle": ""
+    },
+    {
+      "name": "Sprzątanie balkonu",
+      "image": "/cleaning/sprzatanie_balkonu.jpg",
+      "price": "10 zł",
+      "popular": false,
+      "subtitle": ""
+    },
+    {
+      "name": "Mycie zmywarki",
+      "image": "/cleaning/mycie_zmywarki.jpg",
+      "price": "20-50 zł",
+      "popular": false,
+      "subtitle": ""
+    },
+    {
+      "name": "Mycie prysznicu/wanny",
+      "image": "/cleaning/mycie_prysznicuwanny.jpg",
+      "price": "20-100 zł",
+      "popular": false,
+      "subtitle": ""
     }
   ]
 }

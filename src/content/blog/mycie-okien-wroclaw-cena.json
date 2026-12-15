@@ -1,20 +1,36 @@
 {
   "id": 4,
+  "faq": [
+    {
+      "a": "W Lemonshine od 30 do 100 zł za okno, zależnie od wielkości, liczby skrzydeł i stopnia zabrudzenia.",
+      "q": "Ile kosztuje mycie jednego okna we Wrocławiu?"
+    },
+    {
+      "a": "Tak, myjemy szyby z obu stron, ramy, uszczelki i parapety.",
+      "q": "Czy cena obejmuje mycie ram i parapetów?"
+    },
+    {
+      "a": "Panele szklane i duże przeszklenia liczymy 20 zł za m².",
+      "q": "Ile kosztuje mycie dużych przeszkleń?"
+    },
+    {
+      "a": "Najmniejsze zamówienie to 150 zł.",
+      "q": "Jakie jest najmniejsze zamówienie?"
+    },
+    {
+      "a": "Tak, pracujemy codziennie od 8:00 do 20:00, także w soboty i niedziele.",
+      "q": "Czy myjecie okna w weekendy?"
+    },
+    {
+      "a": "Nie, przyjeżdżamy z własnym sprzętem i środkami.",
+      "q": "Czy muszę mieć własne środki do mycia okien?"
+    }
+  ],
+  "date": "2026-12-03",
   "slug": "mycie-okien-wroclaw-cena",
   "fraza": "mycie okien wrocław cena",
   "title": "Mycie okien Wrocław: cena i od czego zależy",
-  "seoTitle": "Mycie okien Wrocław, cena za okno i za m²",
-  "seoDescription": "Mycie okien Wrocław cena: od 30 do 100 zł za okno, panele szklane 20 zł za m², balkon od 20 zł. Sprawdź, co wpływa na koszt i zadzwoń.",
-  "subtitle": "Cennik mycia okien, co wpływa na koszt i jak często myć okna, żeby nie przepłacać.",
-  "excerpt": "Ile kosztuje mycie okien we Wrocławiu? Cena za okno, za m² szkła i za balkon oraz to, co podnosi koszt usługi.",
   "author": "Ekspert Lemonshine",
-  "date": "2026-12-03",
-  "category": "Mycie okien",
-  "readTime": "7 min",
-  "mainPicture": "/__l5e/assets-v1/331f0482-42c8-4c7c-bd52-827683a795bb/mycie-okien-hero.webp",
-  "ctaLabel": "Zamów mycie okien",
-  "ctaLink": "/mycie-okien/#zamow",
-  "keywords": "mycie okien wrocław cena, mycie okien cennik, ile kosztuje mycie okien, mycie okien wrocław",
   "content": [
     {
       "type": "paragraph",
@@ -31,13 +47,13 @@
     },
     {
       "type": "list",
-      "listType": "unordered",
       "items": [
         "mycie okna: od 30 do 100 zł za sztukę, zależnie od wielkości i liczby skrzydeł",
         "mycie paneli szklanych i dużych przeszkleń: 20 zł za m²",
         "mycie obudowy balkonu (szyby): od 20 zł",
         "najmniejsze zamówienie: 150 zł"
-      ]
+      ],
+      "listType": "unordered"
     },
     {
       "type": "paragraph",
@@ -54,14 +70,14 @@
     },
     {
       "type": "list",
-      "listType": "unordered",
       "items": [
         "wielkość okna i liczba skrzydeł, okno balkonowe kosztuje więcej niż małe okno w łazience",
         "dostęp do zewnętrznej strony szyby, okna nieotwieralne albo fix wymagają innego podejścia",
         "stopień zabrudzenia, okna myte ostatnio rok temu albo po remoncie wymagają doczyszczania",
         "szprosy, okna dachowe i nietypowe kształty",
         "liczba okien w jednym zleceniu"
-      ]
+      ],
+      "listType": "unordered"
     },
     {
       "type": "heading",
@@ -137,43 +153,27 @@
     },
     {
       "type": "list",
-      "listType": "ordered",
       "items": [
         "Napisz przez formularz albo zadzwoń.",
         "Podaj liczbę i rodzaj okien, najlepiej ze zdjęciem.",
         "Dostaniesz wycenę i termin, także w weekend.",
         "Płacisz po usłudze gotówką, BLIKiem albo przelewem."
-      ]
+      ],
+      "listType": "ordered"
     },
     {
       "type": "paragraph",
       "content": "Więcej o usłudze na stronie [mycie okien Wrocław](/mycie-okien/)."
     }
   ],
-  "faq": [
-    {
-      "q": "Ile kosztuje mycie jednego okna we Wrocławiu?",
-      "a": "W Lemonshine od 30 do 100 zł za okno, zależnie od wielkości, liczby skrzydeł i stopnia zabrudzenia."
-    },
-    {
-      "q": "Czy cena obejmuje mycie ram i parapetów?",
-      "a": "Tak, myjemy szyby z obu stron, ramy, uszczelki i parapety."
-    },
-    {
-      "q": "Ile kosztuje mycie dużych przeszkleń?",
-      "a": "Panele szklane i duże przeszklenia liczymy 20 zł za m²."
-    },
-    {
-      "q": "Jakie jest najmniejsze zamówienie?",
-      "a": "Najmniejsze zamówienie to 150 zł."
-    },
-    {
-      "q": "Czy myjecie okna w weekendy?",
-      "a": "Tak, pracujemy codziennie od 8:00 do 20:00, także w soboty i niedziele."
-    },
-    {
-      "q": "Czy muszę mieć własne środki do mycia okien?",
-      "a": "Nie, przyjeżdżamy z własnym sprzętem i środkami."
-    }
-  ]
+  "ctaLink": "/mycie-okien/#zamow",
+  "excerpt": "Ile kosztuje mycie okien we Wrocławiu? Cena za okno, za m² szkła i za balkon oraz to, co podnosi koszt usługi.",
+  "category": "Mycie okien",
+  "ctaLabel": "Zamów mycie okien",
+  "keywords": "mycie okien wrocław cena, mycie okien cennik, ile kosztuje mycie okien, mycie okien wrocław",
+  "readTime": "7 min",
+  "seoTitle": "Mycie okien Wrocław, cena za okno i za m²",
+  "subtitle": "Cennik mycia okien, co wpływa na koszt i jak często myć okna, żeby nie przepłacać.",
+  "mainPicture": "/__l5e/assets-v1/331f0482-42c8-4c7c-bd52-827683a795bb/mycie-okien-hero.webp",
+  "seoDescription": "Mycie okien Wrocław cena: od 30 do 100 zł za okno, panele szklane 20 zł za m², balkon od 20 zł. Sprawdź, co wpływa na koszt i zadzwoń."
 }

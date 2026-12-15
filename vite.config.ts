@@ -10,7 +10,7 @@ export default defineConfig(({ mode }) => ({
     port: 8080,
   },
   plugins: [
-    react(),
+    react({ jsxImportSource: "@/lib/jsx" }), // teksty stałych stron z panelu /adminpage
     mode === 'development' && componentTagger(),
   ].filter(Boolean),
   resolve: {
