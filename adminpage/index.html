@@ -43,6 +43,8 @@ th{font-size:12px;color:var(--sz);font-weight:600}td select{min-width:120px}
 .inf{color:var(--sz);font-size:12px}.ok{color:var(--ok)}.zle{color:var(--zle)}
 .zdj{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}.zdj div{background:#fff;border-radius:12px;overflow:hidden}.zdj img{width:100%;height:110px;object-fit:cover;display:block}.zdj p{margin:6px 8px;font-size:11px;word-break:break-all}
 .prev{max-width:180px;max-height:110px;border-radius:8px;margin-top:6px;display:block}
+.wyk{display:flex;align-items:flex-end;gap:3px;height:160px;border-bottom:1px solid var(--lin);margin-bottom:10px}.kol{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end}.kol i{display:block}.kol:hover{background:#f3f4f6}
+.krea{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:14px}.obr{display:grid;grid-template-columns:1fr 1fr;gap:6px}.obr img{width:100%;height:130px;object-fit:cover;border-radius:8px}.obr img:only-child{grid-column:1/3;height:220px;object-fit:contain;background:#f3f4f6}summary{cursor:pointer;font-weight:600;padding:4px 0}.karta.tab-wrap{overflow-x:auto}
 .mob{display:none}
 @media(max-width:820px){.uk{grid-template-columns:1fr}nav{position:fixed;inset:0 30% 0 0;z-index:9;transform:translateX(-100%);transition:.2s;height:100%}nav.otw{transform:none}
 .mob{display:flex;align-items:center;gap:10px;background:var(--bok);color:#fff;padding:12px 16px;position:sticky;top:0;z-index:8}.mob button{background:none;border:0;color:#fff;font-size:22px}
@@ -55,7 +57,7 @@ const sb = createClient('https://sgnzgxcsbpctpzhwirxc.supabase.co', 'eyJhbGciOiJ
 const $ = (s, r=document) => r.querySelector(s);
 const h = (tag, at={}, ...dz) => { const e=document.createElement(tag); for (const [k,v] of Object.entries(at||{})) { if (k.startsWith('on')) e.addEventListener(k.slice(2), v); else if (k==='html') e.innerHTML=v; else if (v!==false && v!=null) e.setAttribute(k, v===true?'':v); } for (const d of dz.flat()) if (d!=null && d!==false) e.append(d.nodeType?d:document.createTextNode(d)); return e; };
 const app = $('#app');
-const ik = { kokpit:'<path d="M3 13h8V3H3zM13 21h8V11h-8zM3 21h8v-6H3zM13 3v6h8V3z"/>', leady:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/>', podstrony:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/>', wpisy:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>', cennik:'<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/>', zdjecia:'<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/>' };
+const ik = { terminarz:'<rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/>', klienci:'<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>', kampanie:'<path d="M3 11v2a1 1 0 0 0 1 1h3l6 5V5L7 10H4a1 1 0 0 0-1 1z"/><path d="M17 8a5 5 0 0 1 0 8"/>', kreacje:'<rect x="3" y="3" width="8" height="18" rx="2"/><rect x="14" y="3" width="7" height="8" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>', seo:'<circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/>', ai:'<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/>', raporty:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M8 18v-4M12 18v-7M16 18v-2"/>', kokpit:'<path d="M3 13h8V3H3zM13 21h8V11h-8zM3 21h8v-6H3zM13 3v6h8V3z"/>', leady:'<path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.9M16 3.1a4 4 0 0 1 0 7.8"/>', podstrony:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h8"/>', wpisy:'<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>', cennik:'<path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/>', zdjecia:'<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/>' };
 const STATUSY = [['nowy','Nowy'],['kontakt','W kontakcie'],['umowiony','Umówiony'],['zrealizowany','Zrealizowany'],['odrzucony','Odrzucony']];
 const ZRODLA = {facebook:'Facebook', formularz:'Formularz', telefon:'Telefon', inne:'Inne'};
 const fmtD = s => new Date(s).toLocaleString('pl-PL',{day:'2-digit',month:'2-digit',hour:'2-digit',minute:'2-digit'});
@@ -78,36 +80,114 @@ function uklad(){
   app.innerHTML='';
   const poz=(id,naz)=>h('a',{class:widok.split('/')[0]===id?'on':'',href:'#'+id,html:`<svg viewBox="0 0 24 24">${ik[id]}</svg>${naz}`});
   const nav=h('nav',{}, h('div',{class:'logo',html:'Lemon<b>Shine</b>'}),
-    h('div',{class:'gr'},'SPRZEDAŻ'), poz('kokpit','Kokpit'), poz('leady','Leady'),
+    h('div',{class:'gr'},'SPRZEDAŻ'), poz('kokpit','Kokpit'), poz('leady','Leady'), poz('terminarz','Terminarz'), poz('klienci','Klienci'),
+    h('div',{class:'gr'},'REKLAMY I SEO'), poz('kampanie','Kampanie'), poz('kreacje','Kreacje'), poz('seo','SEO'), poz('ai','Widoczność w AI'), poz('raporty','Raporty'),
     h('div',{class:'gr'},'STRONA'), poz('podstrony','Podstrony'), poz('wpisy','Wpisy'), poz('cennik','Cennik'), poz('zdjecia','Zdjęcia'),
     h('div',{class:'wyl'}, h('a',{onclick:async()=>{await sb.auth.signOut(); logowanie();}},'Wyloguj')));
   const main=h('main',{});
   app.append(h('div',{class:'mob'},h('button',{onclick:()=>nav.classList.toggle('otw')},'☰'),h('b',{},'LemonShine')), h('div',{class:'uk'},nav,main));
   nav.addEventListener('click',e=>{ if(e.target.closest('a')) nav.classList.remove('otw'); });
   const [w,arg]=widok.split('/');
-  ({kokpit,leady,podstrony:()=>lista('podstrona'),wpisy:()=>lista('wpis'),cennik,zdjecia,edytuj:()=>edytuj(arg)}[w]||kokpit)(main);
+  ({kokpit,leady,terminarz,klienci,kampanie,kreacje,seo,ai,raporty,podstrony:()=>lista('podstrona'),wpisy:()=>lista('wpis'),cennik,zdjecia,edytuj:()=>edytuj(arg)}[w]||kokpit)(main);
 }
 window.addEventListener('hashchange',()=>{ widok=location.hash.slice(1)||'kokpit'; uklad(); });
 const naglowek=(m,nad,t)=>m.append(h('div',{class:'nad'},nad),h('h2',{class:'tyt'},t));
 
+const zl=x=>x==null||!isFinite(x)?'–':Number(x).toLocaleString('pl-PL',{maximumFractionDigits:x<100?2:0})+' zł';
+const li=x=>Number(x||0).toLocaleString('pl-PL',{maximumFractionDigits:0});
+const iso=d=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+const OKRESY=[['start','Od 1.12'],['7','7 dni'],['30','30 dni'],['mies','Ten miesiąc'],['pop','Poprzedni miesiąc'],['90','90 dni']];
+let okr='start';
+function zakres(){ const t=new Date(); let od,ddo=iso(t);
+  if(okr==='start') od='2026-12-01'; else if(okr==='mies') od=iso(new Date(t.getFullYear(),t.getMonth(),1));
+  else if(okr==='pop'){ od=iso(new Date(t.getFullYear(),t.getMonth()-1,1)); ddo=iso(new Date(t.getFullYear(),t.getMonth(),0)); }
+  else od=iso(new Date(t.getTime()-(Number(okr)-1)*864e5));
+  return {od,ddo}; }
+const pasekOkresu=m=>m.append(h('div',{class:'filtry'},OKRESY.map(([id,n])=>h('button',{class:okr===id?'on':'',onclick:()=>{okr=id;uklad();}},n))));
+const kafel=(l,w,p)=>h('div',{class:'kafel'},h('div',{class:'l'},l),h('div',{class:'w'},w),h('div',{class:'p'},p));
+const tabela=(gl,wiersze)=>h('table',{},h('tr',{},gl.map(g=>h('th',{},g))),wiersze.map(w=>h('tr',{},w.map(k=>h('td',{},k??'')))));
+const karta=(t,...d)=>h('div',{class:'karta tab-wrap'},t?h('h3',{},t):null,...d);
+const brak=t=>h('p',{class:'inf'},t);
+const UM=['umowiony','zrealizowany'];
+const zgloszenie=l=>l.zrodlo!=='telefon'||l.sekundy==null||l.sekundy>=60;
+async function pobierz(q){ const { data, error } = await q; if(error) throw new Error(error.message); return data||[]; }
+const bledny=(m,e)=>m.append(h('p',{class:'zle'},'Nie udało się wczytać danych: '+e.message));
+const doDnia=d=>new Date(new Date(d+'T00:00').getTime()+864e5-1).toISOString();
+
 async function kokpit(m){
-  naglowek(m,'Kokpit','Zgłoszenia i umówione zlecenia');
-  const od=new Date(Date.now()-30*864e5).toISOString();
-  const { data=[] } = await sb.from('leady').select('zrodlo,status,utworzono,wartosc').gte('utworzono',od);
-  const t7=Date.now()-7*864e5, ile=f=>data.filter(f).length;
-  const um=ile(l=>['umowiony','zrealizowany'].includes(l.status));
-  const kw=data.filter(l=>l.wartosc).reduce((a,l)=>a+Number(l.wartosc),0);
-  const k=(l,w,p)=>h('div',{class:'kafel'},h('div',{class:'l'},l),h('div',{class:'w'},w),h('div',{class:'p'},p));
-  m.append(h('div',{class:'kafle'},
-    k('Zgłoszenia 30 dni',data.length,`${ile(l=>new Date(l.utworzono)>t7)} w ostatnim tygodniu`),
-    k('Umówione',um,data.length?`${Math.round(um/data.length*100)}% zgłoszeń`:'brak zgłoszeń'),
-    k('Nowe do obdzwonienia',ile(l=>l.status==='nowy'),'status Nowy'),
-    k('Wartość zleceń',kw?kw.toLocaleString('pl-PL')+' zł':'–','wpisana przy leadach')));
-  const tab=h('table',{},h('tr',{},h('th',{},'Źródło'),h('th',{},'Zgłoszenia'),h('th',{},'Umówione'),h('th',{},'Odrzucone')));
-  for(const [z,n] of Object.entries(ZRODLA)){ const r=data.filter(l=>l.zrodlo===z); if(!r.length) continue;
-    tab.append(h('tr',{},h('td',{},h('span',{class:'zn '+z},n)),h('td',{},r.length),h('td',{},r.filter(l=>['umowiony','zrealizowany'].includes(l.status)).length),h('td',{},r.filter(l=>l.status==='odrzucony').length))); }
-  m.append(h('div',{class:'karta'},h('h3',{},'Skąd przychodzą klienci, 30 dni'),data.length?tab:h('p',{class:'inf'},'Jeszcze brak zgłoszeń w bazie.')),
-    h('p',{class:'inf'},'Status „Umówiony” przy leadzie wysyła sygnał do reklam na Facebooku, żeby szukały ludzi, którzy się umawiają.'));
+  naglowek(m,'Kokpit','Zgłoszenia i umówione zlecenia'); pasekOkresu(m); const {od,ddo}=zakres();
+  try {
+    const [wsz,dni]=await Promise.all([pobierz(sb.from('leady').select('zrodlo,status,utworzono,wartosc,sekundy,kampania').gte('utworzono',new Date(od+'T00:00').toISOString()).lte('utworzono',doDnia(ddo)).limit(1000)), pobierz(sb.rpc('crm_dni',{od,ddo}))]);
+    const z=wsz.filter(zgloszenie), um=z.filter(l=>UM.includes(l.status)).length, g=dni.reduce((a,d)=>a+Number(d.google),0), f=dni.reduce((a,d)=>a+Number(d.meta),0);
+    const fb=z.filter(l=>l.zrodlo==='facebook').length, gg=z.filter(l=>l.kampania==='Google Ads').length, kw=z.reduce((a,l)=>a+Number(l.wartosc||0),0);
+    m.append(h('div',{class:'kafle'}, kafel('Zgłoszenia',li(z.length),`${fb} Facebook, ${z.filter(l=>l.zrodlo==='telefon').length} telefon, ${z.filter(l=>l.zrodlo==='formularz').length} formularz`),
+      kafel('Umówione',li(um),z.length?`${Math.round(um/z.length*100)}% zgłoszeń`:'brak zgłoszeń'), kafel('Nowe bez statusu',li(z.filter(l=>l.status==='nowy').length),'do oznaczenia'), kafel('Wartość zleceń',kw?zl(kw):'–','wpisana przy leadach'),
+      kafel('Wydatki na reklamy',zl(g+f),`Google ${zl(g)}, Facebook ${zl(f)}`), kafel('Lead z Facebooka',fb?zl(f/fb):'–',`${fb} leadów`), kafel('Telefon lub formularz z Google Ads',gg?zl(g/gg):'–',`${gg} zgłoszeń po kliknięciu reklamy`), kafel('Koszt umówionego',um?zl((g+f)/um):'–','wydatki przez umówione')));
+    const dn={}; for(let d=new Date(od+'T12:00'); iso(d)<=ddo; d=new Date(d.getTime()+864e5)) dn[iso(d)]={f:0,t:0,w:0,k:0};
+    z.forEach(l=>{ const x=dn[iso(new Date(l.utworzono))]; if(x) x[l.zrodlo==='facebook'?'f':l.zrodlo==='telefon'?'t':'w']++; }); dni.forEach(d=>{ if(dn[d.d]) dn[d.d].k=Number(d.google)+Number(d.meta); });
+    const mx=Math.max(1,...Object.values(dn).map(x=>x.f+x.t+x.w));
+    m.append(h('div',{class:'karta'},h('h3',{},'Zgłoszenia dzień po dniu'),h('div',{class:'wyk'},Object.entries(dn).map(([d,x])=>h('div',{class:'kol',title:`${d.slice(8)}.${d.slice(5,7)}: ${x.f} Facebook, ${x.t} telefon, ${x.w} formularz, wydatki ${zl(x.k)}`},h('i',{style:`height:${x.w/mx*100}%;background:#111214`}),h('i',{style:`height:${x.t/mx*100}%;background:#16a34a`}),h('i',{style:`height:${x.f/mx*100}%;background:#2563eb`})))),
+      h('p',{class:'inf'},h('span',{class:'zn facebook'},'Facebook'),' ',h('span',{class:'zn telefon'},'Telefon od 60 s'),' ',h('span',{class:'zn'},'Formularz'),` najwięcej ${mx} dziennie`)));
+    m.append(karta('Skąd przychodzą klienci',z.length?tabela(['Źródło','Zgłoszenia','Umówione','Odrzucone','Wartość'],Object.entries(ZRODLA).map(([k,n])=>[k,n,z.filter(l=>l.zrodlo===k)]).filter(x=>x[2].length).map(([k,n,r])=>[h('span',{class:'zn '+k},n),r.length,r.filter(l=>UM.includes(l.status)).length,r.filter(l=>l.status==='odrzucony').length,zl(r.reduce((a,l)=>a+Number(l.wartosc||0),0))])):brak('Brak zgłoszeń w tym okresie.')),
+      h('p',{class:'inf'},'Status Umówiony przy leadzie wysyła sygnał do reklam na Facebooku, żeby szukały ludzi, którzy się umawiają.'));
+  } catch(e){ bledny(m,e); }
+}
+
+async function terminarz(m){
+  naglowek(m,'Sprzedaż','Terminarz zleceń');
+  try { const r=await pobierz(sb.from('leady').select('*').not('zlecenie_data','is',null).order('zlecenie_data').limit(500)); const dz=iso(new Date());
+    const rys=(t,l)=>m.append(karta(t,l.length?tabela(['Termin','Klient','Telefon','Adres','Usługa','Wartość','Status'],l.map(x=>[fmtD(x.zlecenie_data),x.imie,x.telefon?h('a',{href:'tel:'+x.telefon},x.telefon):'',x.adres,x.usluga,x.wartosc?zl(x.wartosc):'',(STATUSY.find(s=>s[0]===x.status)||[])[1]])):brak('Brak. Datę zlecenia wpisujesz przy leadzie w zakładce Leady.')));
+    rys('Najbliższe',r.filter(x=>iso(new Date(x.zlecenie_data))>=dz)); rys('Minione',r.filter(x=>iso(new Date(x.zlecenie_data))<dz).reverse());
+  } catch(e){ bledny(m,e); }
+}
+async function klienci(m){
+  naglowek(m,'Sprzedaż','Klienci');
+  try { const r=await pobierz(sb.from('leady').select('*').order('utworzono',{ascending:false}).limit(1000)); const k=new Map();
+    r.forEach(l=>{ const t=(l.telefon||'').replace(/\D/g,'').slice(-9)||'id'+l.id; if(!k.has(t)) k.set(t,[]); k.get(t).push(l); });
+    const szuk=h('input',{placeholder:'Szukaj po imieniu, telefonie, adresie'}), box=h('div',{class:'karta tab-wrap'});
+    const rys=()=>{ const q=szuk.value.toLowerCase(); const w=[...k.values()].filter(a=>!q||a.some(l=>[l.imie,l.telefon,l.adres,l.wiadomosc,l.notatka].join(' ').toLowerCase().includes(q)));
+      const pier=(a,p)=>(a.find(l=>l[p])||{})[p]; box.innerHTML=''; box.append(tabela(['Klient','Telefon','Kontakty','Źródła','Zlecenia','Wartość','Ostatnio'],w.map(a=>[pier(a,'imie')||'bez imienia',pier(a,'telefon')?h('a',{href:'tel:'+pier(a,'telefon')},pier(a,'telefon')):'',a.length,[...new Set(a.map(l=>ZRODLA[l.zrodlo]||l.zrodlo))].join(', '),a.filter(l=>UM.includes(l.status)).length,zl(a.reduce((s,l)=>s+Number(l.wartosc||0),0)),fmtD(a[0].utworzono)]))); };
+    szuk.addEventListener('input',rys); rys(); m.append(h('div',{style:'max-width:380px;margin-bottom:14px'},szuk),box);
+  } catch(e){ bledny(m,e); }
+}
+async function kampanie(m){
+  naglowek(m,'Reklamy','Kampanie'); pasekOkresu(m);
+  try { const {od,ddo}=zakres(); const [r,st]=await Promise.all([pobierz(sb.rpc('crm_kampanie',{od,ddo})),pobierz(sb.from('sync_stan').select('*').order('job'))]);
+    for(const [p,n] of [['google','Google Ads'],['meta','Facebook i Instagram']]){ const w=r.filter(x=>x.platform===p);
+      m.append(karta(n,w.length?tabela(['Kampania','Status','Koszt','Wyświetlenia','Kliknięcia','CTR','Za klik',p==='meta'?'Leady':'Konwersje','Koszt wyniku'],w.map(x=>{ const y=Number(p==='meta'?x.leads:x.conv); return [h('div',{},h('b',{},x.campaign),h('div',{class:'inf'},[x.typ,Number(x.budzet)?zl(x.budzet)+' dziennie':''].filter(Boolean).join(', '))),h('span',{class:'zn '+(x.status==='aktywna'?'telefon':'')},x.status||'–'),zl(x.cost),li(x.impr),li(x.clicks),x.impr?(x.clicks/x.impr*100).toFixed(1).replace('.',',')+'%':'–',x.clicks?zl(x.cost/x.clicks):'–',li(y),y?zl(x.cost/y):'–']; })):brak('Brak wydatków w tym okresie.'))); }
+    m.append(karta('Świeżość danych',tabela(['Źródło','Ostatnio','Stan'],st.filter(x=>!/ChatGPT|adminpage/.test(x.job)).map(x=>[x.job,(x.ts||'').slice(0,16).replace('T',' '),x.ok?h('span',{class:'zn telefon'},'działa'):h('span',{class:'zn',style:'color:#dc2626'},'błąd')]))));
+  } catch(e){ bledny(m,e); }
+}
+let platf='meta';
+async function kreacje(m){
+  naglowek(m,'Reklamy','Kreacje'); m.append(h('div',{class:'filtry'},[['meta','Facebook i Instagram'],['google','Google Ads']].map(([id,n])=>h('button',{class:platf===id?'on':'',onclick:()=>{platf=id;uklad();}},n))));
+  try { const r=await pobierz(sb.from('kreacje').select('*').eq('platform',platf).order('cost',{ascending:false}));
+    const roz=(n,a)=>a&&a.filter(Boolean).length?h('details',{},h('summary',{},`${n} (${a.length})`),a.filter(Boolean).map(t=>h('p',{},t))):null;
+    m.append(h('div',{class:'krea'},r.map(x=>h('div',{class:'karta'},h('div',{class:'inf'},x.campaign),h('h3',{},x.nazwa||x.typ,' ',h('span',{class:'zn '+(x.status==='aktywna'?'telefon':'')},x.status)),x.obrazy?.length?h('div',{class:'obr'},x.obrazy.slice(0,4).map(o=>h('img',{src:o,loading:'lazy',alt:''}))):null,
+      roz('Nagłówki',x.naglowki),roz('Teksty',x.opisy),h('p',{},h('b',{},zl(x.cost)),` koszt, ${li(x.impressions)} wyświetleń, ${li(x.clicks)} kliknięć, `,h('b',{},li(x.conversions)),platf==='meta'?' leadów':' konwersji'),h('div',{class:'inf'},'wyniki z 30 dni')))),r.length?null:brak('Brak aktywnych kreacji.'));
+  } catch(e){ bledny(m,e); }
+}
+async function seo(m){
+  naglowek(m,'SEO','Pozycje i wejścia z Google'); pasekOkresu(m);
+  try { const {od,ddo}=zakres(); const [d,f,s]=await Promise.all([pobierz(sb.from('gsc_dzien').select('*').gte('date',od).lte('date',ddo).order('date')),pobierz(sb.rpc('crm_frazy',{od,ddo})),pobierz(sb.rpc('crm_strony',{od,ddo}))]);
+    const c=d.reduce((a,x)=>a+x.clicks,0), i=d.reduce((a,x)=>a+x.impressions,0), p=i?d.reduce((a,x)=>a+x.position*x.impressions,0)/i:null, pl=x=>x==null?'–':String(x).replace('.',',');
+    m.append(h('div',{class:'kafle'},kafel('Wejścia bez reklam',li(c),'z wyszukiwarki Google'),kafel('Wyświetlenia',li(i),'w wynikach'),kafel('Średnia pozycja',p?p.toFixed(1).replace('.',','):'–','mniej znaczy wyżej'),kafel('Dane do',d.length?d.at(-1).date.split('-').reverse().join('.'):'–','Google podaje z opóźnieniem 2 dni')),
+      karta('Frazy',f.length?tabela(['Fraza','Wejścia','Wyświetlenia','Pozycja','Wcześniej'],f.map(x=>[x.q,x.c,x.i,pl(x.p),x.pp==null?'nowa':h('span',{class:x.pp-x.p>.4?'ok':x.pp-x.p<-.4?'zle':''},pl(x.pp))])):brak('Brak danych.')),
+      karta('Strony',s.length?tabela(['Strona','Wejścia','Wyświetlenia','Pozycja'],s.map(x=>[x.s.replace('https://lemonshine.pl',''),x.c,x.i,pl(x.p)])):brak('Brak danych.')));
+  } catch(e){ bledny(m,e); }
+}
+async function ai(m){
+  naglowek(m,'SEO','Widoczność w AI');
+  try { const [p,c]=await Promise.all([pobierz(sb.from('geo_prompts').select('*').eq('active',1).order('id')),pobierz(sb.from('geo_checks').select('id,prompt_id,date,engine,mentioned,cited,answer').order('date'))]); const sil=[...new Set(c.map(x=>x.engine))];
+    const ost=(id,s)=>c.filter(x=>x.prompt_id===id&&x.engine===s).at(-1);
+    m.append(h('div',{class:'kafle'},sil.map(s=>{ const o=p.map(q=>ost(q.id,s)).filter(Boolean); return kafel(s,`${o.filter(x=>x.mentioned).length} z ${o.length}`,'odpowiedzi z LemonShine'); })),
+      karta('O co ludzie pytają',tabela(['Pytanie',...sil],p.map(q=>[q.prompt,...sil.map(s=>{ const o=ost(q.id,s); return o?h('details',{},h('summary',{class:o.mentioned?'ok':''},o.mentioned?'jest':'brak'),h('p',{class:'inf'},o.answer||'')):'–'; })]))));
+  } catch(e){ bledny(m,e); }
+}
+async function raporty(m){
+  naglowek(m,'Reklamy','Raporty miesięczne'); const { data, error } = await sb.storage.from('raporty').list('',{limit:100,sortBy:{column:'name',order:'desc'}}); if(error) return bledny(m,error);
+  const l=h('div',{class:'karta lista'}); for(const f of data){ const { data:u }=await sb.storage.from('raporty').createSignedUrl(f.name,3600); l.append(h('a',{class:'poz',href:u?.signedUrl,target:'_blank',rel:'noopener'},h('b',{},f.name.replace('.pdf','').replace(/[-_]/g,' ')),h('span',{class:'inf'},'otwórz PDF'))); }
+  m.append(data.length?l:brak('Brak raportów.'));
 }
 
 let filtr='wszystkie';
@@ -121,13 +201,16 @@ async function leady(m){
   if(filtr!=='wszystkie') q=q.eq('status',filtr);
   const { data=[], error } = await q;
   if(error){ m.append(h('p',{class:'zle'},error.message)); return; }
-  const tab=h('table',{},h('tr',{},...['Data','Źródło','Usługa','Klient','Telefon','Status','Wartość zł','Notatka'].map(t=>h('th',{},t))));
+  const tab=h('table',{},h('tr',{},...['Data','Źródło','Usługa','Klient','Telefon','Kiedy chce','Status','Data zlecenia','Adres','Wartość zł','Notatka'].map(t=>h('th',{},t))));
   for(const l of data){
     const st=h('select',{onchange:async e=>{ await zapiszLead(l.id,{status:e.target.value}); }},...STATUSY.map(([v,n])=>h('option',{value:v,selected:l.status===v},n)));
     tab.append(h('tr',{},h('td',{},fmtD(l.utworzono)),h('td',{},h('span',{class:'zn '+l.zrodlo},ZRODLA[l.zrodlo]||l.zrodlo),l.kampania?h('div',{class:'inf'},l.kampania):null),
       h('td',{},l.usluga||''),h('td',{},l.imie||'',l.wiadomosc?h('div',{class:'inf'},l.wiadomosc):null),
       h('td',{},l.telefon?h('a',{href:'tel:'+l.telefon},l.telefon):'',l.email?h('div',{class:'inf'},l.email):null),
+      h('td',{},l.termin||''),
       h('td',{},st,l.umowiony_wyslano?h('div',{class:'inf ok'},'sygnał do FB poszedł'):null),
+      h('td',{},h('input',{type:'datetime-local',style:'width:185px',value:l.zlecenie_data?new Date(new Date(l.zlecenie_data).getTime()-new Date(l.zlecenie_data).getTimezoneOffset()*6e4).toISOString().slice(0,16):'',onchange:e=>zapiszLead(l.id,{zlecenie_data:e.target.value?new Date(e.target.value).toISOString():null})})),
+      h('td',{},h('input',{style:'width:150px',value:l.adres||'',onchange:e=>zapiszLead(l.id,{adres:e.target.value||null})})),
       h('td',{},h('input',{type:'number',value:l.wartosc??'',style:'width:90px',onchange:e=>zapiszLead(l.id,{wartosc:e.target.value||null})})),
       h('td',{},h('textarea',{style:'min-height:38px;min-width:160px',onchange:e=>zapiszLead(l.id,{notatka:e.target.value})},l.notatka||''))));
   }
