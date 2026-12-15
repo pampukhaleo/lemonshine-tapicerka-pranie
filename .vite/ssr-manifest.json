@@ -11,7 +11,7 @@
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-before-after-slider-component/dist/build.js?commonjs-module": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/cjs/react-dom.production.min.js?commonjs-exports": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/client.js?commonjs-exports": [
-    "/assets/client-BG8ZzpHa.js"
+    "/assets/client-B7QJZLuS.js"
   ],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/index.js?commonjs-module": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react/cjs/react-jsx-runtime.production.min.js?commonjs-exports": [],
@@ -183,7 +183,7 @@
   "node_modules/react-before-after-slider-component/dist/build.js": [],
   "node_modules/react-dom/cjs/react-dom.production.min.js": [],
   "node_modules/react-dom/client.js": [
-    "/assets/client-BG8ZzpHa.js"
+    "/assets/client-B7QJZLuS.js"
   ],
   "node_modules/react-dom/index.js": [],
   "node_modules/react-fast-compare/index.js": [],
@@ -247,6 +247,7 @@
   "src/components/klient/PranieDlaFirm.tsx": [],
   "src/components/shared/NaszeOpinie.tsx": [],
   "src/components/shared/SekcjeZPanelu.tsx": [],
+  "src/components/shared/TrescHtml.tsx": [],
   "src/components/sprzatanie/DlaczegoLemonShine.tsx": [],
   "src/components/sprzatanie/JakPracujemy.tsx": [],
   "src/components/sprzatanie/SprzataniaServices.tsx": [],
