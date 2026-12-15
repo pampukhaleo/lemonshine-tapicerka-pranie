@@ -7,6 +7,7 @@ import OrderForm from "@/components/OrderForm";
 import NaszeOpinie from "@/components/shared/NaszeOpinie";
 import { Button } from "@/components/ui/button";
 import { RichText } from "@/lib/richText";
+import TrescHtml from "@/components/shared/TrescHtml";
 import { trackPhoneClick } from "@/lib/analytics";
 import { useLandings, useCmsGotowe } from "@/lib/cms";
 import NotFound from "./NotFound";
@@ -27,6 +28,7 @@ type Landing = {
   imageAlt: string;
   formTitle: string;
   sections: Section[];
+  html?: string;
   faq: { q: string; a: string }[];
 };
 
@@ -57,7 +59,7 @@ const UslugaLanding = ({ id }: { id: string }) => {
     {
       "@context": "https://schema.org",
       "@type": "FAQPage",
-      mainEntity: l.faq.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+      mainEntity: (l.faq || []).map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
     },
     {
       "@context": "https://schema.org",
@@ -99,7 +101,7 @@ const UslugaLanding = ({ id }: { id: string }) => {
 
         <article className="container mx-auto px-4 py-12 md:py-16">
           <div className="max-w-3xl mx-auto space-y-10">
-            {l.sections.map((s, i) => (
+            {l.html ? <TrescHtml html={l.html} /> : (l.sections || []).map((s, i) => (
               <section key={i} className="space-y-4">
                 {s.h2 && <h2 className="text-2xl md:text-3xl font-heading font-bold text-foreground">{s.h2}</h2>}
                 {s.paragraphs?.map((p, j) => (
@@ -130,7 +132,7 @@ const UslugaLanding = ({ id }: { id: string }) => {
           <div className="max-w-3xl mx-auto">
             <h2 className="text-2xl md:text-3xl font-heading font-bold text-foreground mb-6">Najczęstsze pytania</h2>
             <div className="space-y-4">
-              {l.faq.map((f, i) => (
+              {(l.faq || []).map((f, i) => (
                 <details key={i} className="group bg-card border border-border rounded-xl p-5">
                   <summary className="cursor-pointer list-none font-semibold text-foreground flex justify-between gap-4">
                     <h3 className="text-base md:text-lg">{f.q}</h3>

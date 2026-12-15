@@ -16,18 +16,40 @@ type Stan = { wiersze: Wiersz[] | null };
 const Ctx = createContext<Stan>({ wiersze: null });
 let pamiec: Wiersz[] | null = null;
 
+// Podgląd szkicu z panelu (?podglad=1): tylko w przeglądarce, w której ktoś jest zalogowany w /adminpage.
+function sesjaPanelu(): string | null {
+  if (!new URLSearchParams(window.location.search).has('podglad')) return null;
+  try {
+    return JSON.parse(localStorage.getItem('sb-sgnzgxcsbpctpzhwirxc-auth-token') || '{}').access_token || null;
+  } catch {
+    return null;
+  }
+}
+
 export function CmsProvider({ children }: { children: React.ReactNode }) {
   const [wiersze, setWiersze] = useState<Wiersz[] | null>(pamiec);
   useEffect(() => {
     if (pamiec) return;
-    fetch(`${CMS_URL}/rest/v1/tresci?select=typ,slug,dane&opublikowane=eq.true`, {
-      headers: { apikey: CMS_KEY, Authorization: `Bearer ${CMS_KEY}` },
+    const sesja = sesjaPanelu();
+    fetch(`${CMS_URL}/rest/v1/tresci?select=typ,slug,dane${sesja ? '' : '&opublikowane=eq.true'}`, {
+      headers: { apikey: CMS_KEY, Authorization: `Bearer ${sesja || CMS_KEY}` },
     })
       .then((r) => (r.ok ? r.json() : null))
       .then((d) => { if (Array.isArray(d)) { pamiec = d; setWiersze(d); } })
       .catch(() => {});
   }, []);
   return <Ctx.Provider value={{ wiersze }}>{children}</Ctx.Provider>;
+}
+
+// Licznik odsłon do panelu: sama liczba na dzień i podstronę, bez danych o osobie i bez ciasteczek.
+export function liczOdslone(sciezka: string) {
+  if (!/^(www\.)?lemonshine\.pl$/.test(window.location.hostname) || navigator.webdriver) return;
+  const p = sciezka.endsWith('/') ? sciezka : `${sciezka}/`;
+  fetch(`${CMS_URL}/rest/v1/rpc/odslona`, {
+    method: 'POST', keepalive: true,
+    headers: { apikey: CMS_KEY, Authorization: `Bearer ${CMS_KEY}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ p }),
+  }).catch(() => {});
 }
 
 export const useCmsGotowe = () => useContext(Ctx).wiersze !== null;

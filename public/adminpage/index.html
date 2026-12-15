@@ -54,6 +54,46 @@ tr.klik{cursor:pointer}tr.klik:hover td{background:#fafafa}.wst{background:var(-
 @media(max-width:820px){.uk{grid-template-columns:1fr}nav{position:fixed;inset:0 30% 0 0;z-index:9;transform:translateX(-100%);transition:.2s;height:100%}nav.otw{transform:none}
 .mob{display:flex;align-items:center;gap:10px;background:var(--bok);color:#fff;padding:12px 16px;position:sticky;top:0;z-index:8}.mob button{background:none;border:0;color:#fff;font-size:22px}
 main{padding:18px 14px}.siatka,.seo2,.podg{grid-template-columns:1fr}.podg .ed{position:static;order:-1}.tab-wrap{overflow-x:auto}.tab-wrap table{min-width:720px}.kafle{grid-template-columns:1fr 1fr}.kafel .w{font-size:22px}}
+/* Wygląd jak panel damiannowaczek.pl: jasne menu, czarny akcent, karty z cienką ramką */
+:root{--akc:#0f172a;--akc2:#fffbeb;--tlo:#f8fafc;--tek:#0f172a;--sz:#64748b;--lin:#e2e8f0}
+body{color:var(--tek)}svg.i{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;flex:none}
+.karta,.kafel,.sek{border:1px solid var(--lin);border-radius:16px;box-shadow:0 1px 2px rgba(0,0,0,.05);background:#fff}
+.btn{border-radius:8px;font-weight:600;padding:9px 16px;border:1px solid var(--akc);display:inline-flex;gap:8px;align-items:center;justify-content:center;text-decoration:none;font-size:14px;line-height:1.3}.btn:hover{background:#1e293b}.btn.jasny:hover{background:#f1f5f9}.btn.jasny{border-color:var(--lin)}.btn:disabled{opacity:.5;cursor:default}
+input,select,textarea{border-radius:8px}input:focus,select:focus,textarea:focus{outline:2px solid #94a3b8}
+.uk{display:block;min-height:100vh}
+nav{background:#fff;color:var(--tek);border-right:1px solid var(--lin);position:fixed;top:0;left:0;width:256px;padding:0;display:flex;flex-direction:column;z-index:9}
+nav .logo{padding:18px 20px;border-bottom:1px solid var(--lin);font-size:20px;font-weight:700}nav .logo small{display:block;font-size:12px;font-weight:400;color:var(--sz);margin-top:4px}
+nav .srod{flex:1;overflow:auto;padding:14px 12px}nav .gr{color:#94a3b8}nav a{color:#334155;border-radius:12px;padding:9px 12px;margin-bottom:3px}nav a:hover{background:#f1f5f9;color:var(--tek)}nav a.on,nav a.on:hover{background:#0f172a;color:#fff}
+nav .stopka{border-top:1px solid var(--lin);padding:16px}nav .kto{display:flex;gap:12px;align-items:center;margin-bottom:12px}nav .kto i{width:36px;height:36px;border-radius:50%;background:#0f172a;color:#fff;display:grid;place-items:center;font-style:normal;font-weight:700}nav .kto b,nav .kto small{display:block;max-width:165px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}nav .kto small{color:var(--sz)}
+.pra{margin-left:256px;min-width:0}.gorny{position:sticky;top:0;z-index:8;background:rgba(255,255,255,.95);border-bottom:1px solid var(--lin);display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 32px}.gorny b{font-size:18px;font-weight:600}.gorny .lewy{display:flex;align-items:center;gap:12px}.gorny .men{display:none}
+.nad{display:none}h2.tyt{font-size:24px;font-weight:700;margin:0 0 4px}.podt{color:#475569;margin:0 0 14px;font-size:15px}
+.glw{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+.pig{display:flex;flex-wrap:wrap;gap:8px}.pig button{border:0;border-radius:999px;padding:7px 13px;box-shadow:0 0 0 1px var(--lin);background:#fff;color:#475569;cursor:pointer}.pig button.on{box-shadow:0 0 0 2px #0f172a}
+.pi{display:inline-block;border-radius:999px;padding:4px 10px;font-size:12px;font-weight:600;background:#f1f5f9;color:#334155;box-shadow:inset 0 0 0 1px #e2e8f0;white-space:nowrap}
+.zie{background:#ecfdf5!important;color:#047857!important;box-shadow:0 0 0 1px #a7f3d0}.zol{background:#fffbeb!important;color:#b45309!important;box-shadow:0 0 0 1px #fde68a}.cze{background:#fff1f2!important;color:#be123c!important;box-shadow:0 0 0 1px #fecdd3}.nie{background:#f0f9ff!important;color:#0369a1!important;box-shadow:0 0 0 1px #bae6fd}.fio{background:#f5f3ff!important;color:#6d28d9!important;box-shadow:0 0 0 1px #ddd6fe}.sza{background:#f1f5f9!important;color:#334155!important}
+.pig button.on.zie,.pig button.on.zol,.pig button.on.sza{box-shadow:0 0 0 2px #0f172a}
+.spis{border:1px solid var(--lin);border-radius:16px;background:#fff;overflow:hidden;box-shadow:0 1px 2px rgba(0,0,0,.05)}.spis>.h{background:#f8fafc;border-bottom:1px solid var(--lin);padding:12px 20px;font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--sz)}
+.wie{display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;padding:16px 20px;border-bottom:1px solid var(--lin)}.wie:last-child{border:0}.min{height:80px;border:1px solid var(--lin);border-radius:12px;overflow:hidden;background:#f8fafc;display:grid;place-items:center;text-align:center;font-size:12px;color:var(--sz)}.min img{width:100%;height:80px;object-fit:cover;display:block}
+.wie .ro{display:flex;justify-content:space-between;gap:16px}.wie .ro>div:first-child{min-width:0}.wie h3{margin:12px 0 4px;font-size:18px;font-weight:600}.wie h3 a{text-decoration:none}.wie .ad{color:var(--sz);font-size:14px;word-break:break-all}.jed{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:12px;color:var(--sz);margin-top:7px}.jed.wz{font-size:14px;color:#475569}
+.akcje{display:flex;gap:8px 16px;flex-wrap:wrap;min-width:200px;align-content:flex-start;margin-top:12px}.akcje a,.akcje button{background:none;border:0;padding:0;color:#0369a1;font-weight:500;cursor:pointer;text-decoration:none;font-size:14px}.akcje a:hover,.akcje button:hover{text-decoration:underline}.akcje .us{color:#e11d48}
+.ms{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;align-items:center;font-size:12px;color:var(--sz)}.ms span{background:#f8fafc;border:1px solid var(--lin);border-radius:8px;padding:3px 8px}.ms span b{color:var(--tek)}
+.stro{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-top:18px;flex-wrap:wrap}.stro .pig button{border-radius:8px}.stro .pig button.on{background:#0f172a;color:#fff}
+.edy{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:20px;align-items:start}.edy aside{position:sticky;top:72px;max-height:calc(100vh - 88px);overflow:auto}.sek{padding:24px;margin-bottom:20px}aside .sek{padding:20px}.sek>h3{margin:0;font-size:18px;font-weight:600}.sek>h3+p,.sek .opi{margin:4px 0 16px;color:var(--sz);font-size:14px}.pole span{font-size:14px;font-weight:500;color:var(--tek);margin-bottom:7px}.pole{margin-bottom:16px}.duzy{font-size:18px;padding:12px}
+.rzad{display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:12px}.szk{border:1px solid var(--lin);border-radius:16px;background:#f8fafc;padding:16px}.szk .et,.kaf3 .et,.wyn .et{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--sz)}
+.redk{border:1px solid var(--lin);border-radius:16px;overflow:hidden}.redk .pas{background:#f8fafc;border-bottom:1px solid var(--lin)}.redk .tr{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 12px;border-bottom:1px solid var(--lin);font-size:12px;color:var(--sz)}.redk .nar{display:flex;gap:4px;align-items:center;overflow-x:auto;padding:8px 12px}.redk .nar button,.redk .tr button{background:#fff;border:1px solid var(--lin);border-radius:8px;height:32px;padding:0 11px;cursor:pointer;font-weight:500;color:var(--tek);white-space:nowrap}.redk .nar button.on{background:#e2e8f0}.redk .tr button.on{background:#0f172a;color:#fff}.redk .nar i{width:1px;height:22px;background:var(--lin);margin:0 4px;flex:none}.redk .nar input{width:40px;height:32px;padding:2px;flex:none}.redk .nar button:disabled{opacity:.4}
+.ProseMirror{min-height:420px;max-height:70vh;overflow:auto;padding:20px;font-size:16px;line-height:1.8;outline:none}.ProseMirror>*{margin:0}.ProseMirror>*+*{margin-top:.9rem}.ProseMirror h1{font-size:1.85rem;line-height:1.2}.ProseMirror h2{font-size:1.5rem;line-height:1.3}.ProseMirror h3{font-size:1.25rem;line-height:1.35}.ProseMirror ul,.ProseMirror ol{padding-left:1.5rem}.ProseMirror li p{margin:0}.ProseMirror a{color:#0369a1;text-decoration:underline}.ProseMirror img{max-width:100%;max-height:380px;border-radius:16px;display:block}.ProseMirror img.ProseMirror-selectednode{outline:3px solid #0ea5e9}.ProseMirror blockquote{border-left:3px solid #94a3b8;padding-left:1rem;color:#475569}.ProseMirror pre{background:#0f172a;color:#e2e8f0;border-radius:16px;padding:1rem;overflow:auto}.ProseMirror td,.ProseMirror th{border:1px solid #cbd5e1;padding:.75rem}.redk .zrodlo{border:0;border-radius:0;min-height:420px;font:13px/1.6 ui-monospace,monospace}.redk.mala .ProseMirror{min-height:180px}
+.wyn{border-radius:16px;padding:11px 16px;text-align:right;box-shadow:none!important}.wyn .et{color:inherit}.wyn b{font-size:24px}.dwa{display:grid;grid-template-columns:1fr 1fr;gap:20px}.kaf3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:14px}.kaf3 div{background:#fff;border:1px solid var(--lin);border-radius:12px;padding:12px}.kaf3 b{display:block;font-size:18px;margin-top:7px}.pkty div{display:flex;gap:11px;align-items:flex-start;background:#fff;border:1px solid var(--lin);border-radius:12px;padding:9px 12px;margin-bottom:8px;font-size:14px}.pkty div:before{content:'';width:10px;height:10px;border-radius:50%;background:#fb7185;margin-top:5px;flex:none}.pkty .jest:before{background:#10b981}
+.kol2{display:grid;gap:8px;margin-bottom:16px}.kol2 .btn{width:100%}.dol{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.dol .btn:first-child{flex:1}
+.mian{position:relative;border:1px solid var(--lin);border-radius:10px;overflow:hidden;margin-bottom:12px}.mian img{width:100%;height:190px;object-fit:cover;display:block}.mian button{position:absolute;top:8px;right:8px}.tagi{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.tagi button{border:1px solid var(--lin);background:#f8fafc;border-radius:999px;padding:6px 12px;cursor:pointer}
+.med{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}.med>div{border:1px solid var(--lin);border-radius:10px;background:#fff;overflow:hidden}.med img{width:100%;height:180px;object-fit:cover;display:block;background:#f1f5f9}.med .c{padding:12px}.med .c b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:500}.med input{font:12px ui-monospace,monospace;padding:5px 8px;background:#f8fafc;margin:8px 0}.med .btn{width:100%;margin-bottom:6px}
+.okno{position:fixed;inset:0;background:rgba(15,23,42,.5);z-index:50;display:grid;place-items:center;padding:16px}.okno>div{background:#fff;border-radius:16px;padding:24px;width:100%;max-width:460px;max-height:86vh;overflow:auto}.okno>div.szer{max-width:900px}.okno h3{margin:0 0 14px;font-size:20px}.wyb{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin-top:14px}.wyb button{border:1px solid var(--lin);border-radius:10px;background:#fff;padding:0;overflow:hidden;cursor:pointer;font-size:12px;color:var(--sz)}.wyb button:hover{border-color:#0ea5e9}.wyb img{width:100%;height:110px;object-fit:cover;display:block}.wyb span{display:block;padding:6px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.kom{position:fixed;right:20px;bottom:20px;z-index:60;background:#0f172a;color:#fff;border-radius:10px;padding:13px 18px;box-shadow:0 10px 30px rgba(0,0,0,.2);max-width:calc(100vw - 40px)}.kom.blad{background:#be123c}
+.ramka{height:70vh}.edy .ed{display:none}.edy .ed.akt{display:block;border-color:#0ea5e9}.ed textarea{min-height:150px}
+main{padding:32px}
+@media(max-width:1180px){.edy{grid-template-columns:minmax(0,1fr)}.edy aside{position:static;max-height:none}.edy .ed.akt{position:fixed;left:0;right:0;bottom:0;margin:0;z-index:20;max-height:52vh;overflow:auto;border-radius:16px 16px 0 0;box-shadow:0 -10px 40px rgba(0,0,0,.2)}}
+@media(max-width:1020px){nav{transform:translateX(-100%);transition:.2s;inset:0 auto 0 0;height:100%}nav.otw{transform:none;box-shadow:0 0 0 100vmax rgba(15,23,42,.4)}.pra{margin:0}.gorny{padding:10px 16px}.gorny .men{display:inline-flex}}
+@media(max-width:820px){main{padding:18px 14px}.wie{grid-template-columns:1fr;padding:16px}.min,.min img{height:150px}.wie .ro{display:block}.rzad,.dwa{grid-template-columns:minmax(0,1fr)}.sek{padding:16px}.glw .btn{width:100%}.ProseMirror{min-height:320px;padding:14px}.redk .tr p{display:none}}
+@media(min-width:821px){.redk .nar{flex-wrap:wrap}}
 #lovable-badge,[id^=lovable-badge],a[href*='lovable.dev/projects']{display:none!important}
 </style></head><body><div id="app"></div>
 <script type="module">
@@ -81,21 +121,26 @@ function logowanie(blad=''){
 }
 
 let widok = location.hash.slice(1) || 'kokpit';
+const SKROTY={podstrony:'strony',zdjecia:'media'};
 function uklad(){
-  app.innerHTML='';
-  const poz=(id,naz)=>h('a',{class:widok.split('/')[0]===id?'on':'',href:'#'+id,html:`<svg viewBox="0 0 24 24">${ik[id]}</svg>${naz}`});
-  const nav=h('nav',{}, h('div',{class:'logo',html:'Lemon<b>Shine</b>'}),
-    h('div',{class:'gr'},'SPRZEDAŻ'), poz('kokpit','Kokpit'), poz('leady','Leady'), poz('terminarz','Terminarz'), poz('klienci','Klienci'),
-    h('div',{class:'gr'},'REKLAMY I SEO'), poz('kampanie','Kampanie'), poz('kreacje','Kreacje'), poz('seo','SEO'), poz('ai','Widoczność w AI'), poz('raporty','Raporty'),
-    h('div',{class:'gr'},'STRONA'), poz('podstrony','Podstrony'), poz('wpisy','Wpisy'), poz('cennik','Cennik'), poz('zdjecia','Zdjęcia'),
-    h('div',{class:'wyl'}, h('a',{onclick:async()=>{await sb.auth.signOut(); logowanie();}},'Wyloguj')));
+  app.innerHTML=''; brudne=false; document.querySelectorAll('.okno').forEach(x=>x.remove());
+  const [w0,arg]=widok.split('/'), w=SKROTY[w0]||w0, zazn=w==='nowy'?(arg==='podstrona'?'strony':'wpisy'):w==='edytuj'?zakladka:w;
+  const poz=(id,naz,iko)=>h('a',{'data-z':id,class:zazn===id?'on':'',href:'#'+id,html:`<svg viewBox="0 0 24 24">${ik[iko||id]}</svg>${naz}`});
+  const kto=h('b',{},''), lit=h('i',{},'L'); sb.auth.getSession().then(({data})=>{ const u=data.session?.user, n=u?.user_metadata?.nazwa||(u?.email||'').split('@')[0]; kto.textContent=n; lit.textContent=(n[0]||'L').toUpperCase(); });
+  const nav=h('nav',{}, h('div',{class:'logo'},'Panel Admina',h('small',{},'LemonShine')),
+    h('div',{class:'srod'}, poz('kokpit','Kokpit'), poz('wpisy','Wpisy'), poz('strony','Strony','podstrony'), poz('media','Media','zdjecia'), poz('cennik','Cennik'),
+    h('div',{class:'gr'},'SPRZEDAŻ'), poz('leady','Leady'), poz('terminarz','Terminarz'), poz('klienci','Klienci'),
+    h('div',{class:'gr'},'REKLAMY I SEO'), poz('kampanie','Kampanie'), poz('kreacje','Kreacje'), poz('seo','SEO'), poz('ai','Widoczność w AI'), poz('raporty','Raporty')),
+    h('div',{class:'stopka'}, h('div',{class:'kto'},lit,h('div',{},kto,h('small',{},'Administrator'))), h('button',{class:'btn jasny',style:'width:100%',onclick:async()=>{await sb.auth.signOut(); logowanie();}},'Wyloguj')));
   const main=h('main',{});
-  app.append(h('div',{class:'mob'},h('button',{onclick:()=>nav.classList.toggle('otw')},'☰'),h('b',{},'LemonShine')), h('div',{class:'uk'},nav,main));
-  nav.addEventListener('click',e=>{ if(e.target.closest('a')) nav.classList.remove('otw'); });
-  const [w,arg]=widok.split('/');
-  ({kokpit,leady,terminarz,klienci,kampanie,kreacje,seo,ai,raporty,podstrony:()=>lista('podstrona'),wpisy:()=>lista('wpis'),cennik,zdjecia,edytuj:()=>edytuj(arg)}[w]||kokpit)(main);
+  app.append(nav,h('div',{class:'pra'},h('header',{class:'gorny'},h('div',{class:'lewy'},h('button',{class:'btn jasny men',style:'padding:7px 11px','aria-label':'Menu',onclick:e=>{e.stopPropagation();nav.classList.toggle('otw');}},'☰'),h('b',{},'Panel zarządzania')),h('a',{class:'btn jasny',href:'/',target:'_blank',style:'padding:7px 13px'},'Zobacz stronę')),main));
+  app.onclick=e=>{ if(nav.classList.contains('otw')&&(e.target.closest('nav a')||!e.target.closest('nav'))) nav.classList.remove('otw'); };
+  ({kokpit,leady,terminarz,klienci,kampanie,kreacje,seo,ai,raporty,strony:()=>lista('podstrona'),wpisy:()=>lista('wpis'),cennik,media:zdjecia,edytuj:()=>edytuj(arg),nowy:m=>nowy(m,arg)}[w]||kokpit)(main)?.catch?.(e=>bledny(main,e));
 }
-window.addEventListener('hashchange',()=>{ widok=location.hash.slice(1)||'kokpit'; uklad(); });
+let zakladka='', cofam=false; const zaznacz=id=>{ zakladka=id; document.querySelectorAll('nav a').forEach(a=>a.classList.toggle('on',a.dataset.z===id)); };
+window.addEventListener('hashchange',async()=>{ if(cofam){cofam=false;return;} const cel=location.hash.slice(1)||'kokpit';
+  if(brudne){ cofam=true; location.hash=widok; if(!await pytaj('Są niezapisane zmiany','Jeśli wyjdziesz, zmiany przepadną.',[],'Wyjdź bez zapisu',true)) return; brudne=false; if(cel===widok) return; location.hash=cel; return; }
+  widok=cel; scrollTo(0,0); uklad(); });
 const naglowek=(m,nad,t)=>m.append(h('div',{class:'nad'},nad),h('h2',{class:'tyt'},t));
 
 const zl=x=>x==null||!isFinite(x)?'–':Number(x).toLocaleString('pl-PL',{maximumFractionDigits:x<100?2:0})+' zł';
@@ -225,59 +270,181 @@ async function zapiszLead(id,zm){ const { error } = await sb.from('leady').updat
 async function dodajLead(){ const tel=prompt('Telefon klienta'); if(!tel) return; const usl=prompt('Usługa (np. pranie kanapy)')||null;
   const { error } = await sb.from('leady').insert({zrodlo:'telefon',telefon:tel,usluga:usl}); if(error) alert(error.message); else uklad(); }
 
-let publikacjaP; const publikacja=()=>publikacjaP??=fetch('/adminpage/publikacja.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({czas:null,strony:{}}));
-const adresTresci=t=>t.typ==='wpis'?`/blog/${t.slug}/`:t.typ==='podstrona'?`/${t.slug}/`:t.typ==='strona'?(t.dane.adres||'/'):'/cennik/';
-const pktZn=n=>h('span',{class:'pkt '+(n>=80?'do':n>=55?'sr':'')},n+'%');
-const stan=(t,p)=>!t.opublikowane?'szkic':p.czas&&t.zmieniono>p.czas?h('span',{style:'color:#c2410c;font-weight:600'},'czeka na publikację'):h('span',{class:'ok'},'opublikowane');
+// ---- Okienka i komunikaty
+const komunikat=(t,blad)=>{ document.querySelectorAll('.kom').forEach(x=>x.remove()); const k=h('div',{class:'kom'+(blad?' blad':''),role:'status'},t); document.body.append(k); setTimeout(()=>k.remove(),blad?8000:3500); };
+// Zwraca obiekt z wartościami pól albo null po anulowaniu.
+const pytaj=(tytul,opis,pola=[],ok='OK',zle=false)=>new Promise(res=>{ const inp=pola.map(([n,w])=>h('input',{value:w||'',placeholder:n})); const kon=w=>{tlo.remove();res(w);};
+  const f=h('form',{onsubmit:e=>{e.preventDefault();kon(inp.map(i=>i.value.trim()));}},h('h3',{},tytul),opis?h('p',{class:'opi'},opis):null,pola.map(([n],i)=>h('label',{class:'pole'},h('span',{},n),inp[i])),h('div',{class:'dol'},h('button',{class:'btn'+(zle?' czer':'')},ok),h('button',{class:'btn jasny',type:'button',onclick:()=>kon(null)},'Anuluj')));
+  const tlo=h('div',{class:'okno',onclick:e=>e.target===tlo&&kon(null)},h('div',{},f)); document.body.append(tlo); (inp[0]||f.querySelector('.btn')).focus(); });
 
+// ---- Media: zdjęcia wgrane w panelu i te, które są w plikach strony
+let mediaP; const media=swiezo=>swiezo||!mediaP?(mediaP=Promise.all([sb.storage.from('media').list('',{limit:1000,sortBy:{column:'created_at',order:'desc'}}),fetch('/adminpage/media.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>[])]).then(([w,s])=>[
+  ...(w.data||[]).filter(f=>f.id).map(f=>({url:sb.storage.from('media').getPublicUrl(f.name).data.publicUrl,nazwa:f.name.replace(/^\d{13}-/,''),plik:f.name,rozmiar:f.metadata?.size||0})),...s])):mediaP;
+// Duże zdjęcia zmniejszam przed wysłaniem, żeby strona ładowała się szybko.
+async function zmniejsz(plik){ if(!/jpeg|png|webp/.test(plik.type)||plik.size<3e5) return plik; try { const b=await createImageBitmap(plik), k=Math.min(1,1920/Math.max(b.width,b.height)), c=h('canvas',{width:Math.round(b.width*k),height:Math.round(b.height*k)}); c.getContext('2d').drawImage(b,0,0,c.width,c.height);
+  const o=await new Promise(r=>c.toBlob(r,'image/webp',.85)); return o&&o.type==='image/webp'&&o.size<plik.size?new File([o],plik.name.replace(/\.\w+$/,'')+'.webp',{type:o.type}):plik; } catch { return plik; } }
+async function wgraj(zrodlo){ if(!zrodlo) return null; const plik=await zmniejsz(zrodlo), nazwa=Date.now()+'-'+adresZ(plik.name.replace(/\.\w+$/,''))+(plik.name.match(/\.\w+$/)||[''])[0].toLowerCase();
+  const { error } = await sb.storage.from('media').upload(nazwa,plik,{contentType:plik.type}); if(error){komunikat('Nie udało się wgrać '+zrodlo.name+': '+error.message,true);return null;}
+  mediaP=null; return sb.storage.from('media').getPublicUrl(nazwa).data.publicUrl; }
+const plikInp=(wiele,f)=>h('input',{type:'file',accept:'image/*',multiple:wiele,hidden:true,onchange:async e=>{ const pl=[...e.target.files]; if(!pl.length) return; komunikat('Przesyłanie…'); const u=[]; for(const p of pl){ const x=await wgraj(p); if(x) u.push(x); } e.target.value=''; if(u.length){ komunikat(u.length===1?'Plik przesłany':`Przesłano pliki: ${u.length}`); f(u); } }});
+const galeria=()=>new Promise(async res=>{ const kon=u=>{tlo.remove();res(u);}, box=h('div',{class:'wyb'},'Ładowanie…'), pl=plikInp(false,u=>kon(u[0])), szuk=h('input',{placeholder:'Szukaj po nazwie',oninput:()=>rys()});
+  const tlo=h('div',{class:'okno',onclick:e=>e.target===tlo&&kon(null)},h('div',{class:'szer'},h('div',{class:'glw',style:'margin-bottom:12px'},h('h3',{style:'margin:0'},'Wybierz lub wgraj obraz'),h('button',{class:'btn jasny maly',type:'button',onclick:()=>kon(null)},'Zamknij')),h('div',{class:'rzad'},szuk,h('button',{class:'btn',type:'button',onclick:()=>pl.click()},'Dodaj z dysku')),pl,box)); document.body.append(tlo);
+  const l=await media(), rys=()=>{ const q=szuk.value.toLowerCase(); box.replaceChildren(...l.filter(x=>x.nazwa.toLowerCase().includes(q)).map(x=>h('button',{type:'button',onclick:()=>kon(x.url)},h('img',{src:x.url,loading:'lazy',alt:''}),h('span',{},x.nazwa)))); }; rys(); });
+async function zdjecia(m){
+  const pl=plikInp(true,async()=>{await media(true);rys();}), box=h('div',{class:'med'}), ile=h('p',{class:'inf'}), szuk=h('input',{placeholder:'Szukaj po nazwie',style:'max-width:320px',oninput:()=>rys()});
+  m.append(h('h2',{class:'tyt'},'Media'),h('p',{class:'podt'},'Zarządzaj plikami i obrazkami'),h('div',{class:'sek glw',style:'align-items:center'},h('div',{},h('b',{},'Prześlij nowy plik'),h('p',{class:'opi',style:'margin-bottom:0'},'Możesz zaznaczyć kilka zdjęć i dodać je jednym ruchem')),h('button',{class:'btn',onclick:()=>pl.click()},'Wybierz pliki'),pl),h('div',{class:'glw',style:'margin-bottom:14px'},szuk,ile),box);
+  const kopiuj=async u=>{ try { await navigator.clipboard.writeText(u); } catch { const t=h('textarea',{},u); document.body.append(t); t.select(); document.execCommand('copy'); t.remove(); } komunikat('Pełny adres URL został skopiowany'); };
+  const usun=async x=>{ const { data, error }=await sb.from('tresci').select('slug,dane'); if(error) return komunikat(error.message,true); const gdzie=data.filter(t=>JSON.stringify(t.dane).includes(x.plik)).map(t=>t.dane.nazwa||t.dane.title||t.dane.h1||t.slug);
+    if(gdzie.length) return pytaj('Zdjęcie jest używane','Najpierw zamień je tutaj: '+gdzie.join(', ')); if(!await pytaj('Usunąć zdjęcie?',x.nazwa+' zniknie na stałe.',[],'Usuń',true)) return;
+    const r=await sb.storage.from('media').remove([x.plik]); if(r.error) return komunikat(r.error.message,true); komunikat('Zdjęcie usunięte'); await media(true); rys(); };
+  const rys=async()=>{ const q=szuk.value.toLowerCase(), l=(await media()).filter(x=>x.nazwa.toLowerCase().includes(q)); ile.textContent=`Pliki: ${l.length}`; box.replaceChildren(...l.map(x=>{ const u=new URL(x.url,'https://lemonshine.pl').href; return h('div',{},h('img',{src:x.url,loading:'lazy',alt:x.nazwa}),h('div',{class:'c'},h('b',{title:x.nazwa},x.nazwa),h('span',{class:'inf'},(x.rozmiar/1024).toFixed(1)+' KB'+(x.plik?'':', plik strony')),h('input',{value:u,readonly:true,onclick:e=>e.target.select()}),h('button',{class:'btn jasny maly',onclick:()=>kopiuj(u)},'Kopiuj adres'),x.plik?h('button',{class:'btn czer maly',onclick:()=>usun(x)},'Usuń'):null)); })); };
+  await media(true); await rys();
+}
+
+// ---- Wpisy i strony: wspólne
+let publikacjaP; const publikacja=()=>publikacjaP??=fetch('/adminpage/publikacja.json',{cache:'no-store'}).then(r=>r.json()).catch(()=>({czas:null,strony:{}}));
+const adresZ=s=>(s||'').toLowerCase().replace(/ł/g,'l').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,90);
+const adresTresci=t=>t.typ==='wpis'?`/blog/${t.slug}/`:t.typ==='podstrona'?`/${t.slug}/`:t.typ==='strona'?(t.dane.adres||'/'):'/cennik/';
+const tytulTresci=t=>t.dane.nazwa||t.dane.title||t.dane.h1||t.slug;
+const stanT=t=>!t.opublikowane?'szkice':t.publikacja&&new Date(t.publikacja)>new Date()?'zaplanowane':'opublikowane';
+const STAN={opublikowane:['Opublikowany','zie'],zaplanowane:['Zaplanowany','zol'],szkice:['Szkic','sza']};
+const pelna=s=>new Date(s).toLocaleString('pl-PL',{day:'numeric',month:'long',year:'numeric',hour:'2-digit',minute:'2-digit'});
+const klPkt=n=>n>=80?'zie':n>=55?'zol':'cze';
+const ZDJ_STARE={'sprzatanie-po-remoncie':'','sprzatanie-biur':''}, zdjT=t=>{ const u=t.typ==='strona'?t.dane.ogImage:t.typ==='wpis'?t.dane.mainPicture:t.dane.image; return !u||u in ZDJ_STARE?'':/^(https?:|\/)/.test(u)?u:'/'+u; };
+async function usunT(t){ const zywy=stanT(t)==='opublikowane'; if(!await pytaj(t.typ==='wpis'?'Usunąć wpis?':'Usunąć stronę?',`„${tytulTresci(t)}” zniknie na stałe${zywy?', a jego adres przestanie działać. Jeśli ma tylko zniknąć ze strony, zapisz go jako szkic':''}.`,[],'Usuń',true)) return false;
+  const { error }=await sb.from('tresci').delete().eq('id',t.id); if(error){komunikat(error.message,true);return false;} komunikat('Usunięte'); return true; }
+const kafelki=(t,o,g)=>{ const s=stanT(t), d=s==='szkice'?'Szkic, ostatnia zmiana '+pelna(t.zmieniono):s==='zaplanowane'?'Zaplanowany na '+pelna(t.publikacja):t.publikacja?'Opublikowany '+pelna(t.publikacja):'Ostatnia zmiana '+pelna(t.zmieniono), k=(n,w)=>h('span',{},n+' ',h('b',{},w));
+  return h('div',{},h('div',{class:'ms'},d),s==='opublikowane'?h('div',{class:'ms'},k('Wyświetlenia',li(o?.razem)),k('30 dni',li(o?.d30)),k('7 dni',li(o?.d7)),k('Dziś',li(o?.dzis)),k('Kliknięcia z Google',li(g?.c)),k('Pokazania w Google',li(g?.i)),k('Śr. pozycja',g?.p?String(g.p).replace('.',','):'brak')):null); };
+
+const filtrL={}, stronaL={};
 async function lista(typ){
-  const m=$('main'); naglowek(m,'Strona',typ==='wpis'?'Wpisy na blogu':'Podstrony');
-  const typy=typ==='wpis'?['wpis']:['strona','podstrona'];
+  const m=$('main'), wp=typ==='wpis', NA=10;
   try {
-    const ddo=iso(new Date()), od=iso(new Date(Date.now()-89*864e5));
-    const [wsz,g,p]=await Promise.all([pobierz(sb.from('tresci').select('id,typ,slug,dane,opublikowane,zmieniono').in('typ',typy)), sb.rpc('crm_strony',{od,ddo}).then(r=>r.data||[]), publikacja()]);
-    const G={}; g.forEach(x=>G[x.s.replace('https://lemonshine.pl','')]=x);
-    const kol=['glowna','pranie-tapicerki','mycie-okien','biznes','outsourcing','cennik','blog','polityka-prywatnosci'];
-    const poz=t=>t.slug==='wspolne'?99:t.slug==='polityka-prywatnosci'?98:t.typ==='podstrona'?10:kol.indexOf(t.slug);
-    const data=wsz.sort((a,b)=>typ==='wpis'?(b.dane.date||'').localeCompare(a.dane.date||''):poz(a)-poz(b)||a.slug.localeCompare(b.slug));
-    const czeka=data.filter(t=>t.opublikowane&&p.czas&&t.zmieniono>p.czas).length;
-    if(czeka) m.append(h('div',{class:'wst'},`Zmiany czekające na publikację: ${czeka}. Na stronie widać je od razu, do kodu strony dla Google trafią przy najbliższej publikacji.`));
-    m.append(h('div',{class:'filtry'},h('button',{class:'on',onclick:()=>nowa(typ)},typ==='wpis'?'+ Nowy wpis':'+ Nowa podstrona')));
-    const tb=h('table',{},h('tr',{},['Strona','Fraza główna','SEO','Wejścia 90 dni','Wyświetlenia','Pozycja','Stan'].map(x=>h('th',{},x))));
-    for(const t of data){ const ad=adresTresci(t), x=G[ad], wsp=t.slug==='wspolne', kS=h('td',{},'');
-      tb.append(h('tr',{class:'klik',onclick:()=>{location.hash='edytuj/'+t.id;}},h('td',{},h('a',{href:'#edytuj/'+t.id,style:'font-weight:700;text-decoration:none'},t.dane.nazwa||t.dane.title||t.dane.h1||t.slug),h('div',{class:'inf'},wsp?'na każdej podstronie':ad)),
-        h('td',{},wsp?'':t.dane.fraza||h('span',{class:'inf'},'nie ustawiona')),kS,h('td',{},wsp?'':x?x.c:'0'),h('td',{},wsp?'':x?x.i:'0'),h('td',{},x&&!wsp?String(x.p).replace('.',','):wsp?'':'–'),h('td',{},stan(t,p))));
-      if(wsp||t.slug==='polityka-prywatnosci'||t.slug==='blog') continue;
-      if(t.typ==='strona') docStrony(t,data.find(y=>y.slug==='wspolne')).then(d=>kS.append(pktZn(ocena(zDoc(d.doc,t.dane)).pkt))).catch(()=>{}); else kS.append(pktZn(ocena(zDanych(t.typ,t.dane)).pkt)); }
-    m.append(h('div',{class:'karta tab-wrap'},tb),h('p',{class:'inf'},'Wejścia, wyświetlenia i pozycja pochodzą z Google Search Console, bez reklam.'));
+    const ddo=iso(new Date()), od=iso(new Date(Date.now()-27*864e5));
+    const [wsz,g,o,p]=await Promise.all([pobierz(sb.from('tresci').select('*').in('typ',wp?['wpis']:['strona','podstrona'])), sb.rpc('crm_strony',{od,ddo}).then(r=>r.data||[]), sb.rpc('crm_odslony').then(r=>r.data||[]), publikacja()]);
+    const G={}, O={}; g.forEach(x=>G[x.s.replace('https://lemonshine.pl','')]=x); o.forEach(x=>O[x.s]=x);
+    const kol=['glowna','pranie-tapicerki','mycie-okien','biznes','outsourcing','cennik','blog'], poz=t=>t.slug==='wspolne'?99:t.slug==='polityka-prywatnosci'?98:t.typ==='podstrona'?10:kol.indexOf(t.slug);
+    const data=wsz.sort((a,b)=>wp?(b.publikacja||b.zmieniono).localeCompare(a.publikacja||a.zmieniono):poz(a)-poz(b)||a.slug.localeCompare(b.slug)), wspolne=data.find(y=>y.slug==='wspolne');
+    const ile=s=>data.filter(t=>stanT(t)===s).length, czeka=data.filter(t=>stanT(t)==='opublikowane'&&p.czas&&(t.zmieniono>p.czas||t.publikacja>p.czas)).length, box=h('div',{}), pig=h('div',{class:'pig'});
+    m.replaceChildren(h('div',{class:'glw'},h('div',{},h('h2',{class:'tyt'},wp?'Wpisy':'Strony'),h('p',{class:'podt'},'Data publikacji albo plan, wyświetlenia strony, adres i SEO.'),pig),h('a',{class:'btn',href:'#nowy/'+typ},'+ '+(wp?'Dodaj nowy wpis':'Dodaj nową stronę'))),
+      czeka?h('div',{class:'wst',style:'border:1px solid #fde68a;color:#92400e'},`Zmiany zapisane po ostatniej publikacji kodu: ${czeka}. Odwiedzający widzą je od razu, do wersji dla Google trafią przy najbliższej publikacji w Lovable.`):'',box);
+    const rys=()=>{ const f=filtrL[typ]||'wszystkie', l=f==='wszystkie'?data:data.filter(t=>stanT(t)===f), stron=Math.max(1,Math.ceil(l.length/NA)), s=stronaL[typ]=Math.min(stronaL[typ]||1,stron), idz=x=>{stronaL[typ]=x;rys();scrollTo(0,0);};
+      pig.replaceChildren(...[['wszystkie','Wszystkie',data.length,''],['opublikowane','Opublikowane',ile('opublikowane'),'zie'],['zaplanowane','Zaplanowane',ile('zaplanowane'),'zol'],['szkice','Szkice',ile('szkice'),'sza']].map(([id,n,i,k])=>h('button',{class:k+(f===id?' on':''),onclick:()=>{filtrL[typ]=id;stronaL[typ]=1;rys();}},n+': ',h('b',{},i))));
+      if(!l.length) return box.replaceChildren(h('div',{class:'sek',style:'text-align:center;border-style:dashed;padding:48px'},h('h3',{},'Brak pozycji'),h('p',{class:'opi'},wp?'Zacznij od utworzenia wpisu.':'Zacznij od utworzenia strony.')));
+      box.replaceChildren(h('div',{class:'spis'},h('div',{class:'h'},`Pokazane ${(s-1)*NA+1}-${Math.min(s*NA,l.length)} z ${l.length} ${wp?'wpisów':'stron'}`),l.slice((s-1)*NA,s*NA).map(wiersz)),
+        h('div',{class:'stro'},h('span',{class:'inf'},`Na jednej stronie widać do ${NA} pozycji. Kliknięcia i pozycja z Google z 28 dni, bez reklam. Wyświetlenia liczone od 15.12.2026.`),stron>1?h('div',{class:'pig'},h('button',{disabled:s===1,onclick:()=>idz(s-1)},'Poprzednia'),Array.from({length:stron},(_,i)=>h('button',{class:i+1===s?'on':'',onclick:()=>idz(i+1)},i+1)),h('button',{disabled:s===stron,onclick:()=>idz(s+1)},'Następna')):null)); };
+    const wiersz=t=>{ const d=t.dane, ad=adresTresci(t), sam=t.slug==='wspolne', st=stanT(t), [sn,sk]=STAN[st], z=zdjT(t), alt=t.typ==='wpis'?d.mainPictureAlt:d.imageAlt, op=d.seoDescription||d.description, pkt=h('span',{class:'pi'},'SEO …');
+      const bezS=sam||['polityka-prywatnosci','blog'].includes(t.slug), ust=n=>{pkt.className='pi '+klPkt(n);pkt.textContent=`SEO ${n}/100`;};
+      if(!bezS) t.typ==='strona'?docStrony(t,wspolne).then(x=>ust(ocena(zDoc(x.doc,d)).pkt)).catch(()=>pkt.remove()):ust(ocena(zDanych(t.typ,d)).pkt);
+      const opublikuj=async()=>{ const teraz=new Date().toISOString(), zm={opublikowane:true,publikacja:teraz}; if(wp) zm.dane={...d,date:iso(new Date())}; const { error }=await sb.from('tresci').update(zm).eq('id',t.id); error?komunikat(error.message,true):(komunikat('Opublikowane'),lista(typ)); };
+      return h('article',{class:'wie'},h('div',{class:'min'},z?h('img',{src:z,alt:alt||'',loading:'lazy'}):sam?'Menu i stopka':'Brak miniatury'),h('div',{class:'ro'},h('div',{},h('div',{class:'pig'},h('span',{class:'pi '+sk},sn),d.category?h('span',{class:'pi nie'},d.category):null,wp?null:h('span',{class:'pi'},t.typ==='strona'?'Stała':'Podstrona usługi'),bezS?null:pkt,d.fraza?h('span',{class:'pi fio'},d.fraza):null),
+        h('h3',{},h('a',{href:'#edytuj/'+t.id},tytulTresci(t))),h('div',{class:'ad'},sam?'na każdej podstronie':ad),sam?null:kafelki(t,O[ad],G[ad]),sam?null:h('div',{class:'jed'},'SEO: '+(op||'brak opisu w Google')),d.excerpt||d.lead?h('div',{class:'jed wz'},d.excerpt||d.lead):null,z&&t.typ!=='strona'?h('div',{class:'jed'},'ALT: '+(alt||`domyślnie tytuł „${tytulTresci(t)}”`)):null),
+        h('div',{class:'akcje'},h('a',{href:'#edytuj/'+t.id},'Edytuj'),sam?null:h('a',{href:ad+(st==='opublikowane'?'':'?podglad=1'),target:'_blank'},'Podgląd'),st==='opublikowane'?null:h('button',{onclick:opublikuj},st==='zaplanowane'?'Publikuj teraz':'Opublikuj'),t.typ==='strona'?null:h('button',{class:'us',onclick:async()=>{if(await usunT(t)) lista(typ);}},'Usuń')))); };
+    rys();
   } catch(e){ bledny(m,e); }
 }
 
+// ---- Treść: dotychczasowe bloki zamieniane na HTML edytora
+const ucieknij=s=>(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+const wLinii=s=>ucieknij(s).replace(/\[(.+?)\]\((.+?)\)/g,'<a href="$2">$1</a>').replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>');
+const listaH=(l,num)=>l?.length?`<${num?'ol':'ul'}>${l.map(x=>`<li><p>${wLinii(x)}</p></li>`).join('')}</${num?'ol':'ul'}>`:'';
+function trescHtml(typ,d){ if(d.html) return d.html;
+  if(typ==='podstrona') return (d.sections||[]).map(s=>(s.h2?`<h2>${ucieknij(s.h2)}</h2>`:'')+(s.paragraphs||[]).map(p=>`<p>${wLinii(p)}</p>`).join('')+listaH(s.list,s.ordered)).join('');
+  return (d.content||[]).map(b=>b.type==='heading'?`<h${b.level||2}>${ucieknij(b.content)}</h${b.level||2}>`:b.type==='list'?listaH(b.items,b.listType==='ordered'):b.type==='image'?`<img src="${ucieknij(/^(https?:|\/)/.test(b.content)?b.content:'/'+b.content)}" alt="${ucieknij(b.alt)}">`+(b.caption?`<p><em>${ucieknij(b.caption)}</em></p>`:''):`<p>${wLinii(b.content)}</p>`).join(''); }
+const doHtml=s=>new DOMParser().parseFromString(s||'','text/html').body;
+
 // ---- SEO: te same punkty dla stałych stron, podstron usług i wpisów
 const norm=s=>(s||'').toLowerCase().replace(/[^a-z0-9ąćęłńóśźż]+/g,' ').trim();
-const zawiera=(t,f)=>{ const sl=norm(t).split(' '), fr=norm(f).split(' ').filter(x=>x.length>2); return !!fr.length&&fr.every(x=>{const r=x.length>6?x.slice(0,-3):x.length>4?x.slice(0,-2):x; return sl.some(y=>y.startsWith(r));}); };
-const linkow=s=>(s.match(/\]\((\/|https:\/\/lemonshine\.pl)/g)||[]).length;
-function zDanych(typ,d){ const p=typ==='podstrona';
-  const bl=p?(d.sections||[]).flatMap(s=>[...(s.paragraphs||[]),...(s.list||[])]):(d.content||[]).flatMap(b=>b.type==='heading'||b.type==='image'?[]:[b.content||'',...(b.items||[])]);
-  const h2=p?(d.sections||[]).map(s=>s.h2).filter(Boolean):(d.content||[]).filter(b=>b.type==='heading').map(b=>b.content||'');
-  const faq=(d.faq||[]).filter(f=>f.q&&f.a), caly=[p?d.lead:d.subtitle,...h2,...bl,...faq.flatMap(f=>[f.q,f.a])].filter(Boolean).join(' ');
-  return {fraza:d.fraza,tytul:d.seoTitle||d.title||d.h1||'',opis:(p?d.description:d.seoDescription||d.excerpt)||'',h1:(p?d.h1:d.title)||'',wstep:(p?d.lead:bl.find(x=>x.trim()))||'',h2,slow:norm(caly).split(' ').length,faq:faq.length,linki:linkow(caly)+(d.ctaLink?1:0),
-    bezAlt:p?(d.imageAlt?0:1):(d.content||[]).filter(b=>b.type==='image'&&!b.alt).length}; }
-function zDoc(doc,d){ const r=doc.querySelector('main')||doc.body, tx=e=>(e?.textContent||'').replace(/\s+/g,' ').trim(), sek=d.sekcje||[];
-  const dod=sek.flatMap(s=>[s.h2,...(s.paragraphs||[]),...(s.list||[])]).filter(Boolean).join(' '), kop=r.cloneNode(true); kop.querySelectorAll('script,style,form').forEach(x=>x.remove());
-  const tekst=[...kop.querySelectorAll('h1,h2,h3,h4,p,li')].map(tx).join(' ')+' '+[...kop.querySelectorAll('[role=region]')].filter(x=>!x.querySelector('p,li')).map(tx).join(' ')+' '+dod;
-  return {fraza:d.fraza,tytul:d.seoTitle||'',opis:d.seoDescription||'',h1:tx(r.querySelector('h1')),wstep:tx(r.querySelector('h1')?.parentElement?.querySelector('p')||r.querySelector('p')),h2:[...r.querySelectorAll('h2')].map(tx).concat(sek.map(s=>s.h2).filter(Boolean)),slow:norm(tekst).split(' ').length,
-    faq:r.querySelectorAll('h3 > button[aria-controls], details').length,linki:r.querySelectorAll('a[href^="/"],a[href^="https://lemonshine.pl/"]').length+linkow(dod),bezAlt:[...r.querySelectorAll('img')].filter(i=>!i.getAttribute('alt')).length}; }
-function ocena(x){ const f=x.fraza, lt=x.tytul.length, lo=x.opis.length; const w=[
-  [!!f,f?`Fraza główna: ${f}`:'Wpisz frazę główną, pod którą strona ma się pokazywać'],
-  [zawiera(x.tytul,f),'Fraza w tytule w Google'],[lt>=30&&lt<=60,`Tytuł ma ${lt} znaków, dobrze 30 do 60`],
-  [zawiera(x.opis,f),'Fraza w opisie w Google'],[lo>=110&&lo<=160,`Opis ma ${lo} znaków, dobrze 110 do 160`],
-  [zawiera(x.h1,f),'Fraza w głównym nagłówku'],[zawiera(x.wstep,f),'Fraza w pierwszym akapicie'],[x.h2.some(t=>zawiera(t,f)),'Fraza w jednym z nagłówków sekcji'],
-  [x.slow>=600,`Tekst ma ${x.slow} słów, dobrze od 600`],[x.faq>=5,`Pytania i odpowiedzi: ${x.faq}, dobrze od 5`],[x.linki>=2,`Linki do innych podstron: ${x.linki}, dobrze od 2`],[x.bezAlt===0,x.bezAlt?`Zdjęcia bez opisu: ${x.bezAlt}`:'Zdjęcia mają opisy']];
-  return {w,pkt:Math.round(w.filter(y=>y[0]).length/w.length*100)}; }
-function kartaSeo(adres,licz){ const el=h('div',{class:'karta'}); const rys=()=>{ const x=licz(); if(!x) return; const o=ocena(x), tn=(s,n)=>s.length>n?s.slice(0,n-1)+'…':s; el.innerHTML='';
-    el.append(h('h3',{},'Widok w Google i ocena SEO ',pktZn(o.pkt)),h('div',{class:'gsc'},h('div',{class:'u'},'lemonshine.pl'+adres),h('div',{class:'t'},tn(x.tytul||'Brak tytułu',62)),h('div',{class:'o'},tn(x.opis||'Brak opisu',160))),
-      h('div',{class:'seo2'},...[o.w.slice(0,6),o.w.slice(6)].map(c=>h('ul',{class:'spr'},c.map(([ok,t])=>h('li',{class:ok?'jest':''},t)))))); }; let z; el.odswiez=()=>{clearTimeout(z);z=setTimeout(rys,250);}; rys(); return el; }
+const rdzenie=f=>norm(f).split(' ').filter(x=>x.length>2).map(x=>x.length>6?x.slice(0,-3):x.length>4?x.slice(0,-2):x);
+const zawiera=(t,f)=>{ const sl=norm(t).split(' '), fr=rdzenie(f); return !!fr.length&&fr.every(r=>sl.some(y=>y.startsWith(r))); };
+const ileRazy=(t,f)=>{ const fr=rdzenie(f), sl=norm(t).split(' ').filter(x=>x.length>2); if(!fr.length) return 0; let n=0; for(let i=0;i+fr.length<=sl.length;i++) if(fr.every((r,j)=>sl[i+j].startsWith(r))) n++; return n; };
+const txt=e=>(e?.textContent||'').replace(/\s+/g,' ').trim(), blokT=r=>[...r.querySelectorAll('h1,h2,h3,h4,p,li,td,th,pre')].filter(x=>!x.querySelector('p,li')).map(txt);
+const linkiW=r=>r.querySelectorAll('a[href^="/"],a[href^="https://lemonshine.pl"]').length, bezAlt=r=>[...r.querySelectorAll('img')].filter(i=>!i.getAttribute('alt')).length;
+function zDanych(typ,d){ const p=typ==='podstrona', r=doHtml(trescHtml(typ,d)), faq=(d.faq||[]).filter(f=>f.q&&f.a), wst=p?d.lead:d.subtitle, tekst=[p?d.h1:d.title,wst,...blokT(r),...faq.flatMap(f=>[f.q,f.a])].filter(Boolean).join(' ');
+  return {fraza:d.fraza,slug:d.slug,tytul:d.seoTitle||d.title||d.h1||'',opis:(p?d.description:d.seoDescription||d.excerpt)||'',h1:(p?d.h1:d.title)||'',wstep:(p&&d.lead)||[...r.querySelectorAll('p')].map(txt).find(Boolean)||'',h2:[...r.querySelectorAll('h2,h3')].map(txt),tekst,faq:faq.length,linki:linkiW(r)+(d.ctaLink?1:0),bezAlt:bezAlt(r)+(p&&!d.imageAlt?1:0)}; }
+function zDoc(doc,d){ const r=doc.querySelector('main')||doc.body, dod=doHtml(d.html), kop=r.cloneNode(true); kop.querySelectorAll('script,style,form').forEach(x=>x.remove());
+  const tekst=[...kop.querySelectorAll('h1,h2,h3,h4,p,li')].map(txt).join(' ')+' '+[...kop.querySelectorAll('[role=region]')].filter(x=>!x.querySelector('p,li')).map(txt).join(' ')+' '+blokT(dod).join(' ');
+  return {fraza:d.fraza,slug:null,tytul:d.seoTitle||'',opis:d.seoDescription||'',h1:txt(r.querySelector('h1')),wstep:txt(r.querySelector('h1')?.parentElement?.querySelector('p')||r.querySelector('p')),h2:[...r.querySelectorAll('h2'),...dod.querySelectorAll('h2,h3')].map(txt),tekst,faq:r.querySelectorAll('h3 > button[aria-controls], details').length,linki:linkiW(r)+linkiW(dod),bezAlt:bezAlt(r)+bezAlt(dod)}; }
+function ocena(x){ const f=x.fraza, lt=x.tytul.length, lo=x.opis.length, slow=norm(x.tekst).split(' ').filter(Boolean).length, razy=ileRazy(x.tekst,f); const w=[
+  [!!f,'Fraza kluczowa',f?'Fraza jest ustawiona.':'Wpisz frazę, pod którą strona ma się pokazywać w Google.'],
+  [zawiera(x.tytul,f),'Fraza w tytule','Tytuł w Google powinien zawierać frazę.'],[lt>=30&&lt<=60,'Długość tytułu',`Teraz ${lt} znaków, dobrze 30 do 60.`],
+  ...(x.slug==null?[]:[[!!f&&rdzenie(f).every(r=>x.slug.split('-').some(s=>s.startsWith(adresZ(r)))),'Fraza w URL','Adres powinien zawierać frazę.']]),
+  [zawiera(x.opis,f),'Fraza w opisie','Opis w Google powinien zawierać frazę.'],[lo>=110&&lo<=160,'Długość opisu',`Teraz ${lo} znaków, dobrze 110 do 160.`],
+  [zawiera(x.h1,f),'Fraza w głównym nagłówku','Nagłówek na górze strony powinien zawierać frazę.'],[zawiera(x.wstep,f),'Fraza w pierwszym akapicie','Wpleć frazę w pierwsze zdania.'],[x.h2.some(t=>zawiera(t,f)),'Fraza w nagłówku sekcji','Dodaj ją do jednego z nagłówków H2 albo H3.'],
+  [slow>=600,'Długość treści',`Teraz ${slow} słów, dobrze od 600.`],[x.faq>=5,'Pytania i odpowiedzi',`Teraz ${x.faq}, dobrze od 5.`],[x.linki>=2,'Linkowanie',`Linki do innych podstron: ${x.linki}, dobrze od 2.`],[!x.bezAlt,'ALT zdjęć',x.bezAlt?`Zdjęcia bez opisu: ${x.bezAlt}.`:'Zdjęcia mają opisy.']];
+  return {w,slow,razy,linki:x.linki,pkt:Math.round(w.filter(y=>y[0]).length/w.length*100)}; }
+function sekcjaSeo(adres,dane,kOpis,licz){
+  const wyn=h('div',{class:'wyn'}), ana=h('div',{class:'szk'}), gsc=h('div',{class:'gsc',style:'margin-top:16px'}), lop=h('p',{class:'inf'}); let z;
+  const rys=()=>{ const x=licz(), o=ocena(x), tn=(s,n)=>s.length>n?s.slice(0,n-1)+'…':s; wyn.className='wyn '+klPkt(o.pkt); wyn.replaceChildren(h('div',{class:'et'},'SEO score'),h('b',{},o.pkt+'/100')); lop.textContent=`Optymalna długość: 120-160 znaków. Teraz: ${x.opis.length}.`;
+    gsc.replaceChildren(h('div',{class:'u'},'lemonshine.pl'+adres()),h('div',{class:'t'},tn(x.tytul||'Brak tytułu',62)),h('div',{class:'o'},tn(x.opis||'Brak opisu',160)));
+    ana.replaceChildren(h('div',{class:'kaf3'},[['Słowa',o.slow],['Fraza w tekście',o.razy],['Linki',o.linki]].map(([n,w])=>h('div',{},h('span',{class:'et'},n),h('b',{},w)))),h('div',{class:'pkty'},o.w.map(([ok,n,t])=>h('div',{class:ok?'jest':''},h('span',{},h('b',{style:'font-weight:500'},n),h('br'),h('span',{class:'inf'},t)))))); };
+  const el=h('section',{class:'sek'},h('div',{class:'glw',style:'margin-bottom:18px;align-items:flex-start'},h('div',{},h('h3',{style:'margin:0;font-size:18px'},'SEO i analiza treści'),h('p',{class:'opi',style:'margin-bottom:0'},'Opis w Google, fraza kluczowa i szybka punktacja jakości.')),wyn),
+    h('div',{class:'dwa'},h('div',{},pole(dane,{k:'fraza',n:'Fraza kluczowa'}),pole(dane,{k:'seoTitle',n:'Tytuł w Google'}),pole(dane,{k:kOpis,n:'Meta description',t:'area'}),lop,h('b',{style:'font-weight:500'},'Widok w Google'),gsc),ana));
+  el.odswiez=()=>{clearTimeout(z);z=setTimeout(()=>{try{rys();}catch{}},250);}; rys(); return el; }
+
+// ---- Edytor wizualny (ten sam silnik co na damiannowaczek.pl, plik edytor.js)
+async function redaktor(start,zmiana,mala){
+  const { nowyEdytor }=await import('/adminpage/edytor.js'); const pow=h('div',{}), nar=h('div',{class:'nar'}), zr=h('textarea',{class:'zrodlo'}), czysty=()=>ed.getHTML().replace(/(<p><\/p>)+$/,''); let baza;
+  const ed=nowyEdytor(pow,start,{onTransaction:()=>{try{rys();}catch{}},onUpdate:()=>{ if(baza===undefined) return; const n=czysty(); zmiana(n,n===baza); }}); baza=czysty();
+  const c=()=>ed.chain().focus(), b=(n,f,akt,wyl)=>{ const x=h('button',{type:'button',onclick:f,onmousedown:e=>e.preventDefault(),html:n}); x.akt=akt; x.wyl=wyl; return x; }, kr=()=>h('i');
+  const link=async()=>{ const r=await pytaj('Link','Do innej podstrony wpisz adres od ukośnika, np. /cennik/. Puste pole usuwa link.',[['Adres',ed.getAttributes('link').href||'']],'Wstaw'); if(!r) return; const u=r[0]; if(!u) return c().extendMarkRange('link').unsetLink().run(); if(!/^(\/|#|https?:|mailto:|tel:)/i.test(u)) return komunikat('Adres ma zaczynać się od / albo https://',true);
+    ed.state.selection.empty&&!ed.isActive('link')?c().insertContent({type:'text',text:u,marks:[{type:'link',attrs:{href:u}}]}).run():c().extendMarkRange('link').setLink({href:u}).run(); };
+  const alt=async()=>{ const r=await pytaj('Opis zdjęcia (ALT)','Co widać na zdjęciu. Google czyta ten opis.',[['Opis',ed.getAttributes('image').alt||'']],'Zapisz'); if(r) c().updateAttributes('image',{alt:r[0]}).run(); };
+  const obraz=async()=>{ const u=await galeria(); if(!u) return; const r=await pytaj('Opis zdjęcia (ALT)','Co widać na zdjęciu. Google czyta ten opis.',[['Opis','']],'Wstaw'); c().setImage({src:u,alt:r?.[0]||''}).run(); };
+  const N=n=>b('H'+n,()=>c().toggleHeading({level:n}).run(),()=>ed.isActive('heading',{level:n})), W=(n,a)=>b(n,()=>c().setTextAlign(a).run(),()=>ed.isActive({textAlign:a}));
+  const prz=[b('P',()=>c().setParagraph().run(),()=>ed.isActive('paragraph')),N(1),N(2),N(3),kr(),b('<b>B</b>',()=>c().toggleBold().run(),()=>ed.isActive('bold')),b('<em>I</em>',()=>c().toggleItalic().run(),()=>ed.isActive('italic')),b('<u>U</u>',()=>c().toggleUnderline().run(),()=>ed.isActive('underline')),b('<s>S</s>',()=>c().toggleStrike().run(),()=>ed.isActive('strike')),kr(),
+    b('Lista',()=>c().toggleBulletList().run(),()=>ed.isActive('bulletList')),b('1.',()=>c().toggleOrderedList().run(),()=>ed.isActive('orderedList')),b('Cytat',()=>c().toggleBlockquote().run(),()=>ed.isActive('blockquote')),kr(),W('Lewo','left'),W('Środek','center'),W('Prawo','right'),kr(),
+    b('Link',link,()=>ed.isActive('link')),b('Obraz',obraz),b('ALT',alt,()=>false,()=>!ed.isActive('image')),b('Tabela',()=>c().insertTable({rows:3,cols:3,withHeaderRow:true}).run(),()=>ed.isActive('table')),b('Code',()=>c().toggleCodeBlock().run(),()=>ed.isActive('codeBlock')),b('HR',()=>c().setHorizontalRule().run()),kr(),
+    h('span',{class:'inf'},'Kolor'),h('input',{type:'color','aria-label':'Kolor tekstu',oninput:e=>ed.chain().setColor(e.target.value).run()}),b('Reset',()=>c().unsetColor().run()),b('Zakreślacz',()=>c().toggleHighlight({color:'#fef08a'}).run(),()=>ed.isActive('highlight')),kr(),b('Cofnij',()=>c().undo().run(),null,()=>!ed.can().undo()),b('Ponów',()=>c().redo().run(),null,()=>!ed.can().redo())];
+  const rys=()=>prz.forEach(x=>{ if(x.akt) x.classList.toggle('on',!!x.akt()); if(x.wyl) x.disabled=x.wyl(); }); nar.append(...prz); rys();
+  const tryb=kod=>{ if(kod) zr.value=czysty().replace(/(<\/(p|h\d|ul|ol|li|blockquote|table|tr)>)/g,'$1\n'); else if(zr.isConnected) ed.commands.setContent(zr.value.replace(/>\n+</g,'><'),{emitUpdate:true}); nar.style.display=kod?'none':''; kod?pow.replaceWith(zr):zr.isConnected&&zr.replaceWith(pow); bW.className=kod?'':'on'; bT.className=kod?'on':''; };
+  const bW=h('button',{type:'button',class:'on',onclick:()=>tryb(false)},'Wizualny'), bT=h('button',{type:'button',onclick:()=>tryb(true)},'Tekst');
+  const el=h('div',{class:'redk'+(mala?' mala':'')},h('div',{class:'pas'},h('div',{class:'tr'},h('div',{},bW,' ',bT),h('p',{style:'margin:0'},'Enter tworzy nowy akapit.')),nar),pow); el.domknij=()=>tryb(false); return el; }
+
+const miniatura=(dane,k,kAlt,tytul,opis,zm)=>{ const box=h('div',{}), ust=u=>{dane[k]=u;zm();rys();}, pl=plikInp(false,u=>ust(u[0]));
+  const rys=()=>{ const u=dane[k]; box.replaceChildren(u?h('div',{class:'mian'},h('img',{src:/^(https?:|\/)/.test(u)?u:'/'+u,alt:''}),h('button',{class:'btn czer maly',type:'button',onclick:()=>ust('')},'Usuń')):''); }; rys();
+  return h('section',{class:'sek'},h('h3',{},tytul),h('p',{},opis),box,h('div',{class:'dol',style:'margin:0 0 16px'},h('button',{class:'btn jasny',type:'button',onclick:async()=>{const u=await galeria();if(u) ust(u);}},'Wybierz z mediów'),h('button',{class:'btn jasny',type:'button',onclick:()=>pl.click()},'Dodaj z dysku'),pl),kAlt?pole(dane,{k:kAlt,n:'ALT miniatury'}):null); };
+
+let brudne=false; window.addEventListener('beforeunload',e=>{ if(brudne) e.preventDefault(); });
+const REZERWA=['adminpage','blog','cennik'];
+async function edytujTresc(m,t){
+  const wp=t.typ==='wpis', dane=structuredClone(t.dane), zywyAdres=t.id&&stanT(t)==='opublikowane'?t.slug:null, kT=wp?'title':'h1', co=wp?'wpis':'stronę';
+  const inne=await pobierz(sb.from('tresci').select('id,typ,slug,dane').in('typ',['wpis','podstrona','strona']));
+  dane.slug=t.slug||''; let st=t.id?stanT(t):'szkice', slugRecznie=!!t.slug, poZmianieTresci=false;
+  const zm=()=>{brudne=true;seo?.odswiez();}, odzn=h('span',{class:'pi'}), odzn2=h('span',{class:'pi'}), adr=()=>adresTresci({typ:t.typ,slug:dane.slug||'adres',dane}), pAdr=h('b',{},adr());
+  const tyt=h('input',{class:'duzy',value:dane[kT]||'',placeholder:wp?'Dodaj tytuł wpisu':'Dodaj nagłówek strony',oninput:e=>{dane[kT]=e.target.value; if(!slugRecznie){dane.slug=slug.value=adresZ(e.target.value);pAdr.textContent=adr();}}});
+  const slug=h('input',{value:dane.slug,placeholder:wp?'adres-wpisu':'adres-strony',oninput:e=>{slugRecznie=true;dane.slug=adresZ(e.target.value);pAdr.textContent=adr();},onchange:e=>{e.target.value=dane.slug;}});
+  const red=await redaktor(trescHtml(t.typ,dane),(n,jakBylo)=>{ if(jakBylo&&!t.dane.html) delete dane.html; else dane.html=n; poZmianieTresci=!jakBylo; zm(); });
+  const kiedy=h('input',{type:'datetime-local',oninput:zm}); const lok=d=>new Date(d.getTime()-d.getTimezoneOffset()*6e4).toISOString().slice(0,16); kiedy.value=lok(t.publikacja&&st==='zaplanowane'?new Date(t.publikacja):new Date(Date.now()+864e5));
+  const pKiedy=h('label',{class:'pole'},h('span',{},'Data i godzina publikacji'),kiedy), glowny=h('button',{class:'btn',type:'button',onclick:()=>zapisz()}), stany=[['szkice','Zapisz jako szkic'],['opublikowane','Publikuj teraz'],['zaplanowane','Zaplanuj na później']].map(([id,n])=>{const x=h('button',{type:'button',onclick:()=>{st=id;brudne=true;rysS();}},n);x.id_=id;return x;});
+  const rysS=()=>{ for(const o of [odzn,odzn2]){o.className='pi '+STAN[st][1];o.textContent=STAN[st][0];} stany.forEach(x=>x.className='btn'+(x.id_===st?'':' jasny')); pKiedy.style.display=st==='zaplanowane'?'':'none'; glowny.textContent=st==='szkice'?'Zapisz szkic':st==='zaplanowane'?`Zaplanuj ${co}`:zywyAdres?`Zaktualizuj ${co}`:`Opublikuj ${co}`; };
+  const zapisz=async()=>{ red.domknij(); dane.slug=adresZ(dane.slug); if(!dane[kT]?.trim()) return komunikat('Wpisz tytuł',true); if(!dane.slug) return komunikat('Wpisz adres',true);
+    if(inne.some(x=>x.id!==t.id&&x.typ===t.typ&&x.slug===dane.slug)||!wp&&(REZERWA.includes(dane.slug)||inne.some(x=>x.typ==='strona'&&x.dane.adres===`/${dane.slug}/`))) return komunikat('Taki adres już istnieje, zmień go',true);
+    if(!wp&&st!=='szkice'&&!dane.image) return komunikat('Dodaj zdjęcie główne',true); if(wp&&st!=='szkice'&&!dane.mainPicture) return komunikat('Dodaj obraz wyróżniający',true);
+    let pub=t.publikacja; if(st==='zaplanowane'){ const d=new Date(kiedy.value); if(!(d>new Date())) return komunikat('Data publikacji musi być w przyszłości',true); pub=d.toISOString(); } else if(st==='opublikowane'){ if(!zywyAdres) pub=new Date().toISOString(); } else pub=zywyAdres?t.publikacja:null;
+    if(zywyAdres&&zywyAdres!==dane.slug) dane.stareAdresy=[...new Set([...(dane.stareAdresy||[]),zywyAdres])]; if(dane.stareAdresy) dane.stareAdresy=dane.stareAdresy.filter(x=>x!==dane.slug);
+    if(wp){ dane.date=iso(pub?new Date(pub):new Date()); if(poZmianieTresci||!dane.readTime) dane.readTime=Math.max(1,Math.round(norm(zDanych('wpis',dane).tekst).split(' ').length/200))+' min'; } else { dane.breadcrumb||=dane.h1; dane.serviceType||=dane.h1; dane.seoTitle||=dane.h1; dane.source||=dane.slug; }
+    dane.faq=(dane.faq||[]).filter(f=>f.q||f.a); glowny.disabled=true; glowny.textContent='Zapisywanie…'; const rek={slug:dane.slug,dane,opublikowane:st!=='szkice',publikacja:pub};
+    const r=t.id?await sb.from('tresci').update(rek).eq('id',t.id):await sb.from('tresci').insert({typ:t.typ,...rek}); glowny.disabled=false; rysS(); if(r.error) return komunikat(r.error.code==='23505'?'Taki adres już istnieje, zmień go':r.error.message,true);
+    brudne=false; komunikat(st==='szkice'?'Zapisano jako szkic':st==='zaplanowane'?'Zaplanowane na '+pelna(pub):zywyAdres?'Zaktualizowane, widać na stronie':'Opublikowane, widać na stronie'); location.hash=wp?'wpisy':'strony'; };
+  let seo=null; seo=sekcjaSeo(adr,dane,wp?'seoDescription':'description',()=>zDanych(t.typ,dane));
+  const S=(n,o,...d)=>h('section',{class:'sek'},h('h3',{},n),o?h('p',{},o):h('div',{style:'height:16px'}),...d), kat=[...new Set([...inne.filter(x=>x.typ==='wpis').map(x=>x.dane.category),dane.category].filter(Boolean))].sort();
+  const selK=h('select',{onchange:e=>dane.category=e.target.value}), rysK=()=>selK.replaceChildren(h('option',{value:''},'Wybierz kategorię'),...kat.map(k=>h('option',{value:k,selected:k===dane.category},k))); rysK();
+  const nowaK=h('input',{placeholder:'Na przykład: Porady'}), dodajK=()=>{const v=nowaK.value.trim(); if(!v) return; if(!kat.includes(v)) kat.push(v); dane.category=v; nowaK.value=''; rysK(); zm();};
+  const tagi=()=>(dane.keywords||'').split(',').map(x=>x.trim()).filter(Boolean), tagB=h('div',{class:'tagi'}), rysT=()=>tagB.replaceChildren(...tagi().map(x=>h('button',{type:'button',onclick:()=>{dane.keywords=tagi().filter(y=>y!==x).join(', ');rysT();zm();}},'#'+x+' ×'))), tagI=h('input',{placeholder:'Wpisz tag i naciśnij Enter',onkeydown:e=>{ if(e.key!=='Enter'&&e.key!==',') return; e.preventDefault(); const v=e.target.value.trim(); if(v) dane.keywords=[...new Set([...tagi(),v])].join(', '); e.target.value=''; rysT(); zm(); }}); rysT();
+  const lewa=h('div',{},h('section',{class:'sek'},h('label',{class:'pole'},h('span',{},wp?'Tytuł wpisu':'Nagłówek strony (H1)'),tyt),h('div',{class:'rzad'},h('div',{},h('label',{class:'pole',style:'margin-bottom:8px'},h('span',{},'Permalink / URL'),slug),h('p',{class:'inf',style:'margin:0'},'Podgląd adresu: ',pAdr)),h('div',{class:'szk'},h('div',{class:'et',style:'margin-bottom:12px'},wp?'Status wpisu':'Status strony'),odzn))),
+    S(wp?'Treść wpisu':'Treść strony','Pisz w edytorze wizualnym albo przełącz na Tekst, żeby wkleić HTML.',red),
+    wp?S('Zajawka / Excerpt','Krótki opis do listy wpisów i udostępnień.',pole(dane,{k:'excerpt',n:'',t:'area'}),pole(dane,{k:'subtitle',n:'Podtytuł pod nagłówkiem'})):S('Wstęp','Krótki tekst pod nagłówkiem, obok zdjęcia i formularza.',pole(dane,{k:'lead',n:'',t:'area'})),
+    seo,S('Pytania i odpowiedzi','Pokazują się pod treścią i w Google jako FAQ.',pole(dane,S_FAQ)),
+    wp?S('Autor i przycisk','Przycisk na końcu wpisu prowadzi do zamówienia.',h('div',{class:'dwa'},pole(dane,{k:'author',n:'Autor'}),pole(dane,{k:'readTime',n:'Czas czytania'}),pole(dane,{k:'ctaLabel',n:'Tekst przycisku'}),pole(dane,{k:'ctaLink',n:'Link przycisku'}))):S('Formularz i nazwa usługi','',h('div',{class:'dwa'},pole(dane,{k:'formTitle',n:'Tytuł formularza'}),pole(dane,{k:'breadcrumb',n:'Krótka nazwa strony'}),pole(dane,{k:'serviceType',n:'Rodzaj usługi'}))),t.id?await historiaTresci(t):null);
+  const prawa=h('aside',{},h('section',{class:'sek'},h('div',{class:'glw',style:'margin-bottom:0;align-items:flex-start;flex-wrap:nowrap'},h('h3',{style:'margin:0;font-size:18px'},'Publikacja'),odzn2),h('p',{class:'opi'},'Szkic, publikacja natychmiast lub harmonogram.'),h('div',{class:'kol2'},stany),pKiedy,h('div',{class:'dol'},glowny,h('a',{class:'btn jasny',href:wp?'#wpisy':'#strony'},'Anuluj')),
+      t.id?h('div',{class:'akcje'},h('a',{href:adresTresci(t)+(zywyAdres?'':'?podglad=1'),target:'_blank'},zywyAdres?'Zobacz na stronie':'Podgląd szkicu'),h('button',{class:'us',type:'button',onclick:async()=>{if(await usunT(t)){brudne=false;location.hash=wp?'wpisy':'strony';}}},'Usuń')):null),
+    miniatura(dane,wp?'mainPicture':'image',wp?'mainPictureAlt':'imageAlt','Obraz wyróżniający',wp?'Miniatura wpisu i zdjęcie na górze.':'Zdjęcie na górze strony i w podglądzie linku.',zm),
+    wp?h('section',{class:'sek'},h('h3',{},'Kategorie i tagi'),h('label',{class:'pole',style:'margin-top:16px'},h('span',{},'Kategoria główna'),selK),h('div',{class:'szk',style:'margin-bottom:16px'},h('label',{class:'pole',style:'margin-bottom:8px'},h('span',{},'Dodaj nową kategorię'),nowaK),h('button',{class:'btn jasny maly',type:'button',onclick:dodajK},'Dodaj')),h('label',{class:'pole',style:'margin:0'},h('span',{},'Tagi wpisu'),tagI),tagB):null);
+  const f=h('div',{class:'edy'},lewa,prawa); for(const z of ['input','change']) f.addEventListener(z,zm); f.addEventListener('click',e=>{ if(e.target.closest('.blok .btn, .pole .btn')) zm(); });
+  rysS(); m.append(h('h2',{class:'tyt'},t.id?(wp?'Edytuj wpis':'Edytuj stronę'):(wp?'Nowy wpis':'Nowa strona')),h('p',{class:'podt'},t.id?tytulTresci(t):'Uzupełnij treść, SEO i zdjęcie, potem opublikuj albo zaplanuj.'),f);
+}
+const nowy=(m,typ)=>edytujTresc(m,{typ:typ==='podstrona'?typ:'wpis',slug:'',opublikowane:false,dane:typ==='podstrona'?{formTitle:'Zapytaj o wycenę',sections:[],faq:[]}:{author:'Ekspert Lemonshine',category:'',content:[],faq:[]}});
 
 // ---- Stałe podstrony: opublikowany HTML, z którego znamy teksty pierwotne, plus zmiany z bazy
 async function docStrony(t,wsp){
@@ -299,60 +466,45 @@ async function edytujStrone(m,t){
   const obce=new Map(); const zbierz=(x,id)=>{ if(typeof x==='string'&&x.length>3) obce.set(x.trim(),id); else if(x&&typeof x==='object') Object.values(x).forEach(y=>zbierz(y,id)); };
   inne.forEach(x=>x.typ==='cennik'?zbierz(x.dane,x.id):x.typ==='wpis'&&[x.dane.title,x.dane.excerpt,x.dane.mainPicture].forEach(y=>zbierz(y,x.id)));
   const {doc,el}=await docStrony(sam?{slug:'glowna',dane:{adres:'/'}}:t,wsp);
-  const ram=h('iframe',{title:'Podgląd strony'}), adres=adresTresci(t), seo=sam||t.slug==='polityka-prywatnosci'?null:kartaSeo(adres,()=>zDoc(ram.contentDocument?.querySelector('main')?ram.contentDocument:doc,dane));
-  const ed=h('div',{class:'karta ed'}), info=h('span',{class:'inf'}); let zmienione=false; const zm=()=>{zmienione=true;info.className='inf';info.textContent='są niezapisane zmiany';seo?.odswiez();};
-  const pusty=()=>{ed.innerHTML='';ed.append(h('h3',{},'Kliknij tekst albo zdjęcie'),h('p',{class:'inf'},sam?'Tu zmieniasz menu i stopkę. Zmiana pojawia się na każdej podstronie.':'W podglądzie kliknij to, co chcesz zmienić. Treść poprawisz w tym miejscu, a podgląd od razu pokaże efekt.'));};
+  const ram=h('iframe',{title:'Podgląd strony'}), adres=adresTresci(t), seo=sam?null:sekcjaSeo(()=>adres,dane,'seoDescription',()=>zDoc(ram.contentDocument?.querySelector('main')?ram.contentDocument:doc,dane));
+  const ed=h('section',{class:'sek ed'}); const zm=()=>{brudne=true;seo?.odswiez();};
   const wybierz=x=>{ const W=ram.contentDocument, D=x.wsp?wD:dane, wz=W.querySelector(`[data-e="${el.indexOf(x)}"]`); W.querySelectorAll('[data-zazn]').forEach(n=>n.removeAttribute('data-zazn')); wz.setAttribute('data-zazn','');
-    ed.innerHTML=''; const ob=x.typ==='obraz', id=obce.get(ob?x.alt.trim():x.orig.trim()); ed.append(h('h3',{},ob?'Zdjęcie':'Tekst'));
-    if(sam&&!x.wsp) return ed.append(h('p',{class:'inf'},'To treść strony głównej, zmienisz ją w Podstronach.'));
+    ed.innerHTML=''; ed.classList.add('akt'); const ob=x.typ==='obraz', id=obce.get(ob?x.alt.trim():x.orig.trim()); ed.append(h('div',{class:'glw',style:'margin-bottom:12px'},h('h3',{style:'margin:0;font-size:18px'},ob?'Zdjęcie':'Tekst'),h('button',{class:'btn jasny maly',type:'button',onclick:()=>{ed.classList.remove('akt');wz.removeAttribute('data-zazn');}},'Gotowe')));
+    if(sam&&!x.wsp) return ed.append(h('p',{class:'inf'},'To treść strony głównej, zmienisz ją w Stronach.'));
     if(id) return ed.append(h('p',{},'Ta treść pochodzi z innego miejsca w panelu.'),h('a',{class:'btn',href:'#edytuj/'+id,style:'text-decoration:none;display:inline-block'},'Otwórz i zmień tam'));
     const te=el.filter(y=>y.typ===x.typ&&y.wsp===x.wsp&&y.orig===x.orig), wsz=f=>te.forEach(y=>f(W.querySelector(`[data-e="${el.indexOf(y)}"]`)));
     const ust=(pole,k,v)=>{ if(!v.trim()||v.trim()===k) delete D[pole][k]; else D[pole][k]=v.trim(); zm(); };
     if(ob){ ed.append(pole({src:D.obrazy[x.orig]||x.orig},{k:'src',n:'Zdjęcie',t:'img',zmiana:v=>{ust('obrazy',x.orig,v);wsz(n=>n.setAttribute('src',D.obrazy[x.orig]||x.orig));}}));
       if(x.alt) ed.append(pole({a:D.teksty[x.alt]||x.alt},{k:'a',n:'Opis zdjęcia dla Google',t:'area',zmiana:v=>{ust('teksty',x.alt,v);wsz(n=>n.setAttribute('alt',D.teksty[x.alt]||x.alt));}})); }
-    else { const ta=h('textarea',{oninput:()=>{ust('teksty',x.orig,ta.value.replace(/\s*\n\s*/g,' '));wsz(n=>n.textContent=D.teksty[x.orig]||x.orig);}},D.teksty[x.orig]||x.orig); ed.append(ta); ta.focus({preventScroll:true}); }
+    else { const ta=h('textarea',{oninput:()=>{ust('teksty',x.orig,ta.value.replace(/\s*\n\s*/g,' '));wsz(n=>n.textContent=D.teksty[x.orig]||x.orig);}},D.teksty[x.orig]||x.orig); ed.append(ta); ta.focus({preventScroll:true});  }
     if(x.wsp&&!sam) ed.append(h('p',{class:'inf'},'Menu i stopka są wspólne, zmiana pojawi się na każdej podstronie.')); if(te.length>1) ed.append(h('p',{class:'inf'},`Ten sam element występuje tu ${te.length} razy i zmieni się wszędzie.`));
     ed.append(h('button',{class:'btn jasny maly',type:'button',style:'margin-top:8px',onclick:()=>{ if(ob){delete D.obrazy[x.orig];delete D.teksty[x.alt];wsz(n=>{n.setAttribute('src',x.orig);n.setAttribute('alt',x.alt);});}else{delete D.teksty[x.orig];wsz(n=>n.textContent=x.orig);} zm(); wybierz(x); }},'Przywróć pierwotne')); };
   ram.onload=()=>{ const W=ram.contentDocument; if(!W?.body?.children.length) return; W.addEventListener('click',e=>{ e.preventDefault(); e.stopPropagation(); const c=e.target.closest('[data-e]')||W.elementsFromPoint(e.clientX,e.clientY).map(n=>n.matches('[data-e]')?n:n.querySelector(':scope > [data-e]')).find(Boolean); if(c) wybierz(el[c.dataset.e]); },true); seo?.odswiez(); if(sam) W.querySelector('footer')?.scrollIntoView(); };
   doc.head.insertAdjacentHTML('beforeend',`<base href="${location.origin}/"><style>[data-e]{cursor:pointer}[data-e]:hover{outline:2px dashed #f97316;outline-offset:2px}[data-zazn]{outline:3px solid #f97316!important;outline-offset:2px}[role=region][data-state=closed]{height:auto!important;visibility:visible!important}</style>`);
   ram.srcdoc='<!doctype html>'+doc.documentElement.outerHTML;
-  const form=h('div',{class:'karta'},sam?null:h('h3',{},'Ustawienia w Google')); if(!sam) SCHEMAT.strona.forEach(p=>form.append(pole(dane,p)));
-  const sekF=h('div',{class:'karta'},h('h3',{},'Dodatkowe sekcje na dole strony'),h('p',{class:'inf'},'Tu dopisujesz nową treść pod frazy. Pojawi się nad stopką. Link do innej podstrony wpisz jako [tekst](/adres/).')); if(!sam) sekF.append(pole(dane,SEKCJE_STRONY));
-  for(const f of [form,sekF]) for(const z of ['input','change','click']) f.addEventListener(z,e=>{ if(z!=='click'||e.target.closest('button')) zm(); });
-  const zapisz=async()=>{ info.className='inf'; info.textContent='zapisuję…'; const a=[sb.from('tresci').update({dane}).eq('id',t.id)]; if(!sam&&zmienione&&JSON.stringify(wD)!==wPrzed) a.push(sb.from('tresci').update({dane:wD}).eq('id',wsp.id));
-    const bl=(await Promise.all(a)).find(r=>r.error)?.error; info.className=bl?'inf zle':'inf ok'; info.textContent=bl?bl.message:'zapisane, widać na stronie po odświeżeniu'; if(!bl) zmienione=false; };
+  const zapisz=async()=>{ red?.domknij(); glowny.disabled=true; const a=[sb.from('tresci').update({dane}).eq('id',t.id)]; if(!sam&&JSON.stringify(wD)!==wPrzed) a.push(sb.from('tresci').update({dane:wD}).eq('id',wsp.id));
+    const bl=(await Promise.all(a)).find(r=>r.error)?.error; glowny.disabled=false; if(!bl) brudne=false; komunikat(bl?bl.message:'Zaktualizowane, widać na stronie',!!bl); };
+  const glowny=h('button',{class:'btn',onclick:zapisz},'Zaktualizuj stronę'), red=sam?null:await redaktor(dane.html||'',n=>{ n&&n!=='<p></p>'?dane.html=n:delete dane.html; zm(); },true);
   const wPrzed=JSON.stringify(wD), ramka=h('div',{class:'ramka'},ram); let tel=innerWidth<820;
   const skala=()=>{ const w=ramka.clientWidth, sz=tel?Math.min(390,w):1280, k=tel?1:Math.min(1,w/sz); ram.style.cssText=`width:${sz}px;height:${ramka.clientHeight/k}px;transform:scale(${k});margin:${tel?'0 auto':'0'}`; }; new ResizeObserver(skala).observe(ramka);
-  pusty(); m.append(...[seo,h('div',{class:'filtry'},h('button',{class:tel?'':'on',onclick:e=>{tel=false;skala();e.target.className='on';e.target.nextSibling.className='';}},'Komputer'),h('button',{class:tel?'on':'',onclick:e=>{tel=true;skala();e.target.className='on';e.target.previousSibling.className='';}},'Telefon')),h('div',{class:'podg'},ramka,ed),sam?null:form,sam?null:sekF,
-    h('div',{class:'pasek'},h('button',{class:'btn',onclick:zapisz},'Zapisz'),h('a',{class:'btn jasny',href:adres,target:'_blank',style:'text-decoration:none'},'Zobacz na stronie'),info),await historiaTresci(t)].filter(Boolean));
+  const widB=h('div',{class:'pig'},[['Komputer',false],['Telefon',true]].map(([n,v])=>h('button',{class:tel===v?'on':'',onclick:e=>{tel=v;skala();widB.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b===e.target));}},n)));
+  const lewa=h('div',{},h('section',{class:'sek'},h('div',{class:'glw',style:'margin-bottom:16px'},h('div',{},h('h3',{style:'margin:0;font-size:18px'},'Treść strony'),h('p',{class:'opi',style:'margin-bottom:0'},sam?'Kliknij tekst w menu albo stopce i popraw go obok. Zmiana pojawi się na każdej podstronie.':'Kliknij tekst albo zdjęcie w podglądzie i zmień je obok.')),widB),ramka),
+    sam?null:h('section',{class:'sek'},h('h3',{},'Dodatkowa treść'),h('p',{},'Dłuższy tekst pod frazy. Pojawi się na dole strony, nad stopką.'),red),seo,await historiaTresci(t));
+  const prawa=h('aside',{},ed,h('section',{class:'sek'},h('div',{class:'glw',style:'margin-bottom:0;flex-wrap:nowrap'},h('h3',{style:'margin:0;font-size:18px'},'Publikacja'),h('span',{class:'pi zie'},'Opublikowany')),h('p',{class:'opi'},'Po zapisie odwiedzający widzą zmianę od razu.'),sam?null:pole(dane,{k:'noindex',n:'Ukryj tę stronę w Google',t:'bool'}),h('div',{class:'dol'},glowny,h('a',{class:'btn jasny',href:'#strony'},'Anuluj')),h('div',{class:'akcje'},h('a',{href:adres,target:'_blank'},'Zobacz na stronie'))),
+    sam?null:miniatura(dane,'ogImage',null,'Obraz wyróżniający','Zdjęcie w podglądzie linku na Facebooku i w komunikatorach.',zm));
+  for(const z of ['input','change']) for(const x of [seo,prawa]) x?.addEventListener(z,zm);
+  m.append(h('h2',{class:'tyt'},'Edytuj stronę'),h('p',{class:'podt'},tytulTresci(t)+(sam?'':', '+adres)),h('div',{class:'edy'},lewa,prawa));
 }
 async function historiaTresci(t){
-  const hist=h('div',{class:'karta'},h('h3',{},'Poprzednie wersje'));
+  const hist=h('div',{class:'sek'},h('h3',{},'Poprzednie wersje'));
   const { data }=await sb.from('historia_tresci').select('id,kiedy,dane').eq('tresc_id',t.id).order('kiedy',{ascending:false}).limit(15); const hs=data||[];
   hs.forEach(x=>hist.append(h('div',{style:'display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--lin)'},fmtD(x.kiedy),
-    h('button',{class:'btn jasny maly',onclick:async()=>{ if(!confirm('Przywrócić tę wersję?')) return; const { error }=await sb.from('tresci').update({dane:x.dane}).eq('id',t.id); error?alert(error.message):uklad(); }},'Przywróć'))));
+    h('button',{class:'btn jasny maly',onclick:async()=>{ if(!await pytaj('Przywrócić tę wersję?','Obecna wersja zostanie w historii.',[],'Przywróć')) return; const { error }=await sb.from('tresci').update({dane:x.dane}).eq('id',t.id); error?komunikat(error.message,true):(komunikat('Przywrócono'),uklad()); }},'Przywróć'))));
   if(!hs.length) hist.append(h('p',{class:'inf'},'Każdy zapis zostawia tu kopię do przywrócenia.'));
   return hist;
 }
-async function nowa(typ){
-  const slug=(prompt('Adres strony (np. pranie-dywanow-wroclaw)')||'').trim().toLowerCase().replace(/[^a-z0-9-]+/g,'-').replace(/^-|-$/g,''); if(!slug) return;
-  const dane= typ==='wpis' ? {slug,title:'',excerpt:'',author:'Ekspert Lemonshine',date:new Date().toISOString().slice(0,10),category:'Sprzątanie',readTime:'5 min',mainPicture:'',content:[],faq:[]}
-    : {slug,h1:'',seoTitle:'',description:'',lead:'',breadcrumb:'',serviceType:'',image:'',imageAlt:'',formTitle:'Zapytaj o wycenę',source:slug,sections:[],faq:[]};
-  const { data, error } = await sb.from('tresci').insert({typ,slug,dane,opublikowane:false}).select('id').single();
-  if(error) return alert(error.message); location.hash='edytuj/'+data.id;
-}
-
-const S_FAQ={k:'faq',n:'Pytania i odpowiedzi',t:'rep',pola:[{k:'q',n:'Pytanie'},{k:'a',n:'Odpowiedź',t:'area'}]};
-const SEKCJE_STRONY={k:'sekcje',n:'Sekcja',t:'rep',pola:[{k:'h2',n:'Nagłówek sekcji'},{k:'paragraphs',n:'Akapity (pusta linia oddziela akapity)',t:'akapity'},{k:'list',n:'Lista punktów (jeden w linii)',t:'linie'},{k:'ordered',n:'Lista numerowana',t:'bool'},{k:'image',n:'Zdjęcie',t:'img'},{k:'imageAlt',n:'Opis zdjęcia'}]};
+const S_FAQ={k:'faq',n:'Pytanie',t:'rep',pola:[{k:'q',n:'Pytanie'},{k:'a',n:'Odpowiedź',t:'area'}]};
 const SCHEMAT={
- strona:[{k:'fraza',n:'Fraza główna'},{k:'seoTitle',n:'Tytuł w Google'},{k:'seoDescription',n:'Opis w Google',t:'area'},{k:'ogImage',n:'Zdjęcie przy udostępnianiu na Facebooku',t:'img'},{k:'noindex',n:'Ukryj tę stronę w Google',t:'bool'}],
- podstrona:[{k:'h1',n:'Nagłówek H1'},{k:'fraza',n:'Fraza główna'},{k:'seoTitle',n:'Tytuł w Google'},{k:'description',n:'Opis w Google',t:'area'},{k:'lead',n:'Wstęp pod nagłówkiem',t:'area'},
-  {k:'breadcrumb',n:'Nazwa w okruszkach'},{k:'serviceType',n:'Rodzaj usługi'},{k:'image',n:'Zdjęcie główne',t:'img'},{k:'imageAlt',n:'Opis zdjęcia'},{k:'formTitle',n:'Tytuł formularza'},
-  {k:'sections',n:'Sekcje treści',t:'rep',pola:[{k:'h2',n:'Nagłówek sekcji'},{k:'paragraphs',n:'Akapity (pusta linia oddziela akapity)',t:'akapity'},{k:'list',n:'Lista punktów (jeden w linii)',t:'linie'},{k:'ordered',n:'Lista numerowana',t:'bool'}]},S_FAQ],
- wpis:[{k:'title',n:'Tytuł'},{k:'subtitle',n:'Podtytuł'},{k:'fraza',n:'Fraza główna'},{k:'seoTitle',n:'Tytuł w Google'},{k:'seoDescription',n:'Opis w Google',t:'area'},{k:'keywords',n:'Słowa kluczowe'},
-  {k:'excerpt',n:'Zajawka',t:'area'},{k:'author',n:'Autor'},{k:'date',n:'Data',t:'date'},{k:'category',n:'Kategoria'},{k:'readTime',n:'Czas czytania'},{k:'mainPicture',n:'Zdjęcie główne',t:'img'},
-  {k:'ctaLabel',n:'Przycisk, tekst'},{k:'ctaLink',n:'Przycisk, link'},
-  {k:'content',n:'Treść',t:'rep',pola:[{k:'type',n:'Rodzaj',t:'sel',op:[['paragraph','Akapit'],['heading','Nagłówek'],['list','Lista'],['image','Zdjęcie']]},{k:'content',n:'Tekst albo adres zdjęcia',t:'area'},{k:'level',n:'Poziom nagłówka (2 albo 3)',t:'num'},{k:'items',n:'Punkty listy (jeden w linii)',t:'linie'},{k:'listType',n:'Rodzaj listy',t:'sel',op:[['unordered','Kropki'],['ordered','Numery']]},{k:'alt',n:'Opis zdjęcia'},{k:'caption',n:'Podpis zdjęcia'}]},S_FAQ],
  cennik:['pricingItems:Pranie tapicerki','cleaningPricingItems:Sprzątanie','windowPricingItems:Mycie okien'].map(x=>{const [k,n]=x.split(':');return {k,n,t:'rep',pola:[{k:'name',n:'Nazwa'},{k:'subtitle',n:'Dopisek'},{k:'price',n:'Cena'},{k:'image',n:'Zdjęcie',t:'img'},{k:'popular',n:'Na stronie głównej',t:'bool'}]};}),
  kalkulator:[{k:'frequencyTabs',n:'Częstotliwość i rabat',t:'rep',pola:[{k:'id',n:'Kod'},{k:'label',n:'Nazwa'},{k:'discount',n:'Rabat (0,2 = 20%)',t:'num'},{k:'badge',n:'Plakietka'}]},
   {k:'apartmentPlans',n:'Mieszkania',t:'rep',pola:[{k:'id',n:'Kod'},{k:'title',n:'Nazwa'},{k:'basePrice',n:'Cena bazowa zł',t:'num'},{k:'description',n:'Opis',t:'area'}]}]
@@ -363,10 +515,10 @@ function pole(obj,p){
   if(p.t==='rep'){ if(!Array.isArray(obj[p.k])) obj[p.k]=[]; const box=h('div',{}); const ryb=()=>{ box.innerHTML='';
       obj[p.k].forEach((el,i)=>{ const b=h('div',{class:'blok'},h('div',{class:'gl'},`${p.n} ${i+1}`,h('span',{},
         h('button',{class:'btn jasny maly',type:'button',onclick:()=>{ if(i>0){const a=obj[p.k];[a[i-1],a[i]]=[a[i],a[i-1]];ryb();} }},'↑'),' ',
-        h('button',{class:'btn czer maly',type:'button',onclick:()=>{ if(confirm('Usunąć?')){obj[p.k].splice(i,1);ryb();} }},'Usuń'))));
+        h('button',{class:'btn czer maly',type:'button',onclick:()=>{ obj[p.k].splice(i,1);ryb(); }},'Usuń'))));
         p.pola.forEach(pp=>b.append(pole(el,pp))); box.append(b); });
       box.append(h('button',{class:'btn jasny maly',type:'button',onclick:()=>{obj[p.k].push({});ryb();}},'+ Dodaj')); }; ryb();
-    return h('div',{class:'pole'},h('span',{style:'font-size:14px;color:#111'},p.n),box); }
+    return h('div',{class:'pole'},p.k==='faq'?null:h('span',{style:'font-size:14px;color:#111'},p.n),box); }
   let inp;
   if(p.t==='area') inp=h('textarea',{oninput:e=>ust(e.target.value)},w??'');
   else if(p.t==='akapity') inp=h('textarea',{style:'min-height:140px',oninput:e=>ust(e.target.value.split(/\n\s*\n/).map(s=>s.trim()).filter(Boolean))},(w||[]).join('\n\n'));
@@ -375,31 +527,19 @@ function pole(obj,p){
   else if(p.t==='num') inp=h('input',{type:'number',step:'any',value:w??'',oninput:e=>e.target.value===''?delete obj[p.k]:ust(Number(e.target.value))});
   else if(p.t==='sel') inp=h('select',{onchange:e=>ust(e.target.value)},h('option',{value:''},'—'),...p.op.map(([v,n])=>h('option',{value:v,selected:w===v},n)));
   else if(p.t==='img'){ const pr=h('img',{class:'prev',src:w||'',style:w?'':'display:none'});
-    inp=h('div',{},h('input',{value:w??'',oninput:e=>{ust(e.target.value);pr.src=e.target.value;pr.style.display=e.target.value?'':'none';}}),
-      h('input',{type:'file',accept:'image/*',style:'margin-top:6px',onchange:async e=>{ const u=await wgraj(e.target.files[0]); if(u){ust(u); e.target.previousSibling.value=u; pr.src=u; pr.style.display='';} }}),pr); }
+    const tx=h('input',{value:w??'',oninput:e=>{ust(e.target.value);pr.src=e.target.value;pr.style.display=e.target.value?'':'none';}}), wst=u=>{ if(!u) return; ust(u);tx.value=u;pr.src=u;pr.style.display='';tx.dispatchEvent(new Event('change',{bubbles:true})); }, pl=plikInp(false,u=>wst(u[0]));
+    return h('div',{class:'pole'},et,tx,h('div',{class:'dol',style:'margin-top:8px'},h('button',{class:'btn jasny maly',type:'button',onclick:async()=>wst(await galeria())},'Wybierz z mediów'),h('button',{class:'btn jasny maly',type:'button',onclick:()=>pl.click()},'Dodaj z dysku'),pl),pr); }
   else inp=h('input',{type:p.t==='date'?'date':'text',value:w??'',oninput:e=>ust(e.target.value)});
   return h('label',{class:'pole'},et,inp);
 }
-async function wgraj(plik){ if(!plik) return null; const nazwa=Date.now()+'-'+plik.name.toLowerCase().replace(/[^a-z0-9.]+/g,'-');
-  const { error } = await sb.storage.from('media').upload(nazwa,plik,{contentType:plik.type}); if(error){alert(error.message);return null;}
-  return sb.storage.from('media').getPublicUrl(nazwa).data.publicUrl; }
-
 async function edytuj(id){
   const m=$('main'); const { data:t, error } = await sb.from('tresci').select('*').eq('id',id).single(); if(error) return m.append(h('p',{class:'zle'},error.message));
-  if(t.typ==='strona'){ naglowek(m,'Podstrona',t.dane.nazwa||t.slug); return edytujStrone(m,t).catch(e=>bledny(m,e)); }
-  const sch=t.typ==='cennik'?SCHEMAT[t.slug==='kalkulator'?'kalkulator':'cennik']:SCHEMAT[t.typ];
-  const adres=t.typ==='wpis'?`/blog/${t.slug}/`:t.typ==='podstrona'?`/${t.slug}/`:'/cennik/';
-  naglowek(m,t.typ==='wpis'?'Wpis':t.typ==='cennik'?'Cennik':'Podstrona',t.dane.title||t.dane.h1||(t.slug==='kalkulator'?'Kalkulator sprzątania':t.typ==='cennik'?'Cennik':t.slug));
-  const dane=structuredClone(t.dane); const form=h('div',{class:'karta'}); sch.forEach(p=>form.append(pole(dane,p)));
-  const pub=h('input',{type:'checkbox',style:'width:auto',checked:t.opublikowane}); const info=h('span',{class:'inf'});
-  const zapisz=async()=>{ info.textContent='zapisuję…'; const { error } = await sb.from('tresci').update({dane,opublikowane:pub.checked}).eq('id',t.id);
-    info.className=error?'inf zle':'inf ok'; info.textContent=error?error.message:'zapisane, widać na stronie po odświeżeniu'; };
-  const seo=t.typ==='cennik'?null:kartaSeo(adres,()=>zDanych(t.typ,dane)); if(seo) for(const z of ['input','change','click']) form.addEventListener(z,()=>seo.odswiez());
-  const usun=t.typ!=='cennik'&&!t.opublikowane?h('button',{class:'btn czer',type:'button',onclick:async()=>{ if(!confirm('Usunąć ten szkic? Tego nie da się cofnąć.')) return; const { error }=await sb.from('tresci').delete().eq('id',t.id); error?alert(error.message):location.hash=t.typ==='wpis'?'wpisy':'podstrony'; }},'Usuń szkic'):null;
-  const hist=await historiaTresci(t);
-  m.append(seo||'');
-  m.append(form, t.typ==='cennik'?'':h('label',{class:'pole',style:'display:flex;gap:8px;align-items:center'},pub,'Widoczne na stronie'),
-    h('div',{class:'pasek'},h('button',{class:'btn',onclick:zapisz},'Zapisz'),h('a',{class:'btn jasny',href:adres,target:'_blank',style:'text-decoration:none'},'Zobacz na stronie'),usun,info), hist);
+  if(t.typ==='strona'){ zaznacz('strony'); return edytujStrone(m,t); }
+  if(t.typ!=='cennik'){ zaznacz(t.typ==='wpis'?'wpisy':'strony'); return edytujTresc(m,t); }
+  zaznacz('cennik'); naglowek(m,'Cennik',t.slug==='kalkulator'?'Kalkulator sprzątania':'Cennik'); const dane=structuredClone(t.dane), form=h('div',{class:'sek'}), info=h('span',{class:'inf'}); SCHEMAT[t.slug==='kalkulator'?'kalkulator':'cennik'].forEach(p=>form.append(pole(dane,p)));
+  const zapisz=async()=>{ info.textContent='zapisuję…'; const { error } = await sb.from('tresci').update({dane}).eq('id',t.id); info.textContent=''; if(!error) brudne=false; komunikat(error?error.message:'Zapisane, widać na stronie po odświeżeniu',!!error); };
+  for(const z of ['input','change','click']) form.addEventListener(z,e=>{ if(z!=='click'||e.target.closest('button')) brudne=true; });
+  m.append(form,h('div',{class:'pasek'},h('button',{class:'btn',onclick:zapisz},'Zapisz'),h('a',{class:'btn jasny',href:'/cennik/',target:'_blank'},'Zobacz na stronie'),info), await historiaTresci(t));
 }
 
 async function cennik(m){
@@ -409,14 +549,5 @@ async function cennik(m){
   m.append(l);
 }
 
-async function zdjecia(m){
-  naglowek(m,'Strona','Zdjęcia');
-  const inp=h('input',{type:'file',accept:'image/*',multiple:true,onchange:async e=>{ for(const f of e.target.files) await wgraj(f); uklad(); }});
-  m.append(h('div',{class:'karta'},h('h3',{},'Wgraj zdjęcia'),inp,h('p',{class:'inf'},'Kliknij adres pod zdjęciem, żeby go skopiować i wkleić w podstronie albo wpisie.')));
-  const { data=[] } = await sb.storage.from('media').list('',{limit:200,sortBy:{column:'created_at',order:'desc'}});
-  const g=h('div',{class:'zdj'}); for(const f of data){ const u=sb.storage.from('media').getPublicUrl(f.name).data.publicUrl;
-    g.append(h('div',{},h('img',{src:u,loading:'lazy'}),h('p',{style:'cursor:pointer',onclick:()=>{navigator.clipboard.writeText(u);}},f.name))); }
-  m.append(g);
-}
 start();
 </script></body></html>

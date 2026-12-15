@@ -1,5 +1,5 @@
 import React from 'react';
-import { useLocation } from 'react-router-dom';
+import { Navigate, useLocation } from 'react-router-dom';
 import { useLandings, useCmsGotowe } from '@/lib/cms';
 import UslugaLanding from './UslugaLanding';
 import NotFound from './NotFound';
@@ -11,6 +11,8 @@ const CmsTrasa = () => {
   const landings = useLandings();
   const gotowe = useCmsGotowe();
   if (slug && landings[slug]) return <UslugaLanding id={slug} />;
+  const nowy = Object.values(landings).find((l: any) => l.stareAdresy?.includes(slug)) as any;
+  if (slug && nowy) return <Navigate to={nowy.path} replace />;
   return gotowe || typeof window === 'undefined' ? <NotFound /> : null;
 };
 

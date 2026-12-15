@@ -2,6 +2,7 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { trackPageView } from '@/lib/analytics';
+import { liczOdslone } from '@/lib/cms';
 
 const ScrollToTop = () => {
   const location = useLocation();
@@ -25,6 +26,7 @@ const ScrollToTop = () => {
     // Track page view for Google Analytics (SPA navigation)
     const page_path = location.pathname + location.search + location.hash;
     trackPageView(page_path, document.title);
+    liczOdslone(location.pathname);
   }, [location.pathname, location.hash]);
 
   return null;

@@ -21,6 +21,9 @@ export interface BlogPost {
   readTime: string;
   content: ContentBlock[];
   mainPicture: string;
+  mainPictureAlt?: string;
+  html?: string; // treść z edytora wizualnego, zastępuje content
+  stareAdresy?: string[]; // poprzednie adresy wpisu, przekierowują na nowy
   seoTitle?: string;
   seoDescription?: string;
   keywords?: string;

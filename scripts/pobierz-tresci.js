@@ -9,6 +9,17 @@ const KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZi
 const root = path.resolve(import.meta.dirname, '..');
 
 const start = new Date().toISOString();
+
+// Spis zdjęć, które są już na stronie, dla zakładki Media w panelu.
+const zdjecia = [];
+const szukaj = (k) => { for (const e of fs.readdirSync(path.join(root, 'public', k), { withFileTypes: true })) {
+  const p = k ? `${k}/${e.name}` : e.name;
+  if (e.isDirectory()) { if (p !== 'adminpage') szukaj(p); }
+  else if (/\.(jpe?g|png|webp|avif)$/i.test(e.name)) zdjecia.push({ url: `/${p}`, nazwa: e.name, rozmiar: fs.statSync(path.join(root, 'public', p)).size });
+} };
+szukaj('');
+fs.writeFileSync(path.join(root, 'public/adminpage/media.json'), JSON.stringify(zdjecia));
+
 try {
   const r = await fetch(`${URL}/rest/v1/tresci?select=typ,slug,dane&opublikowane=eq.true`, {
     headers: { apikey: KEY, Authorization: `Bearer ${KEY}` },

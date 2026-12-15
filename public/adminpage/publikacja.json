@@ -1,5 +1,5 @@
 {
-  "czas": "2026-12-15T15:40:59.976Z",
+  "czas": "2026-12-15T16:28:52.839Z",
   "strony": {
     "wspolne": {
       "teksty": {},
@@ -17,10 +17,6 @@
       "teksty": {},
       "obrazy": {}
     },
-    "biznes": {
-      "teksty": {},
-      "obrazy": {}
-    },
     "outsourcing": {
       "teksty": {},
       "obrazy": {}
@@ -34,6 +30,10 @@
       "obrazy": {}
     },
     "polityka-prywatnosci": {
+      "teksty": {},
+      "obrazy": {}
+    },
+    "biznes": {
       "teksty": {},
       "obrazy": {}
     }

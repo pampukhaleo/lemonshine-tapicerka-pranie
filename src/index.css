@@ -155,3 +155,24 @@
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
   }
 }
+
+/* Treść z edytora wizualnego w /adminpage */
+@layer components {
+  .tresc-panel { @apply text-base md:text-lg leading-relaxed text-foreground/80 break-words; }
+  .tresc-panel > * + * { @apply mt-4; }
+  .tresc-panel h1, .tresc-panel h2 { @apply text-2xl md:text-3xl font-heading font-bold text-foreground leading-tight; }
+  .tresc-panel h3 { @apply text-xl md:text-2xl font-heading font-semibold text-foreground leading-snug; }
+  .tresc-panel > * + h2 { @apply mt-12; }
+  .tresc-panel > * + h3 { @apply mt-8; }
+  .tresc-panel ul { @apply list-disc pl-6 space-y-2; }
+  .tresc-panel ol { @apply list-decimal pl-6 space-y-2; }
+  .tresc-panel a { @apply text-mint-700 underline underline-offset-2 hover:text-mint-800; }
+  .tresc-panel strong { @apply font-semibold text-foreground; }
+  .tresc-panel img { @apply w-full h-auto rounded-2xl shadow-lg my-8; }
+  .tresc-panel blockquote { @apply border-l-4 border-mint-600 pl-4 italic; }
+  .tresc-panel table { @apply w-full border-collapse text-base; }
+  .tresc-panel th, .tresc-panel td { @apply border border-border p-3 text-left align-top; }
+  .tresc-panel th { @apply bg-muted font-semibold text-foreground; }
+  .tresc-panel pre { @apply overflow-x-auto rounded-xl bg-muted p-4 text-sm; }
+  .tresc-panel hr { @apply my-8 border-border; }
+}

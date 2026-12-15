@@ -1,5 +1,5 @@
 import React from 'react';
-import { useParams, Link } from 'react-router-dom';
+import { useParams, Link, Navigate } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
 import { Calendar, User, ArrowLeft, Clock } from 'lucide-react';
 import { useBlogPosts, useCmsGotowe } from '@/lib/cms';
@@ -9,6 +9,8 @@ import Footer from '@/components/Footer';
 import NotFound from './NotFound';
 import SEOHead from '@/components/SEOHead';
 import { RichText } from '@/lib/richText';
+import { adresZdjecia } from '@/lib/utils';
+import TrescHtml from '@/components/shared/TrescHtml';
 
 const BlogPost = () => {
   const { slug } = useParams<{ slug: string }>();
@@ -18,6 +20,8 @@ const BlogPost = () => {
 
   if (!post) {
     if (!gotowe) return null;
+    const nowy = blogPosts.find((p) => p.stareAdresy?.includes(slug || ''));
+    if (nowy) return <Navigate to={`/blog/${nowy.slug}/`} replace />;
     return <NotFound />;
   }
 
@@ -26,7 +30,7 @@ const BlogPost = () => {
     "@type": "BlogPosting",
     "headline": post.title,
     "description": post.excerpt,
-    "image": `https://lemonshine.pl/${post.mainPicture.replace(/^\/+/, '')}`,
+    "image": new URL(adresZdjecia(post.mainPicture), 'https://lemonshine.pl').href,
     "author": {
       "@type": "Person",
       "name": post.author
@@ -45,7 +49,7 @@ const BlogPost = () => {
     }
   };
 
-  const faqJsonLd = post.faq ? {
+  const faqJsonLd = post.faq?.length ? {
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": post.faq.map((f) => ({ "@type": "Question", "name": f.q, "acceptedAnswer": { "@type": "Answer", "text": f.a } }))
@@ -133,12 +137,12 @@ const BlogPost = () => {
 
               {/* Article hero image */ }
               <div className="aspect-video w-full rounded-2xl overflow-hidden shadow-lg mb-5">
-                <img src={`/${ post.mainPicture.replace(/^\/+/, '') }`} alt={ post.title } className="w-full h-full object-cover"/>
+                <img src={adresZdjecia(post.mainPicture)} alt={ post.mainPictureAlt || post.title } className="w-full h-full object-cover"/>
               </div>
 
               {/* Article content */ }
-              <div className="space-y-8">
-                { post.content.map((block, index) => {
+              { post.html ? <TrescHtml html={post.html} /> : <div className="space-y-8">
+                { (post.content || []).map((block, index) => {
                   if (block.type === 'paragraph') {
                     return (
                       <p key={ index } className="text-lg leading-relaxed text-foreground">
@@ -183,7 +187,7 @@ const BlogPost = () => {
                       <div key={ index } className="w-full my-8">
                         <div className="aspect-video w-full rounded-2xl overflow-hidden shadow-lg">
                           <img
-                            src={`/${ block.content.replace(/^\/+/, '') }`}
+                            src={adresZdjecia(block.content)}
                             alt={ block.alt || 'Artykuł o czyszczeniu tapicerki' }
                             className="w-full h-full object-cover"
                             onError={ (e) => {
@@ -203,9 +207,9 @@ const BlogPost = () => {
 
                   return null;
                 }) }
-              </div>
+              </div> }
 
-              { post.faq && (
+              { !!post.faq?.length && (
                 <section className="mt-12">
                   <h2 className="text-2xl md:text-3xl font-heading font-bold text-foreground mb-6">Najczęstsze pytania</h2>
                   <div className="space-y-4 not-prose">

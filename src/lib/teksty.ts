@@ -5,7 +5,7 @@ const pliki = import.meta.glob('../content/strony/*.json', { eager: true, import
 
 export type Strona = {
   slug: string; seoTitle?: string; seoDescription?: string; noindex?: boolean; ogImage?: string;
-  sekcje?: any[]; teksty?: Record<string, string>; obrazy?: Record<string, string>;
+  html?: string; teksty?: Record<string, string>; obrazy?: Record<string, string>;
 };
 
 export const zRepo: Record<string, Strona> = {};
