@@ -11,7 +11,7 @@
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-before-after-slider-component/dist/build.js?commonjs-module": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/cjs/react-dom.production.min.js?commonjs-exports": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/client.js?commonjs-exports": [
-    "/assets/client-D7Nii45f.js"
+    "/assets/client-BG8ZzpHa.js"
   ],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/index.js?commonjs-module": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react/cjs/react-jsx-runtime.production.min.js?commonjs-exports": [],
@@ -183,7 +183,7 @@
   "node_modules/react-before-after-slider-component/dist/build.js": [],
   "node_modules/react-dom/cjs/react-dom.production.min.js": [],
   "node_modules/react-dom/client.js": [
-    "/assets/client-D7Nii45f.js"
+    "/assets/client-BG8ZzpHa.js"
   ],
   "node_modules/react-dom/index.js": [],
   "node_modules/react-fast-compare/index.js": [],
@@ -246,6 +246,7 @@
   "src/components/klient/CoCzyscimy.tsx": [],
   "src/components/klient/PranieDlaFirm.tsx": [],
   "src/components/shared/NaszeOpinie.tsx": [],
+  "src/components/shared/SekcjeZPanelu.tsx": [],
   "src/components/sprzatanie/DlaczegoLemonShine.tsx": [],
   "src/components/sprzatanie/JakPracujemy.tsx": [],
   "src/components/sprzatanie/SprzataniaServices.tsx": [],
@@ -275,6 +276,15 @@
   "src/content/blog/sprzatanie-generalne-mieszkania-co-obejmuje.json": [],
   "src/content/podstrony/sprzatanie-biur-wroclaw.json": [],
   "src/content/podstrony/sprzatanie-po-remoncie-wroclaw.json": [],
+  "src/content/strony/biznes.json": [],
+  "src/content/strony/blog.json": [],
+  "src/content/strony/cennik.json": [],
+  "src/content/strony/glowna.json": [],
+  "src/content/strony/mycie-okien.json": [],
+  "src/content/strony/outsourcing.json": [],
+  "src/content/strony/polityka-prywatnosci.json": [],
+  "src/content/strony/pranie-tapicerki.json": [],
+  "src/content/strony/wspolne.json": [],
   "src/data/blog.ts": [],
   "src/data/cleaning-pricing.json": [],
   "src/data/cleaning-pricing.ts": [],
@@ -285,7 +295,10 @@
   "src/lib/analytics.ts": [],
   "src/lib/cms.tsx": [],
   "src/lib/cookieConsent.ts": [],
+  "src/lib/jsx/jsx-runtime.ts": [],
+  "src/lib/jsx/podmien.ts": [],
   "src/lib/richText.tsx": [],
+  "src/lib/teksty.ts": [],
   "src/lib/utils.ts": [],
   "src/main.tsx": [],
   "src/pages/Biznes.tsx": [],
