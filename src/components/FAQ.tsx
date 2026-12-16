@@ -5,11 +5,14 @@ import { MessageCircle } from "lucide-react";
 import { trackPhoneClick } from "@/lib/analytics";
 import { cn } from "@/lib/utils";
 
+export type Pytanie = { question: string; answer: string };
+
 interface FAQProps {
   className?: string;
+  pytania?: Pytanie[];
 }
 
-const FAQ = ({ className }: FAQProps) => {
+const FAQ = ({ className, pytania }: FAQProps) => {
   const handleOrderClick = () => {
     const orderSection = document.getElementById("zamow");
     if (orderSection) {
@@ -17,7 +20,7 @@ const FAQ = ({ className }: FAQProps) => {
     }
   };
 
-  const faqs = [
+  const faqs: Pytanie[] = pytania || [
     {
       question: "Jak długo trwa sprzątanie mieszkania?",
       answer: "Czas sprzątania zależy od metrażu i stopnia zabrudzenia. Zazwyczaj trwa od 2 do 4 godzin.",

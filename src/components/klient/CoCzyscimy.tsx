@@ -11,18 +11,21 @@ const items = [
     description:
       'Od małych dywanów po duże wykładziny biurowe i hotelowe. Świeżość w całym pomieszczeniu.',
     image: wykladzinyImg.url,
+    alt: 'Pranie wykładzin i dywanów we Wrocławiu',
   },
   {
     title: 'Tapicerka meblowa',
     description:
       'Kanapy, fotele, krzesła, materace. Usuwamy plamy, zapachy i alergeny używając bezpiecznej chemii.',
     image: tapicerkaImg.url,
+    alt: 'Pranie tapicerki meblowej we Wrocławiu',
   },
   {
     title: 'Samochodowa',
     description:
       'Fotele, podsufitka, dywaniki, bagażnik. Przywracamy wnętrzu świeżość.',
     image: samochodowaImg.url,
+    alt: 'Pranie tapicerki samochodowej we Wrocławiu',
   },
 ];
 
@@ -35,7 +38,7 @@ const CoCzyscimy = () => {
     <section className="py-16 bg-background">
       <div className="container mx-auto px-4">
         <h2 className="text-3xl md:text-4xl font-heading font-bold text-center text-foreground mb-12">
-          Co czyścimy?
+          Co pierzemy?
         </h2>
 
         <div className="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto">
@@ -47,7 +50,7 @@ const CoCzyscimy = () => {
               <div className="aspect-[4/3] overflow-hidden">
                 <img
                   src={item.image}
-                  alt={item.title}
+                  alt={item.alt}
                   className="w-full h-full object-cover"
                   loading="lazy"
                   decoding="async"

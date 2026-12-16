@@ -88,7 +88,7 @@ const About = () => {
                 Nasze rozwiązanie
               </h3>
               <p className="text-muted-foreground leading-relaxed">
-                Oferujemy profesjonalne pranie tapicerki meblowej, dopasowane do rodzaju tkaniny i stopnia zabrudzeń.
+                Robimy pranie tapicerki meblowej we Wrocławiu metodą ekstrakcyjną, dopasowane do rodzaju tkaniny i stopnia zabrudzeń.
               </p>
               <p className="text-muted-foreground leading-relaxed">
                 Usuwamy plamy, zapachy oraz alergeny, bez ryzyka uszkodzeń, gwarantując efekt świeżości na tapicerce. Dzięki odpowiedniej technologii prania meble szybko schną i wracają do codziennego użytkowania.

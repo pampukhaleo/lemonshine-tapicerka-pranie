@@ -4,69 +4,43 @@ import Hero from "@/components/Hero";
 import About from "@/components/About";
 import OrderForm from "@/components/OrderForm";
 import Results from "@/components/Results";
-import Equipment from "@/components/Equipment.tsx";
 import Blog from "@/components/Blog";
-import FAQ from "@/components/FAQ";
-import SeoSection from "@/components/SeoSection";
+import FAQ, { type Pytanie } from "@/components/FAQ";
 import Footer from "@/components/Footer";
 import SEOHead from "@/components/SEOHead";
 import CoCzyscimy from "@/components/klient/CoCzyscimy";
+import CennikPrania from "@/components/klient/CennikPrania";
+import PranieWroclaw from "@/components/klient/PranieWroclaw";
 import PranieDlaFirm from "@/components/klient/PranieDlaFirm";
 import NaszeOpinie from "@/components/shared/NaszeOpinie";
 
+const pytania: Pytanie[] = [
+  { question: "Ile kosztuje pranie kanapy we Wrocławiu?", answer: "Kanapa 2-osobowa kosztuje 200 zł, 3-osobowa 230 zł, a narożnik od 250 zł. Minimalna wartość zamówienia to 150 zł." },
+  { question: "Ile trwa pranie kanapy?", answer: "Zazwyczaj od 1 do 2 godzin. Czas zależy od liczby i wielkości mebli." },
+  { question: "Jak długo schnie tapicerka po praniu?", answer: "Zależy od tkaniny i temperatury w pokoju. Ekstraktor odciąga z mebla jak najwięcej wody, a jeśli zależy Ci na czasie, możemy wysuszyć mebel wentylatorem. Ta opcja kosztuje 30% ceny prania." },
+  { question: "Czy pierzecie u klienta, czy zabieracie meble?", answer: "Pierzemy na miejscu, w mieszkaniu albo biurze. Przyjeżdżamy z własnym ekstraktorem i środkami." },
+  { question: "Czy każda plama zejdzie?", answer: "Większość plam schodzi. Stare plamy albo takie, które były już czyszczone domowymi środkami, czasem zostawiają ślad. Po obejrzeniu tkaniny mówimy, czego się spodziewać." },
+  { question: "Czy środki są bezpieczne dla dzieci i zwierząt?", answer: "Tak. Używamy certyfikowanej chemii i wypłukujemy ją z tkaniny. Po wyschnięciu mebel jest bezpieczny dla dzieci i zwierząt." },
+  { question: "Jak często prać tapicerkę?", answer: "Co 6 do 12 miesięcy, a przy zwierzętach i małych dzieciach bliżej dolnej granicy." },
+  { question: "Jak wygląda płatność?", answer: "Płacisz po wykonaniu usługi gotówką, BLIKIEM albo przelewem. Firmom wystawiamy fakturę VAT." },
+];
+
 const Klient = () => {
-  // FAQ JSON-LD
+  // Te same pytania na stronie i w danych dla Google.
   const faqJsonLd = {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: [
-      {
-        "@type": "Question",
-        name: "Jak często warto prać tapicerkę meblową?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Zalecamy pranie co 6–12 miesięcy, w zależności od intensywności użytkowania mebla. Regularne pranie pozwala utrzymać tkaninę w dobrym stanie i zapobiega gromadzeniu się alergenów.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Czy metoda ekstrakcyjna naprawdę działa?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Tak! Pranie ekstrakcyjne to jedna z najskuteczniejszych metod – usuwa brud, kurz, alergeny i większość plam, docierając głęboko w strukturę materiału.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Od czego zależy cena czyszczenia?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Koszt usługi zależy od rodzaju mebla, jego wielkości, stopnia zabrudzenia oraz rodzaju tkaniny. Dodatkowe opcje, takie pełne suszenie, czy usuwanie gum, kleju, cieżkich plam również wpływają na cenę.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Ile czasu trwa pranie mebli?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Czas zależy od liczby i wielkości mebli, ale zazwyczaj jedna kanapa jest gotowa w ciągu 1–2 godzin.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Czy używane środki są bezpieczne dla dzieci i zwierząt?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Tak, korzystamy z certyfikowanej, bezpiecznej chemii, która jest delikatna dla materiału, a jednocześnie skutecznie usuwa zabrudzenia. Po wyschnięciu meble są w pełni bezpieczne.",
-        },
-      },
-    ],
+    mainEntity: pytania.map((p) => ({
+      "@type": "Question",
+      name: p.question,
+      acceptedAnswer: { "@type": "Answer", text: p.answer },
+    })),
   };
 
   const howToJsonLd = {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    name: "Profesjonalne pranie tapicerki meblowej",
+    name: "Jak wygląda pranie tapicerki meblowej",
     description: "Pełny proces profesjonalnego czyszczenia tapicerki metodą ekstrakcyjną",
     totalTime: "PT2H",
     supply: [
@@ -118,63 +92,12 @@ const Klient = () => {
     ],
   };
 
-  const offersJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "ItemList",
-    itemListElement: [
-      {
-        "@type": "Offer",
-        name: "Rabat 10% na usługi powyżej 300zł",
-        description: "Na czyszczenie powyżej 300zł - 10% rabatu na całą usługę",
-        validFrom: "2025-01-01",
-        validThrough: "2025-12-31",
-        seller: {
-          "@type": "LocalBusiness",
-          name: "Lemonshine",
-        },
-      },
-      {
-        "@type": "Offer",
-        name: "Bezpłatny dojazd",
-        description: "Bezpłatny dojazd do klienta",
-        validFrom: "2025-01-01",
-        validThrough: "2025-12-31",
-        seller: {
-          "@type": "LocalBusiness",
-          name: "Lemonshine",
-        },
-      },
-      {
-        "@type": "Offer",
-        name: "Rabat dla sąsiadów 10%",
-        description: "Zamów pranie tapicerki z sąsiadem, a oba dostaniecie zniżke 10% rabatu na całą usługę",
-        validFrom: "2025-01-01",
-        validThrough: "2025-12-31",
-        seller: {
-          "@type": "LocalBusiness",
-          name: "Lemonshine",
-        },
-      },
-      {
-        "@type": "Offer",
-        name: "Rabat dla firm do 20%",
-        description: "Oferujemy zniżkę dla firm i dużych obiektów aż do 20% rabatu od ceny zamówienia",
-        validFrom: "2025-01-01",
-        validThrough: "2025-12-31",
-        seller: {
-          "@type": "LocalBusiness",
-          name: "Lemonshine",
-        },
-      },
-    ],
-  };
-
   // LocalBusiness JSON-LD
   const localBusinessJsonLd = {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     name: "Lemonshine",
-    description: "Profesjonalne pranie tapicerki meblowej w Opolu i Wrocławiu",
+    description: "Profesjonalne pranie tapicerki meblowej we Wrocławiu i Opolu",
     url: "https://lemonshine.pl",
     telephone: "+48 776 888 428",
     address: {
@@ -192,7 +115,7 @@ const Klient = () => {
       "@type": "OpeningHoursSpecification",
       dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
       opens: "08:00",
-      closes: "16:00",
+      closes: "20:00",
     },
     sameAs: [
       "https://www.facebook.com/profile.php?id=61576970773440",
@@ -252,23 +175,25 @@ const Klient = () => {
   return (
     <div className="min-h-screen bg-background">
       <SEOHead
-        title="Pranie Tapicerki dla Klientów Indywidualnych | Lemonshine Opole, Wrocław"
-        description="Profesjonalne pranie kanap, foteli, materacy i dywanów w Twoim domu. Bezpieczna chemia, szybkie schnięcie, gwarancja jakości."
+        title="Pranie tapicerki Wrocław, kanapy i materace | LemonShine"
+        description="Pranie tapicerki Wrocław z dojazdem do domu. Kanapa od 200 zł, narożnik od 250 zł, materac od 250 zł. Własny sprzęt, BLIK lub przelew po usłudze."
         canonical="https://lemonshine.pl/pranie-tapicerki/"
-        jsonLd={[faqJsonLd, localBusinessJsonLd, howToJsonLd, offersJsonLd, breadcrumbJsonLd]}
+        jsonLd={[faqJsonLd, localBusinessJsonLd, howToJsonLd, breadcrumbJsonLd]}
       />
       <Header variant="klient" />
       <main>
         <Hero />
         <About />
         <CoCzyscimy />
+        <CennikPrania />
+        <PranieWroclaw />
         <PranieDlaFirm />
         <Results />
         <OrderForm source="pranie-tapicerki" />
 
         <NaszeOpinie />
         <Blog />
-        <FAQ />
+        <FAQ pytania={pytania} />
       </main>
       <Footer />
     </div>

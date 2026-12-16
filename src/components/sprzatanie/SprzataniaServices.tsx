@@ -118,6 +118,18 @@ const SprzataniaServices = () => {
             ))}
           </div>
         </div>
+
+        <p className="max-w-3xl mx-auto mt-10 text-center text-muted-foreground">
+          Przyjeżdżamy też na{' '}
+          <Link to="/pranie-tapicerki/" className="font-semibold text-mint-700 underline underline-offset-2">
+            pranie tapicerki Wrocław
+          </Link>{' '}
+          i{' '}
+          <Link to="/mycie-okien/" className="font-semibold text-mint-700 underline underline-offset-2">
+            mycie okien Wrocław
+          </Link>
+          . Kanapę, materac i okna możesz zamówić razem ze sprzątaniem.
+        </p>
       </div>
     </section>
   );
