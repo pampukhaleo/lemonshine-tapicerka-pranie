@@ -1,15 +1,11 @@
 {
-  "czas": "2026-12-16T09:34:55.719Z",
+  "czas": "2026-12-16T15:07:04.482Z",
   "strony": {
     "wspolne": {
       "teksty": {},
       "obrazy": {}
     },
     "glowna": {
-      "teksty": {},
-      "obrazy": {}
-    },
-    "pranie-tapicerki": {
       "teksty": {},
       "obrazy": {}
     },
@@ -22,6 +18,10 @@
       "obrazy": {}
     },
     "cennik": {
+      "teksty": {},
+      "obrazy": {}
+    },
+    "pranie-tapicerki": {
       "teksty": {},
       "obrazy": {}
     },

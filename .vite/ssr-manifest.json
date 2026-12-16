@@ -11,7 +11,7 @@
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-before-after-slider-component/dist/build.js?commonjs-module": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/cjs/react-dom.production.min.js?commonjs-exports": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/client.js?commonjs-exports": [
-    "/assets/client-B7QJZLuS.js"
+    "/assets/client-D0QaMI_S.js"
   ],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/index.js?commonjs-module": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react/cjs/react-jsx-runtime.production.min.js?commonjs-exports": [],
@@ -183,7 +183,7 @@
   "node_modules/react-before-after-slider-component/dist/build.js": [],
   "node_modules/react-dom/cjs/react-dom.production.min.js": [],
   "node_modules/react-dom/client.js": [
-    "/assets/client-B7QJZLuS.js"
+    "/assets/client-D0QaMI_S.js"
   ],
   "node_modules/react-dom/index.js": [],
   "node_modules/react-fast-compare/index.js": [],
@@ -243,8 +243,10 @@
   "src/components/SEOHead.tsx": [],
   "src/components/ScrollToTop.tsx": [],
   "src/components/SeoSection.tsx": [],
+  "src/components/klient/CennikPrania.tsx": [],
   "src/components/klient/CoCzyscimy.tsx": [],
   "src/components/klient/PranieDlaFirm.tsx": [],
+  "src/components/klient/PranieWroclaw.tsx": [],
   "src/components/shared/NaszeOpinie.tsx": [],
   "src/components/shared/SekcjeZPanelu.tsx": [],
   "src/components/shared/TrescHtml.tsx": [],
