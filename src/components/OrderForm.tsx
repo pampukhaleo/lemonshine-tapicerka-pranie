@@ -53,59 +53,48 @@ const OrderForm = ({ source = "website", title = "Zamów pranie", className }: O
       };
 
       const leadId = crypto.randomUUID();
-      console.log("Submitting lead data:", leadData);
 
-      const { error } = await supabase.from("leads").insert({ ...leadData, id: leadId, source } as any);
+      const qs = new URLSearchParams(window.location.search);
+      const utm: Record<string, string> = {};
+      for (const k of ["utm_source", "utm_medium", "utm_campaign", "gclid", "gbraid", "wbraid", "fbclid"]) { const v = qs.get(k); if (v) utm[k] = v; }
+      const zGoogle = utm.gclid || utm.gbraid || utm.wbraid || utm.utm_source === "google" || qs.has("network");
 
-      if (error) {
-        console.error("Database error:", error);
-        toast.error("Wystąpił błąd podczas zapisywania. Spróbuj ponownie.");
+      // Zgłoszenie idzie równolegle do panelu /adminpage i do starej bazy. Wystarczy, że zapisze się w jednym z tych miejsc.
+      const doPanelu = fetch(`${CMS_URL}/rest/v1/leady`, {
+        method: "POST",
+        headers: { apikey: CMS_KEY, Authorization: `Bearer ${CMS_KEY}`, "Content-Type": "application/json", Prefer: "return=minimal" },
+        body: JSON.stringify({
+          zrodlo: "formularz", zewn_id: leadId, usluga: source || null, imie: formData.name, telefon: formData.phone,
+          termin: [formData.date, formData.time].filter(Boolean).join(" ") || null,
+          wiadomosc: [formData.address, formData.city, formData.description].filter(Boolean).join(", ") || null,
+          strona: window.location.pathname, utm: Object.keys(utm).length ? utm : null,
+          kampania: zGoogle ? "Google Ads" : utm.fbclid ? "Facebook" : utm.utm_campaign || null,
+        }),
+        keepalive: true,
+      }).then((r) => { if (!r.ok) throw new Error(`panel ${r.status}`); });
+      const doStarejBazy = Promise.resolve(supabase.from("leads").insert({ ...leadData, id: leadId, source } as any))
+        .then(({ error }) => { if (error) throw error; });
+      const wyniki = await Promise.allSettled([doPanelu, doStarejBazy]);
+      if (wyniki.every((w) => w.status === "rejected")) {
+        toast.error("Nie udało się wysłać zgłoszenia. Spróbuj ponownie albo zadzwoń: +48 776 888 428.");
         return;
       }
 
-      console.log("Lead created successfully, id:", leadId);
-
-      // kopia zgłoszenia do panelu lemonshine.pl/adminpage
-      try {
-        const qs = new URLSearchParams(window.location.search);
-        const utm: Record<string, string> = {};
-        for (const k of ["utm_source", "utm_medium", "utm_campaign", "gclid", "fbclid"]) { const v = qs.get(k); if (v) utm[k] = v; }
-        fetch(`${CMS_URL}/rest/v1/leady`, {
-          method: "POST",
-          headers: { apikey: CMS_KEY, Authorization: `Bearer ${CMS_KEY}`, "Content-Type": "application/json", Prefer: "return=minimal" },
-          body: JSON.stringify({
-            zrodlo: "formularz", zewn_id: leadId, usluga: source || null, imie: formData.name, telefon: formData.phone,
-            termin: [formData.date, formData.time].filter(Boolean).join(" ") || null,
-            wiadomosc: [formData.address, formData.city, formData.description].filter(Boolean).join(", ") || null,
-            strona: window.location.pathname, utm: Object.keys(utm).length ? utm : null,
-            kampania: utm.gclid ? "Google Ads" : utm.fbclid ? "Facebook" : utm.utm_campaign || null,
-          }),
-          keepalive: true,
-        }).catch(() => {});
-      } catch { /* panel nie blokuje formularza */ }
-
-      const sendNotification = async (retryCount = 0) => {
-        try {
-          await supabase.functions.invoke("send-lead-gleb", {
-            body: {
-              leadId,
-              name: formData.name,
-              phone: formData.phone,
-              address: formData.address,
-              city: formData.city,
-              preferred_date: formData.date,
-              preferred_time: formData.time,
-              description: formData.description,
-              source,
-            },
-          });
-          console.log("Telegram notification sent successfully");
-        } catch (telegramError) {
-          console.error(`Failed to send Telegram notification (attempt ${retryCount + 1}):`, telegramError);
-          if (retryCount < 1) {
-            setTimeout(() => sendNotification(retryCount + 1), 2000);
-          }
-        }
+      const sendNotification = async (proba = 0) => {
+        const { error } = await supabase.functions.invoke("send-lead-gleb", {
+          body: {
+            leadId,
+            name: formData.name,
+            phone: formData.phone,
+            address: formData.address,
+            city: formData.city,
+            preferred_date: formData.date,
+            preferred_time: formData.time,
+            description: formData.description,
+            source,
+          },
+        }).catch((e) => ({ error: e }));
+        if (error && proba < 2) setTimeout(() => sendNotification(proba + 1), 2000);
       };
 
       sendNotification();

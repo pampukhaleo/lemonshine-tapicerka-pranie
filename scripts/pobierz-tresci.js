@@ -41,6 +41,7 @@ try {
   if (cen) zapisz('src/data/pricing.json', cen.dane);
   const kal = wiersze.find((w) => w.typ === 'cennik' && w.slug === 'kalkulator');
   if (kal) zapisz('src/data/cleaning-pricing.json', kal.dane);
+  zapisz('src/content/css.json', { css: wiersze.find((w) => w.typ === 'ustawienia' && w.slug === 'css')?.dane?.css || '' });
   // Panel czyta ten plik, żeby wiedzieć, które zmiany są już w HTML dla Google.
   zapisz('public/adminpage/publikacja.json', {
     czas: start,

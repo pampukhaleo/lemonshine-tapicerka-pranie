@@ -6,6 +6,7 @@ import { blogPosts as bundledPosts, type BlogPost } from '@/data/blog';
 import bundledPricing from '@/data/pricing.json';
 import bundledCleaning from '@/data/cleaning-pricing.json';
 import { useLocation } from 'react-router-dom';
+import cssZRepo from '@/content/css.json';
 import { slugZAdresu, ustawTeksty, zRepo, type Strona } from '@/lib/teksty';
 
 export const CMS_URL = 'https://sgnzgxcsbpctpzhwirxc.supabase.co';
@@ -43,13 +44,25 @@ export function CmsProvider({ children }: { children: React.ReactNode }) {
 
 // Licznik odsłon do panelu: sama liczba na dzień i podstronę, bez danych o osobie i bez ciasteczek.
 export function liczOdslone(sciezka: string) {
-  if (!/^(www\.)?lemonshine\.pl$/.test(window.location.hostname) || navigator.webdriver) return;
+  if (!/^(www\.)?lemonshine\.pl$/.test(window.location.hostname) || navigator.webdriver || window.self !== window.top) return;
   const p = sciezka.endsWith('/') ? sciezka : `${sciezka}/`;
   fetch(`${CMS_URL}/rest/v1/rpc/odslona`, {
     method: 'POST', keepalive: true,
     headers: { apikey: CMS_KEY, Authorization: `Bearer ${CMS_KEY}`, 'Content-Type': 'application/json' },
     body: JSON.stringify({ p }),
   }).catch(() => {});
+}
+
+// Własny CSS z panelu (zakładka Wygląd). Adres z ?bezcss=1 pokazuje stronę bez niego, gdyby coś się rozjechało.
+export function CssZPanelu() {
+  const { wiersze } = useContext(Ctx);
+  const { pathname } = useLocation();
+  const [bez, setBez] = useState(false);
+  useEffect(() => { setBez(new URLSearchParams(window.location.search).has('bezcss')); }, []);
+  useEffect(() => { document.documentElement.dataset.strona = slugZAdresu(pathname); }, [pathname]);
+  const css: string = wiersze ? wiersze.find((w) => w.typ === 'ustawienia' && w.slug === 'css')?.dane?.css || '' : cssZRepo.css;
+  if (bez || !css) return null;
+  return <style data-css-panel="" dangerouslySetInnerHTML={{ __html: css.replace(/<\/style/gi, '') }} />;
 }
 
 export const useCmsGotowe = () => useContext(Ctx).wiersze !== null;
