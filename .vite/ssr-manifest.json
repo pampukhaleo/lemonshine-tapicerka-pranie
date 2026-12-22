@@ -11,7 +11,7 @@
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-before-after-slider-component/dist/build.js?commonjs-module": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/cjs/react-dom.production.min.js?commonjs-exports": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/client.js?commonjs-exports": [
-    "/assets/client-D0QaMI_S.js"
+    "/assets/client-D0yy_tDP.js"
   ],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/index.js?commonjs-module": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react/cjs/react-jsx-runtime.production.min.js?commonjs-exports": [],
@@ -183,7 +183,7 @@
   "node_modules/react-before-after-slider-component/dist/build.js": [],
   "node_modules/react-dom/cjs/react-dom.production.min.js": [],
   "node_modules/react-dom/client.js": [
-    "/assets/client-D0QaMI_S.js"
+    "/assets/client-D0yy_tDP.js"
   ],
   "node_modules/react-dom/index.js": [],
   "node_modules/react-fast-compare/index.js": [],
@@ -277,6 +277,7 @@
   "src/content/blog/plama-wraca-po-praniu-kanapy.json": [],
   "src/content/blog/rodzaje-plam-na-tapicerce-jak-sobie-z-nimi-poradzic.json": [],
   "src/content/blog/sprzatanie-generalne-mieszkania-co-obejmuje.json": [],
+  "src/content/css.json": [],
   "src/content/podstrony/sprzatanie-biur-wroclaw.json": [],
   "src/content/podstrony/sprzatanie-po-remoncie-wroclaw.json": [],
   "src/content/strony/biznes.json": [],

@@ -1,6 +1,6 @@
 {
-  "_client-D0QaMI_S.js": {
-    "file": "assets/client-D0QaMI_S.js",
+  "_client-D0yy_tDP.js": {
+    "file": "assets/client-D0yy_tDP.js",
     "name": "client",
     "isDynamicEntry": true,
     "imports": [
@@ -8,13 +8,13 @@
     ]
   },
   "index.html": {
-    "file": "assets/app-BOnygNYh.js",
+    "file": "assets/app-BFo-kqm4.js",
     "name": "app",
     "src": "index.html",
     "isEntry": true,
     "dynamicImports": [
-      "_client-D0QaMI_S.js",
-      "_client-D0QaMI_S.js"
+      "_client-D0yy_tDP.js",
+      "_client-D0yy_tDP.js"
     ],
     "css": [
       "assets/app-0wfH2SV2.css"
