@@ -81,7 +81,7 @@ const Avatar = ({ name }: { name: string }) => {
 const ReviewCard = ({ r }: { r: Review }) => {
   const [expanded, setExpanded] = useState(false);
   const text = r.tekst;
-  const isLong = text.length > 140;
+  const isLong = text.length > 80;
 
   return (
     <div className="bg-lemon-50 border border-border rounded-xl p-5 h-full flex flex-col shadow-sm">
