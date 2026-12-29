@@ -42,9 +42,12 @@ try {
   const kal = wiersze.find((w) => w.typ === 'cennik' && w.slug === 'kalkulator');
   if (kal) zapisz('src/data/cleaning-pricing.json', kal.dane);
   zapisz('src/content/css.json', { css: wiersze.find((w) => w.typ === 'ustawienia' && w.slug === 'css')?.dane?.css || '' });
+  const skrypty = wiersze.find((w) => w.typ === 'ustawienia' && w.slug === 'skrypty')?.dane || {};
+  zapisz('src/content/skrypty.json', { odrazu: skrypty.odrazu || '', pozgodzie: skrypty.pozgodzie || '' });
   // Panel czyta ten plik, żeby wiedzieć, które zmiany są już w HTML dla Google.
   zapisz('public/adminpage/publikacja.json', {
     czas: start,
+    skrypty: { odrazu: skrypty.odrazu || '', pozgodzie: skrypty.pozgodzie || '' },
     strony: Object.fromEntries(wiersze.filter((w) => w.typ === 'strona').map((w) => [w.slug, { teksty: w.dane.teksty || {}, obrazy: w.dane.obrazy || {} }])),
   });
   console.log(`[tresci] z panelu: ${wiersze.length}`);
