@@ -11,7 +11,7 @@
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-before-after-slider-component/dist/build.js?commonjs-module": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/cjs/react-dom.production.min.js?commonjs-exports": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/client.js?commonjs-exports": [
-    "/assets/client-BEfD-fbT.js"
+    "/assets/client-C_NMHudH.js"
   ],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/index.js?commonjs-module": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react/cjs/react-jsx-runtime.production.min.js?commonjs-exports": [],
@@ -131,7 +131,6 @@
   "node_modules/lucide-react/dist/esm/defaultAttributes.js": [],
   "node_modules/lucide-react/dist/esm/icons/arrow-left.js": [],
   "node_modules/lucide-react/dist/esm/icons/arrow-right.js": [],
-  "node_modules/lucide-react/dist/esm/icons/badge-check.js": [],
   "node_modules/lucide-react/dist/esm/icons/briefcase.js": [],
   "node_modules/lucide-react/dist/esm/icons/bug.js": [],
   "node_modules/lucide-react/dist/esm/icons/building-2.js": [],
@@ -183,7 +182,7 @@
   "node_modules/react-before-after-slider-component/dist/build.js": [],
   "node_modules/react-dom/cjs/react-dom.production.min.js": [],
   "node_modules/react-dom/client.js": [
-    "/assets/client-BEfD-fbT.js"
+    "/assets/client-C_NMHudH.js"
   ],
   "node_modules/react-dom/index.js": [],
   "node_modules/react-fast-compare/index.js": [],
@@ -293,6 +292,7 @@
   "src/data/cleaning-pricing.json": [],
   "src/data/cleaning-pricing.ts": [],
   "src/data/landings.ts": [],
+  "src/data/opinie.json": [],
   "src/data/pricing.json": [],
   "src/index.css": [],
   "src/integrations/supabase/client.ts": [],
