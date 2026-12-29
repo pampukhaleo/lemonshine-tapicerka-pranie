@@ -1,6 +1,7 @@
-import React, { useEffect, useState } from 'react';
-import { Star, BadgeCheck } from 'lucide-react';
-import { supabase } from '@/integrations/supabase/client';
+import React, { useState } from 'react';
+import { Star } from 'lucide-react';
+// Prawdziwe opinie z wizytówki Google, treść bez zmian. Aktualizacja: src/data/opinie.json
+import dane from '@/data/opinie.json';
 import { cn } from '@/lib/utils';
 import {
   Carousel,
@@ -10,20 +11,7 @@ import {
   CarouselPrevious,
 } from '@/components/ui/carousel';
 
-interface Review {
-  authorAttribution: { displayName: string; uri?: string; photoUri?: string };
-  rating: number;
-  relativePublishTimeDescription: string;
-  text: { text: string };
-}
-
-interface ReviewsData {
-  rating: number;
-  userRatingCount: number;
-  googleMapsUri: string;
-  displayName: string;
-  reviews: Review[];
-}
+type Review = (typeof dane.opinie)[number];
 
 const stats = [
   { value: '1500+', label: 'Wykonanych usług' },
@@ -76,22 +64,13 @@ const AVATAR_COLORS = [
   'bg-teal-500',
 ];
 
-const Avatar = ({ name, photoUri }: { name: string; photoUri?: string }) => {
+const Avatar = ({ name }: { name: string }) => {
   const color = AVATAR_COLORS[(name?.charCodeAt(0) ?? 0) % AVATAR_COLORS.length];
   return (
     <div className="relative shrink-0">
-      {photoUri ? (
-        <img
-          src={photoUri}
-          alt={name}
-          referrerPolicy="no-referrer"
-          className="w-10 h-10 rounded-full object-cover"
-        />
-      ) : (
         <div className={`w-10 h-10 rounded-full ${color} text-white font-bold flex items-center justify-center`}>
           {name?.[0]?.toUpperCase() ?? '?'}
         </div>
-      )}
       <span className="absolute -bottom-0.5 -right-0.5 bg-white rounded-full p-0.5 shadow-sm">
         <GoogleG size={12} />
       </span>
@@ -101,26 +80,25 @@ const Avatar = ({ name, photoUri }: { name: string; photoUri?: string }) => {
 
 const ReviewCard = ({ r }: { r: Review }) => {
   const [expanded, setExpanded] = useState(false);
-  const text = r.text?.text ?? '';
+  const text = r.tekst;
   const isLong = text.length > 140;
 
   return (
     <div className="bg-lemon-50 border border-border rounded-xl p-5 h-full flex flex-col shadow-sm">
       <div className="flex items-center gap-3 mb-3">
-        <Avatar name={r.authorAttribution?.displayName ?? '?'} photoUri={r.authorAttribution?.photoUri} />
+        <Avatar name={r.autor} />
         <div className="min-w-0 flex-1">
           <div className="flex items-center gap-1">
             <span className="font-semibold text-foreground text-sm truncate">
-              {r.authorAttribution?.displayName}
+              {r.autor}
             </span>
-            <BadgeCheck className="w-4 h-4 text-[#1a73e8] fill-[#1a73e8] [&>path]:stroke-white" />
           </div>
           <div className="text-xs text-muted-foreground">
-            {r.relativePublishTimeDescription}
+            Opinia z Google, {r.rok}
           </div>
         </div>
       </div>
-      <Stars rating={r.rating} />
+      <Stars rating={r.ocena} />
       <p className={`text-sm text-foreground/80 mt-3 ${expanded ? '' : 'line-clamp-3'}`}>
         {text}
       </p>
@@ -130,7 +108,7 @@ const ReviewCard = ({ r }: { r: Review }) => {
           onClick={() => setExpanded((v) => !v)}
           className="text-[#1a73e8] text-sm mt-2 self-start hover:underline"
         >
-          {expanded ? 'Zwiń' : 'Read more'}
+          {expanded ? 'Zwiń' : 'Czytaj całość'}
         </button>
       )}
     </div>
@@ -143,24 +121,7 @@ interface Props {
 }
 
 const NaszeOpinie = ({ title = 'Co mówią nasi klienci', className }: Props) => {
-  const [data, setData] = useState<ReviewsData | null>(null);
-
-  useEffect(() => {
-    let cancel = false;
-    supabase.functions
-      .invoke('get-google-reviews', { body: {} })
-      .then((res) => {
-        if (cancel) return;
-        if (res.data) setData(res.data as ReviewsData);
-      })
-      .catch((e) => console.error('reviews fetch failed', e));
-    return () => {
-      cancel = true;
-    };
-  }, []);
-
-  // Pranie dywanów wycofane 29.12.2026, więc bez opinii o dywanach
-  const reviews = (data?.reviews ?? []).filter((r) => !/dywan/i.test(r.text?.text ?? ''));
+  const reviews = dane.opinie;
 
   return (
     <section className={cn("py-16", className || "bg-background")}>
@@ -174,25 +135,25 @@ const NaszeOpinie = ({ title = 'Co mówią nasi klienci', className }: Props) =>
           <div className="flex-1 flex flex-col md:flex-row md:items-center gap-2 md:gap-6 text-center md:text-left">
             <div className="flex items-center justify-center md:justify-start gap-2">
               <GoogleLogo className="text-2xl md:text-3xl" />
-              <span className="text-2xl md:text-3xl font-bold text-foreground">Reviews</span>
+              <span className="text-2xl md:text-3xl font-bold text-foreground">Opinie</span>
             </div>
             <div className="flex items-center justify-center md:justify-start gap-2">
               <span className="text-xl md:text-2xl font-bold text-foreground">
-                {(data?.rating ?? 5).toFixed(1)}
+                {dane.ocena.toFixed(1).replace('.', ',')}
               </span>
-              <Stars rating={data?.rating ?? 5} size={18} />
+              <Stars rating={dane.ocena} size={18} />
               <span className="text-sm text-muted-foreground">
-                ({data?.userRatingCount ?? 52})
+                ({dane.liczba})
               </span>
             </div>
           </div>
           <a
-            href={data?.googleMapsUri ?? '#'}
+            href={dane.link}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center justify-center bg-[#1a73e8] hover:bg-[#1765cc] text-white font-medium rounded-full px-6 py-2.5 text-sm transition-colors shrink-0"
           >
-            Review us on Google
+            Wszystkie opinie w Google
           </a>
         </div>
 
@@ -217,6 +178,9 @@ const NaszeOpinie = ({ title = 'Co mówią nasi klienci', className }: Props) =>
                 </>
               )}
             </Carousel>
+            <p className="text-xs text-muted-foreground text-center mt-4">
+              Wybrane opinie z naszej wizytówki w Google, treść bez zmian. Google nie sprawdza, czy autor opinii korzystał z usługi.
+            </p>
           </div>
         )}
 
