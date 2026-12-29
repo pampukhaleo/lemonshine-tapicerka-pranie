@@ -31,7 +31,7 @@ const Hero = () => {
               <span className="text-foreground">Pranie tapicerki Wrocław</span>
             </h1>
             <p className="text-xl leading-relaxed text-muted-foreground">
-              Kanapy, materace, dywany. Pierzemy na miejscu, u Ciebie w domu.
+              Kanapy, materace, wykładziny. Pierzemy na miejscu, u Ciebie w domu.
             </p>
           </div>
 

@@ -151,8 +151,8 @@ const Klient = () => {
           "@type": "Offer",
           itemOffered: {
             "@type": "Service",
-            name: "Pranie dywanów",
-            description: "Skuteczne usuwanie plam z dywanów i wykładzin",
+            name: "Pranie wykładzin",
+            description: "Skuteczne usuwanie plam z wykładzin",
           },
         },
       ],

@@ -15,7 +15,7 @@ const SeoSection = () => {
               Pranie tapicerki meblowej, samochodowej i wykładzin - Lemonshine to firma, która od początku swojej działalności skupia się na usłudze prania tapicerki, dlatego mamy w niej duże doświadczenie i dopracowane metody działania.
             </p>
             <p>
-              Oferujemy profesjonalne pranie tapicerki meblowej, pranie kanap, narożników, foteli oraz pranie tapicerki samochodowej we Wrocławiu, Opolu i okolicach. Wykonujemy także pranie wykładzin i dywanów. Podejmujemy się każdego zlecenia związanego z tapicerką - niezależnie od materiału i stopnia zabrudzenia.
+              Oferujemy profesjonalne pranie tapicerki meblowej, pranie kanap, narożników, foteli oraz pranie tapicerki samochodowej we Wrocławiu, Opolu i okolicach. Wykonujemy także pranie wykładzin. Podejmujemy się każdego zlecenia związanego z tapicerką - niezależnie od materiału i stopnia zabrudzenia.
             </p>
             <p>
               Korzystamy z wysokiej jakości sprzętu oraz skutecznych środków do czyszczenia tapicerki, dzięki czemu usuwamy nawet trudne plamy i zapachy. Pranie tapicerki kanapy, narożnika czy samochodu wykonujemy dokładnie i bezpiecznie dla tkanin.

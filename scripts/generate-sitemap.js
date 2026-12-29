@@ -86,7 +86,7 @@ const bez = new Set(['/', '/blog/', '/cennik/', '/polityka-prywatnosci/']);
 const st = (u) => strony.find((d) => d.adres === u) || {};
 const llms = `# Lemonshine
 
-> Firma sprzątająca z Wrocławia i Opola. Sprzątanie mieszkań, domów i biur, sprzątanie po remoncie, pranie tapicerki meblowej (kanapy, narożniki, fotele, materace, krzesła, dywany), mycie okien oraz outsourcing prania tapicerki dla firm.
+> Firma sprzątająca z Wrocławia i Opola. Sprzątanie mieszkań, domów i biur, sprzątanie po remoncie, pranie tapicerki meblowej (kanapy, narożniki, fotele, materace, krzesła), pranie wykładzin, mycie okien oraz outsourcing prania tapicerki dla firm.
 
 ## Kontakt
 

@@ -1,17 +1,17 @@
 import React from 'react';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import wykladzinyImg from '@/assets/wykladziny-dywany.webp.asset.json';
+import wykladzinyImg from '@/assets/wykladziny.webp.asset.json';
 import tapicerkaImg from '@/assets/tapicerka-meblowa.webp.asset.json';
 import samochodowaImg from '@/assets/samochodowa.webp.asset.json';
 
 const items = [
   {
-    title: 'Wykładziny i dywany',
+    title: 'Wykładziny',
     description:
-      'Od małych dywanów po duże wykładziny biurowe i hotelowe. Świeżość w całym pomieszczeniu.',
+      'Od wykładziny w pokoju po duże wykładziny biurowe i hotelowe. Świeżość w całym pomieszczeniu.',
     image: wykladzinyImg.url,
-    alt: 'Pranie wykładzin i dywanów we Wrocławiu',
+    alt: 'Pranie wykładzin we Wrocławiu',
   },
   {
     title: 'Tapicerka meblowa',

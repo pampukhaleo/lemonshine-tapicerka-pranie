@@ -14,8 +14,8 @@ const uslugi = [
     text: 'Czyścimy fotele, krzesła do jadalni i krzesła biurowe. Kilka krzeseł najlepiej zamówić razem z kanapą, wtedy wszystko schnie w tym samym czasie, a my przyjeżdżamy raz.',
   },
   {
-    title: 'Pranie dywanów i wykładzin',
-    text: 'Dywany i wykładziny pierzemy u klienta, bez wywożenia. Robimy małe dywany w mieszkaniach i duże wykładziny w biurach i hotelach, także poza godzinami pracy.',
+    title: 'Pranie wykładzin',
+    text: 'Wykładziny pierzemy u klienta, na miejscu. Robimy małe wykładziny w mieszkaniach i duże w biurach i hotelach, także poza godzinami pracy.',
   },
 ];
 
@@ -24,7 +24,7 @@ const PranieWroclaw = () => (
     <div className="container mx-auto px-4">
       <div className="max-w-6xl mx-auto">
         <h2 className="text-3xl md:text-4xl font-heading font-bold text-center text-foreground mb-4">
-          Pranie kanap, materacy i dywanów Wrocław
+          Pranie kanap, materacy i wykładzin Wrocław
         </h2>
         <p className="text-center text-muted-foreground max-w-3xl mx-auto mb-12">
           Przyjeżdżamy z własnym sprzętem i chemią. Nie musisz wynosić mebli z domu.

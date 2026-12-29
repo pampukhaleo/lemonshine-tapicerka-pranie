@@ -25,7 +25,7 @@ const services = [
   },
   {
     title: 'Pranie wykładziny',
-    subtitle: 'Czyszczenie wykładzin i dywanów',
+    subtitle: 'Czyszczenie wykładzin w domu i biurze',
     price: '15-20 zł/m²',
     image: '/furniture/wykladzina.jpg',
   },

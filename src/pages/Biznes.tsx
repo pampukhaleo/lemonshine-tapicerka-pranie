@@ -37,7 +37,7 @@ const Biznes = () => {
     {
       icon: Hotel,
       title: "Hotele i apartamenty",
-      description: "Kompleksowa obsługa materacy, tapicerki i dywanów w pokojach hotelowych.",
+      description: "Kompleksowa obsługa materacy, tapicerki i wykładzin w pokojach hotelowych.",
     },
     {
       icon: UtensilsCrossed,
