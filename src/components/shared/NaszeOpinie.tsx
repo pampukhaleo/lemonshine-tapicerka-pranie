@@ -159,7 +159,8 @@ const NaszeOpinie = ({ title = 'Co mówią nasi klienci', className }: Props) =>
     };
   }, []);
 
-  const reviews = data?.reviews ?? [];
+  // Pranie dywanów wycofane 29.12.2026, więc bez opinii o dywanach
+  const reviews = (data?.reviews ?? []).filter((r) => !/dywan/i.test(r.text?.text ?? ''));
 
   return (
     <section className={cn("py-16", className || "bg-background")}>
