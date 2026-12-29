@@ -11,7 +11,7 @@
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-before-after-slider-component/dist/build.js?commonjs-module": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/cjs/react-dom.production.min.js?commonjs-exports": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/client.js?commonjs-exports": [
-    "/assets/client-D0yy_tDP.js"
+    "/assets/client-BJe-5EoD.js"
   ],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react-dom/index.js?commonjs-module": [],
   "\u0000/home/runner/work/lemonshine-tapicerka-pranie/lemonshine-tapicerka-pranie/node_modules/react/cjs/react-jsx-runtime.production.min.js?commonjs-exports": [],
@@ -183,7 +183,7 @@
   "node_modules/react-before-after-slider-component/dist/build.js": [],
   "node_modules/react-dom/cjs/react-dom.production.min.js": [],
   "node_modules/react-dom/client.js": [
-    "/assets/client-D0yy_tDP.js"
+    "/assets/client-BJe-5EoD.js"
   ],
   "node_modules/react-dom/index.js": [],
   "node_modules/react-fast-compare/index.js": [],
@@ -228,7 +228,7 @@
   "src/assets/tapicerka-meblowa.webp.asset.json": [],
   "src/assets/tradycyjne-mycie.webp.asset.json": [],
   "src/assets/umowa-poufnosc.webp.asset.json": [],
-  "src/assets/wykladziny-dywany.webp.asset.json": [],
+  "src/assets/wykladziny.webp.asset.json": [],
   "src/assets/zasieg-11-5m.webp.asset.json": [],
   "src/components/About.tsx": [],
   "src/components/Blog.tsx": [],
